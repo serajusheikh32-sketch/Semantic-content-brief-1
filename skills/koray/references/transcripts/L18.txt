@@ -1,0 +1,70 @@
+# 18-Lecture 18 - Contextual Vector and Question Generation (6 Min.)
+
+[00:00] Hello, welcome to the 18th lecture. When I look at our question vector, most of the time you will see that we are using questions.
+[00:08] The reason that we use the questions as much as possible is actually helping the search engine to understand the specific question format and the possible answer format that we will be using.
+[00:20] If your answer format is aligned according to the question format, it means that you are using actual question and answer pairs.
+[00:28] The question that you are using is the question that the most popular search engine will be generating and the search engine will be ranking at the top.
+[00:35] As a candidate question, which means that actually search engine can directly learn these topics from you.
+[00:41] You will be able to see some of these information directly in this book, but try to understand it like this.
+[00:48] If you use the question format all the time, the search engine won't need to generate these questions by itself.
+[00:55] You will be making your content more clear and also easier to process.
+[01:00] Because instead of writing here where is Germany, if I just write here Germany or location of Germany or coordinates of Germany or something else,
+[01:09] the search engine will need to generate these questions by itself and they will need to process your answers.
+[01:15] And from there, they will need to connect your answers back to the question generated question.
+[01:20] But the thing is that that generated question will be just a possibility.
+[01:24] And if you give the question directly, it will be easier for creating a better responsiveness and also creating answer and the question pairs.
+[01:33] And when you come to generating that specific question, you should understand first which internal link that you will be using first.
+[01:41] And here we will be using actually countries in Europe or European countries.
+[01:45] And we will be changing this anchor text because most of the time I don't use an anchor text more than three times.
+[01:51] And here, since this will be the first internal link, I need to ask a question related to the location of the Germany.
+[01:58] Then I ask the question of the continent and directly I mention the continent name, which is Europe here too.
+[02:05] The same thing also happens here as well.
+[02:08] If you look at here, where is the Germany?
+[02:11] What is the capital of Germany?
+[02:13] Capital of Germany, it is actually a synonym or synonym phrase of Berlin.
+[02:19] Same thing here is to continent that Germany is in, which is synonym for Europe.
+[02:26] And most of the time, whatever entity that I use inside my internal link, I also mention it with a synonym phrase directly inside my headings as well.
+[02:35] According to the internal links that I will be using, I will be generating different types of questions.
+[02:41] And you can tell me that why didn't I ask directly the continent?
+[02:45] And why first I am asking for location, then I go for here.
+[02:49] First of all, there are endless amount of ways to tell where Germany is.
+[02:54] You can tell east of France or west of something, north of something.
+[02:58] Or you can tell west of X forest, north of something else.
+[03:04] You can give coordinates or you can actually give some other things like the kilometer squares and etc.
+[03:13] But the thing is that when you ask this question here, like H2,
+[03:18] and once you are able to give this specific section as an H3,
+[03:23] you are actually decreasing the prominence of this link slightly.
+[03:27] Because I will need to pass more relevance and more page rank through this specific area.
+[03:33] So my purpose here is actually using an H3.
+[03:36] Another thing is that if you look at these areas, the worst like map, the flag, or some other things like steeze,
+[03:43] or some other queries, and there are really good amount of queries by the way here.
+[03:48] And if you are able to see most of these queries, sometimes you will see things like the coordinates.
+[03:53] So when you ask the question of where is Germany, you can give the continent name, neighborhood, neighborhood countries or coordinates or different things.
+[04:01] That's why here we ask the question of coordinates one more time, but this time it is under the population.
+[04:09] So basically in the contextual vector, we actually prioritize certain types of attributes for certain types of internal links.
+[04:17] And you can tell me that why the coordinates are under population.
+[04:22] The reason for that is we will be actually distributing the population of the Germany or the most of the population.
+[04:28] There are different types of coordinates that we have.
+[04:31] So that actually we can expand the population context a little bit further.
+[04:36] So first thing that here you should be understanding is that there is something that we call contextual flow.
+[04:44] From first heating to the last heating, we always keep the contextual vector as one piece and as a trait.
+[04:51] Most of the time when SEOs create their headings, it goes like this.
+[04:56] A topic goes there, then another topic here, then another topic here.
+[04:59] Those usually connections are not that much clear.
+[05:02] But in your situation, it actually flows as a whole, as a straight line.
+[05:06] Another thing is that every contextual domain that we have chosen, there is a proper flow for that.
+[05:13] Usually every specific section has nearly two headings.
+[05:17] For instance, time zone and time difference.
+[05:19] Location of Germany, continent of Germany, population and population distribution at the same time.
+[05:25] Official language and the languages that are spoken in Germany.
+[05:30] Or let's say Germany telephone or the country code and German plate or at the same time.
+[05:38] And for others too, let's say capital ST and the other STs.
+[05:43] And after that we ask actually where to visit, which focuses on the visit context one more time.
+[05:49] So then we ask like what is the area of Germany.
+[05:53] And in this case actually this is more descriptive question to complete these specific parts
+[05:58] and adding more sections there as well.
+[06:01] Because you can give, let's say it's kilometre squares like smallest country, biggest country
+[06:06] or different types of context actually can be given in this area.
+[06:10] In the next lecture, we will be talking about a little bit more for the question generation.
+[06:15] Then we will move on to these specific parts.
+[06:18] See you in the next lecture.

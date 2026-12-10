@@ -1,0 +1,37 @@
+# 16-Lecture 16 - Attribute Filtration and Criterias (3 Min.)
+
+[00:01] Hello, welcome to the 16th lecture. As we said before, we will focus on attribute filtration.
+[00:08] To be able to filter the attributes inside the queries, there are three criterias. If you
+[00:14] want to understand the entity-attribute and the value of the variables, I will suggest
+[00:20] you to check this video, watch it and read the article. Things will be better for you
+[00:25] to understand these things easier. As I say here, I will keep everything practical. So,
+[00:31] what is the attribute-promience? Attribute-promience is coming from the definition
+[00:37] of the entity. So, when you look at the specific entity, let's say you ask a question like
+[00:43] what is Germany? So, if I remove the football league or basketball league from the German,
+[00:50] German concept or Germany, Germany still will continue to be a country. So, it wouldn't
+[00:56] lose its type. It wouldn't lose its actual overall definition. But when you look at to
+[01:04] the others, for instance, the population. If I remove the population from Germany, which
+[01:10] means that there is no population, which means that there is no country at all, if you
+[01:15] are not able to define an entity without using that attribute, it means that that attribute
+[01:22] is important, really important. If you are able to define that entity without using
+[01:28] that specific, that specific attribute, which means that it is not that much important.
+[01:34] That's why this specific attribute here is not important or prominent. When it comes
+[01:40] to the attribute popularity, for instance here, the popularity is coming from the search
+[01:47] demand. So, when you look at here, this is not prominent, but it is popular. So, basically,
+[01:54] whenever you see that something is being searched a lot, you can understand that it is a popular
+[01:59] attribute which is connected to the entity with certain types of references, which
+[02:04] means prices. And what is the relevance of an attribute? It's not the relevance of
+[02:11] attribute to the entity. It is relevant to your source context. For instance, when you
+[02:16] look at the German lake or football lake, basketball lake, whatever, when you look at
+[02:21] here, it's actually not prominent, it's popular, but it's not relevant. So, which
+[02:27] means that we are able to have only actually this one. But when you look at the population,
+[02:32] it's prominent, popular, and also is relevant to our source context, because in our
+[02:38] topical map, actually, we are able to process the population directly as a specific
+[02:44] type of knot, and we verbalize it. For instance, what you should know about the population
+[02:49] of Germany, it is under the life which will be connected to the culture, living in there,
+[02:55] and also different types of results as well. So, in this case, we take this, the first
+[03:00] and the primary attribute for creating our root article. So, once you get this, the
+[03:06] next step is actually creating a kinds of question for that. But there, you should ask
+[03:12] this question, why not the population is directly inside our H1? Why this H1 is like that?
+[03:19] And we will process it in the next lecture for creating a proper contextual vector.
+[03:24] See you in the next one.

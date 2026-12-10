@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "koray": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/skills/koray/server/koray_server.py"]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+# 56-Lecture 56 - Using Antonyms for Contextual Bridges (6.30 Min.)
+
+[00:00] Hello, this is the 56th lecture of the Semantic SEO course. In this lecture we will try to understand
+[00:05] how we use actually our anchor text here too. As you see the first anchor text that we are
+[00:10] using one more time, it is our the root of the semantic content network. And one more
+[00:15] time to be able to link to the benefits of drinking water directly we use the same phrase
+[00:20] in this area. The same phrase also will be appearing directly inside the title of the
+[00:24] next article as well. And to be able to directly link to the benefits section, I
+[00:30] don't need an antonym structure or connection, I will need a supporting structure in this
+[00:36] area. That's why while also explaining the risks and the disadvantages, at some point
+[00:41] I will need to give also the reasons not just for the risks but also some possible
+[00:45] benefits. And that's why to be able to link to the benefits section as you see
+[00:49] in this area we talk about a few possible benefits of cold water like better metabolism
+[00:55] rate which will be connected to the weight loss. That's why just after that we asked
+[01:00] a specific weight loss question and this one it is an H3. If you are able to
+[01:04] actually use the phrases that will be appearing in the next heading also inside
+[01:08] your previous headings, paragraphs or subordinate text actually in my terminology
+[01:14] but I am trying to keep things simple. If you are able to use it you will be
+[01:19] able to actually justify the contextual flow. Things won't be discordant to each
+[01:24] other. According to the phrase based indexing which is an old method but
+[01:29] according to the second smoldering or the context sensitive question answering, the
+[01:34] contextual flow should be happening with the anchor segments which means that
+[01:39] common phrases and the common themes and the context between subsections they
+[01:43] will be helping us to connect all these things to each other. Between the
+[01:47] sentences it is called discourse integration but if we leave NLP to
+[01:52] another side, Maesla trying to create a reasonable connection for being able to
+[01:57] ask the next question after this one and that's why we follow this specific
+[02:01] heading here. After the Boolean question we ask one more and then
+[02:07] we connect everything to the blood pressure and if you look at here too
+[02:11] blood pressure will be related to the metabolism rate one more time. Here you
+[02:16] see these red colors. This is actually a kind of lean management method which
+[02:22] means that these specific content briefs are not created which means that it's
+[02:27] not certain that we will stay on this anchor text or will it will
+[02:31] require us to change these things a little bit further. That's why they are
+[02:35] red. If it is not red it means that it is already processed at somewhere and then
+[02:40] while we are actually talking about should pets drink cold water or who
+[02:43] should drink cold water etc you should get one more thing. Here we don't
+[02:48] directly ask should pets drink cold water. First we directly go to the who
+[02:53] should drink and this question is for the human context but it's not certain
+[02:58] whether it is human context or not. Then we expand it further to the pets to
+[03:02] connect things to the dogs and the cats. Then we ask this specific question
+[03:06] and since it is appearing inside the queries directly we ask it in the
+[03:10] heading directly we use it in anchor text as well and we also explain this
+[03:14] in the context of amount of cold water which is connected to here one more
+[03:18] time. Hydration or dehydration or the health effects they are used here too so
+[03:24] in the previous lectures we mentioned the as you remember the range factors or
+[03:28] the ranges. I believe it was inside one of these of course here. So in this part
+[03:37] as you remember we talk about the factors or the ranges. So basically we
+[03:44] will need to give the criteria or the criterion that creates that these
+[03:48] specific optimum percentage and what the optimum percentage range is. It is
+[03:54] important to use the numeric values carefully as I said before too from 7 to
+[03:58] 7 to 1 to 6 to 9 the relevance or also the accuracy will be changing. There is
+[04:03] something that is called truth ranges. If I tell 60% is the best
+[04:07] percentage there even if it is true if consensus is not that it will be an
+[04:12] issue for ranking. As I said before try to be similar to do consensus or the
+[04:16] consensus creative sources at least at the beginning until you be in the
+[04:20] topical order to state and if you come back to the specific content brief which
+[04:25] is the cold water related one and I hope I can find it before 20 seconds
+[04:32] pass maybe you already have seen it. If you come here too we ask which one is
+[04:39] best for the body cold or water or the warm water. When we ask this
+[04:44] question since we will have different types of criterias it is also related
+[04:48] one more time to the who question. For certain type of people and certain types
+[04:53] of conditions and combinations of different factors the cold water will be
+[04:57] better sometimes the warm water will be better or sometimes none of
+[05:01] them will be better. This is also relevant to the relativity in our
+[05:05] answers based on different types of criterias which will be creating
+[05:08] different types of ranges. The first answer that you should be giving such
+[05:13] questions should include a kinds of comparison between these two in the
+[05:16] context of health one more time risks and the benefits and one more time we
+[05:21] are using benefits here because to be able to rank this area as I say the
+[05:26] most of what you the most used words in your titles they will be actually
+[05:31] creating a site-wide topicality signal for our website and here too after the
+[05:36] comparison we go to the differences then the similarities then we give the
+[05:40] effects for both of them then we connecting spec to the actual who
+[05:43] section one more time and when we look at to our macro at the micro context in
+[05:49] this area you will realize that it actually start from directly this part
+[05:53] too here these two H2s what these are variations of a special this question
+[05:59] in this part and we go to the benefits which is in this area once it ends we
+[06:04] ask a bridge question then we connect everything to do somewhere else the
+[06:07] reason that this is also an H2 is that it appears a lot in the queries and we
+[06:13] want to and we need to give more weight through this section as well so all
+[06:17] these configuration will need to be happening while you are thinking the
+[06:21] search engine and also communicating with the search engine after a while
+[06:25] or in my situation years it happens with reflexes thank you

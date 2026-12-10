@@ -1,0 +1,48 @@
+# 59-Lecture 59 - Lemmatization in Contextual Vector (5 Min.)
+
+[00:01] Hello, this is the 59th lecture of the Semantic SEO course. In this lecture we will try to understand our supplementary content a little further.
+[00:08] After we create our bridge and also the border between the macro and the micro semantics and the contextual zones,
+[00:16] which reflect our main and supplementary content sections, we start to ask another question about again the hot water directly appears inside our H1 and the macro context signifier.
+[00:28] Then we use the word beneficial, which is a different different limitization of the word benefit.
+[00:33] Then again, we use a what question with a certain type of predicate, which means mixing it with something else for making it even more beneficial.
+[00:42] Here we mentioned the garlic, lemon and also the honey, which means that you should definitely actually mention these things and give some ingredients and mix them and explain why it is more beneficial and for what.
+[00:55] The thing here is that we are actually trying to link second time to the water benefits.
+[01:01] But the thing here is that the specific water benefits in this area, it doesn't always have to be a kinds of numeric value, which means that actually it will be reflected later after calculating the first initial results.
+[01:13] We can directly link our root from here, as we said before, or this X also might reflect one of these or all of them.
+[01:22] We can link to the actual lemon water benefits, honey water benefits or garlic water benefits.
+[01:27] And they all can actually link back to the first anchor text that we are using to the root in this area as well.
+[01:34] If we didn't write them yet from there, we can also link to the specific route one more time from a different anchor text this time.
+[01:41] So the thing here is that if you use multiple links to do a specific article, the first one will be passing the relevance and the page rank.
+[01:48] The second one won't pass the page rank, but it will still be actually conveying some relevant signals at the same time.
+[01:55] And since you increase the clickability possibility and the crawl requests of the specific route, it will be helping it to be crawled and explored further and also ranked better in a better way as well.
+[02:06] And with that said, after we ask this specific question, then we ask another question about hot water.
+[02:13] And this time we change the specific predicate root form and we ask about the time.
+[02:19] And here we again use the words like during dinner or after dinner, morning or night or before night, before sleep, after sleep.
+[02:26] And again, we talk about the changes and the functions in the body one more time.
+[02:31] Then we asked a boolean question, should you drink hot water daily and drink water daily?
+[02:37] Section here is important too.
+[02:39] We use the word you here a little more is that it also appears directly in the ninth benefit in this area.
+[02:46] The reason for that it also appears inside the queries too.
+[02:49] If you see some daily life language queries or generate questions from the search engine, decrease the amount.
+[02:55] But from time to time, also you can use them as well.
+[02:59] And what kinds of water can you drink hot?
+[03:02] And in this area here, actually, there is also a comment from our, let's say, their project owner too.
+[03:10] And in this part, we talk about tap water, distilled water, Arctic water, luxury water, mineral water or many other types of waters we can have.
+[03:19] And what are reasons people prefer drinking hot water?
+[03:23] And in this case, we will again be connecting everything here to the one more time to the demography section.
+[03:29] Why they like it, which region like it, and how do they define the hot water based on actually what degree Celsius and etc.
+[03:38] So this is the entire contextual vector that we are using in this part.
+[03:42] And we are touching all these specific query networks by changing how this query actually will be interpreted by the search engine as well.
+[03:50] Why do Asians drink hot water question, for instance, directly appears in this area.
+[03:54] Hot water is good for health, it says, or the health effects.
+[03:58] Directly, we talk one more time.
+[04:00] Is hot water good to drink?
+[04:02] And the good to drink here again reflects the health section.
+[04:05] And we use the bad or the good type of antonyms and the adjectives inside our article as well.
+[04:12] And boiled water is a type or let's say a kind or the sub kinds or the more specific type of hot water as well.
+[04:22] We also process them too.
+[04:24] So basically, we take all the combinations and then we create this contextual vector.
+[04:30] So in the next lecture, we will directly focus on the article methodology further together with a little bit the anchor text.
+[04:37] Then we will be looking at one more content brief.
+[04:41] Then we will look at all the articles.
+[04:44] Thank you.

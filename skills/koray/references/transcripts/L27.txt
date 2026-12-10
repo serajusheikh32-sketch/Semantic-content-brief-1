@@ -1,0 +1,45 @@
+# 27-Lecture 27 - Examining Initial, Past, and Live Results with Semantic SEO Concepts (4 Min.)
+
+[00:01] Hello, this is the 27th lecture of the Semantic SEO course and in this lecture we will examine
+[00:07] the specific project together with one more other project inside the case study. I will
+[00:13] suggest you to read this article and I will suggest you to watch all the videos like this
+[00:18] or all the other case studies that we have written. Most probably we will be creating a
+[00:22] web page so that you can find everything in an easy way. But the thing here is that in
+[00:26] this specific pilot projects, let's say, or the case studies, I have actually used
+[00:31] two websites. I have started both of the projects at the same day then I have ended them in
+[00:36] the same day as well. This is the first project and we created these big specific, let's
+[00:42] say, launch here. Three weeks later it became like this. I examined these cases already
+[00:48] inside my YouTube channel as well. And this is a resume.net. It's the fourth month of
+[00:54] the project, no backlinks. And the thing here is that sometimes you can see that actually
+[00:58] there is a kind of stop moment here. It happened because the company actually bankrupted during
+[01:04] the pandemic and then we needed to wait for a credit or loan application, etc. And three
+[01:10] weeks later it became actually like this. Right now the website takes actually more
+[01:15] than 10,000 clicks a day and it was actually 20,000 before a specific type of core algorithm
+[01:22] update. But as I say, I didn't touch this specific website over probably one year and
+[01:27] I can tell that the owner uses random links or also they don't follow the specific content
+[01:35] sprints that we created or they open random pages and etc. So that's why I always suggest
+[01:41] you to do not actually distort the topical map. When it comes to this specific area
+[01:46] by the way, the knowledge bases or let's say contextual domains, they are all explained
+[01:52] here in a really good way. For instance, when you look at the question examples here, basically
+[01:57] it tells that what are the most useful fruits for children with insomnia? What are the most
+[02:02] useful fruits for children with anxiety? In this case, the anti-territory questions
+[02:07] below are not the same in terms of the contextual domain because functional words like
+[02:13] for, you should remember it from the question generation section and the book. This section
+[02:19] here, it actually reflects the contextual domain which is united together with the knowledge
+[02:23] domain here, useful fruits. When I look here to the here, we even go deeper like severe
+[02:30] insomnia over six years old and low level anxiety under six years old. We call these
+[02:36] things as contextual layers. We go even more and more deeper and these long form questions
+[02:43] are really efficient especially when it comes to the response generation or let's say chat
+[02:47] related search. This one here actually, these are not from the same knowledge domain because
+[02:52] this time we change this area, useful books or useful games. This section is the knowledge
+[02:58] domain and this section is the contextual domain and this area is the contextual layer
+[03:05] which adds more specificity. If you're able to understand this process like that, when
+[03:09] you watch that specific or when you read the Lambda research paper, the connected questions
+[03:14] to each other based on different contexts or different knowledge domains that are connected
+[03:18] to each other with different types of macro context from Google, it will be making actually
+[03:24] more sense to you as well. You have seen the results but of course, we have actually
+[03:30] published many other SEO case studies. Maybe in the future, we can also explain the
+[03:33] knowledge based trust or some other concepts but as I say, I will keep it practical as
+[03:38] much as possible with the real world SEO case studies. So now, we will actually look
+[03:44] at the Svalbard which we have ranked against the Healthline, WebMD or this type of projects
+[03:50] and we will see that actually how we did it with only 27 articles. Thank you.

@@ -1,0 +1,2144 @@
+{
+ "about": "Every knowledge source the skill uses, point by point, and the rules that carry it. check_coverage.py C07 fails when a patent named in references/*.md, a why_rank system, a Custom GPT component or a U rule has no entry here, when an entry names a rule that does not exist, or when an entry has neither rules nor a written background reason. Lectures L01-L85 are checked by C02.",
+ "sources": [
+  {
+   "id": "lectures",
+   "title": "Koray Tugberk Gubur, Semantic SEO course, lectures 1-85 (transcripts in references/transcripts/)",
+   "checked_by": "C02",
+   "rules": []
+  },
+  {
+   "id": "article:visual-semantics",
+   "title": "Koray Tugberk Gubur, 'Visual semantics: the missing piece of topical authority', Search Engine Land, 14 July 2026",
+   "points": [
+    {
+     "point": "visual semantics works alongside textual semantics; Google weighs what a page can do",
+     "rules": [
+      "U-63",
+      "U-72"
+     ]
+    },
+    {
+     "point": "centerpiece annotation = primary content, about the first 400 characters, broken by share-button HTML",
+     "rules": [
+      "U-77"
+     ]
+    },
+    {
+     "point": "helpful means functional; imitated functions are misleading functionality",
+     "rules": [
+      "U-74"
+     ]
+    },
+    {
+     "point": "a topical map defines page type and functional layout",
+     "rules": [
+      "U-72"
+     ]
+    },
+    {
+     "point": "query types need layouts; pages that need no layout are pruned, similar ones merged",
+     "rules": [
+      "U-73"
+     ]
+    },
+    {
+     "point": "above the fold = macro context, below = micro context",
+     "rules": [
+      "U-67",
+      "U-68"
+     ]
+    },
+    {
+     "point": "content types and techniques (visualization, verbalization ...)",
+     "rules": [
+      "U-75",
+      "U-76"
+     ]
+    },
+    {
+     "point": "facts box, tables, lists and their values with units",
+     "rules": [
+      "U-64",
+      "U-65",
+      "U-66"
+     ]
+    },
+    {
+     "point": "calculator case study: clicks and impressions up while CTR fell",
+     "rules": [
+      "U-78"
+     ]
+    },
+    {
+     "point": "Google classifies a site by source type before its text; same content ranks differently on another source type",
+     "rules": [
+      "U-95"
+     ]
+    },
+    {
+     "point": "result-type diversity constraints on the SERP (max_total, BlogCategorizer, WebrefFatcatCategory)",
+     "rules": [
+      "U-96"
+     ]
+    },
+    {
+     "point": "cost of retrieval: HTML fetch limit and early evaluation of the first content",
+     "rules": [
+      "U-97"
+     ]
+    },
+    {
+     "point": "components per attribute: review vs commercial, factual vs opinion blocks, Q&A, preceding question, tabs",
+     "rules": [
+      "U-98"
+     ]
+    },
+    {
+     "point": "query augmentation as ChatGPT runs it (search_model_queries)",
+     "rules": [
+      "U-99"
+     ]
+    }
+   ],
+   "ledger": "references/source_ledger.json (all 259 paragraphs accounted, C08)"
+  },
+  {
+   "id": "google:inside-googlebot-2026-03-31",
+   "title": "Gary Illyes, 'Inside Googlebot: demystifying crawling, fetching, and the bytes we process', Google Search Central blog, 31 March 2026 (read 2026-10-16: the 2MB, 64MB PDF and 15MB lines)",
+   "rules": [
+    "U-97"
+   ]
+  },
+  {
+   "id": "google:ai-features",
+   "title": "Google, 'AI Overviews and AI Mode in Search' (May 2025, 8 pages; read in full 2026-10-17, source_ledger.json)",
+   "points": [
+    {
+     "point": "AI Overviews use core ranking systems and show information backed up by top web results",
+     "rules": [
+      "U-80",
+      "U-83",
+      "U-31"
+     ]
+    },
+    {
+     "point": "YMYL: higher bar for reliable sources; tells people when to seek expert advice",
+     "rules": [
+      "U-100",
+      "U-48"
+     ]
+    },
+    {
+     "point": "query fan-out across subtopics and data sources (Knowledge Graph, shopping data); follow-up context",
+     "rules": [
+      "U-79",
+      "L65-01"
+     ]
+    },
+    {
+     "point": "links when the user may act on a website (booking); visuals for how-to; user-generated content formats",
+     "rules": [
+      "U-95",
+      "U-98"
+     ]
+    },
+    {
+     "point": "quality measured on factuality, length, format and clarity; freshness",
+     "rules": [
+      "U-82",
+      "U-85",
+      "U-89"
+     ]
+    },
+    {
+     "point": "majority view, false equivalence in comparisons, framing of similar queries",
+     "rules": [
+      "L56-03",
+      "L69-06",
+      "L37-04"
+     ]
+    }
+   ],
+   "ledger": "references/source_ledger.json (68 paragraphs accounted, C08)"
+  },
+  {
+   "id": "podcast:centerpiece",
+   "title": "Semantic SEO Podcast ep. 32 (2026-08-20) and Martin Splitt on the centerpiece annotation",
+   "points": [
+    {
+     "point": "augment the query into intents, read 8-10 ranking pages above the fold, list common elements",
+     "rules": [
+      "U-67"
+     ]
+    },
+    {
+     "point": "build the centerpiece from the intents and monitor click data",
+     "rules": [
+      "U-68",
+      "U-78"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patent:US11238058B2",
+   "title": "Search and retrieval of structured information cards (read in full 2026-10-17; the claims are about EMAIL search, not web pages)",
+   "rules": [
+    "U-64",
+    "U-66",
+    "U-98"
+   ]
+  },
+  {
+   "id": "patent:US12393768B2",
+   "title": "Layout-aware multimodal pretraining for multimodal document understanding (read in full 2026-10-17)",
+   "rules": [
+    "U-101",
+    "U-75",
+    "U-72"
+   ]
+  },
+  {
+   "id": "patent:WO2020033805A1",
+   "title": "Website representation vector to generate search results and classify website (application; read in full 2026-10-17)",
+   "rules": [
+    "U-102",
+    "U-100"
+   ]
+  },
+  {
+   "id": "patent:US8392394B1",
+   "title": "Merging search results (read in full 2026-10-17)",
+   "rules": [
+    "U-103",
+    "U-96",
+    "U-98"
+   ]
+  },
+  {
+   "id": "patent:US8346791B1",
+   "title": "Search augmentation (expired; read in full 2026-10-17)",
+   "rules": [
+    "U-104",
+    "U-79",
+    "U-78"
+   ]
+  },
+  {
+   "id": "patent:US11403301B2",
+   "title": "Search result ranking and presentation (read in full 2026-10-17)",
+   "rules": [
+    "U-105",
+    "U-98",
+    "U-104"
+   ]
+  },
+  {
+   "id": "patent:US11769017B1",
+   "title": "Generative summaries for search results (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-108",
+    "U-109",
+    "U-114",
+    "U-31",
+    "U-80",
+    "U-82"
+   ]
+  },
+  {
+   "id": "patent:US12158907B1",
+   "title": "Thematic search (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-114",
+    "U-120",
+    "U-79",
+    "U-81",
+    "U-82"
+   ]
+  },
+  {
+   "id": "patent:US11663201B2",
+   "title": "Generating query variants using a trained generative model (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-121",
+    "U-79",
+    "U-80"
+   ]
+  },
+  {
+   "id": "patent:US10783156B1",
+   "title": "Passage scoring (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-101",
+    "U-105",
+    "U-106",
+    "U-111",
+    "U-115",
+    "U-116",
+    "U-82",
+    "U-83"
+   ]
+  },
+  {
+   "id": "patent:US20240289407A1",
+   "title": "Search with stateful chat (Google LLC; application; read in full 2026-10-17)",
+   "rules": [
+    "U-79",
+    "U-80",
+    "U-82",
+    "U-108",
+    "U-114"
+   ],
+   "background": "an application: its points rest on rules that also have other sources; never stated as what runs (U-87)"
+  },
+  {
+   "id": "patent:US20250124067A1",
+   "rules": [
+    "U-115"
+   ],
+   "title": "Method for text ranking with pairwise ranking prompting (Google LLC; application; read in full 2026-10-17)"
+  },
+  {
+   "id": "patent:US20240256582A1",
+   "title": "Glean Technologies application",
+   "rules": [],
+   "background": "NOT Google's; listed in sources.md so it is never cited as an AI Overview patent"
+  },
+  {
+   "id": "patent:US20240020538A1",
+   "title": "SuSea / You.com application",
+   "rules": [],
+   "background": "NOT Google's; listed in sources.md so it is never cited as an AI Overview patent"
+  },
+  {
+   "id": "patent:US9165040B1",
+   "title": "PageRank as distance from trusted seeds (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-117",
+    "U-83",
+    "U-87"
+   ]
+  },
+  {
+   "id": "patent:US7716225B1",
+   "title": "Reasonable Surfer (expired) (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-117",
+    "U-83",
+    "U-87"
+   ]
+  },
+  {
+   "id": "patent:US9031929B1",
+   "title": "Site quality score (brand demand) (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-121",
+    "U-83",
+    "U-87"
+   ]
+  },
+  {
+   "id": "patent:US8682892B1",
+   "title": "Ranking search results (implied links; lapsed) (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-117",
+    "U-83",
+    "U-87"
+   ]
+  },
+  {
+   "id": "patent:US11354342B2",
+   "title": "Information gain (session-level) (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-79",
+    "U-87"
+   ]
+  },
+  {
+   "id": "patent:US7565358B2",
+   "title": "Agent Rank (expired) (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "L28-02",
+    "U-118",
+    "U-87"
+   ]
+  },
+  {
+   "id": "patent:US7346839B2",
+   "title": "listed in ranking-research.md Main sources (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-117",
+    "U-118",
+    "U-119",
+    "U-121",
+    "U-83",
+    "U-87"
+   ]
+  },
+  {
+   "id": "patent:US10235423B2",
+   "title": "listed in ranking-research.md Main sources (Google LLC; full text read 2026-10-17)",
+   "rules": [
+    "U-102",
+    "U-104",
+    "U-118",
+    "U-120",
+    "U-83",
+    "U-87"
+   ]
+  },
+  {
+   "id": "ranking:topicality",
+   "title": "ABC / T*",
+   "rules": [
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:passage",
+   "title": "Passage ranking",
+   "rules": [
+    "U-82",
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:clicks",
+   "title": "NavBoost / Glue",
+   "rules": [
+    "U-78",
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:site_quality",
+   "title": "Q*, siteAuthority",
+   "rules": [
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:links",
+   "title": "PageRank, Reasonable Surfer",
+   "rules": [
+    "U-83",
+    "U-17",
+    "U-18",
+    "U-19"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:freshness",
+   "title": "Query deserves freshness",
+   "rules": [
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:trust_eeat",
+   "title": "E-E-A-T via raters",
+   "rules": [
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:original",
+   "title": "Original content systems",
+   "rules": [
+    "U-80",
+    "U-83",
+    "U-03"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:aio",
+   "title": "AI Overview / AI Mode citation",
+   "rules": [
+    "U-79",
+    "U-80",
+    "U-81",
+    "U-82",
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:layout",
+   "title": "Page type and function (visual semantics)",
+   "rules": [
+    "U-67",
+    "U-68",
+    "U-72",
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:brand",
+   "title": "Brand demand",
+   "rules": [
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "ranking:focus",
+   "title": "siteFocusScore, siteRadius",
+   "rules": [
+    "U-83"
+   ],
+   "checked_by": "K139"
+  },
+  {
+   "id": "research:ranking-2026-10-16",
+   "title": "references/ranking-research.md: evidence levels, court record, leak, core updates, AI Overview citation studies",
+   "rules": [
+    "U-83",
+    "U-87",
+    "U-82"
+   ]
+  },
+  {
+   "id": "gpt:SERP Analysis: N-grams",
+   "rules": [
+    "U-28",
+    "U-29",
+    "U-43"
+   ],
+   "checked_by": "ledger components + K110"
+  },
+  {
+   "id": "gpt:SERP Analysis: Entity relationships",
+   "rules": [
+    "U-06",
+    "U-08"
+   ],
+   "checked_by": "ledger components + K81"
+  },
+  {
+   "id": "gpt:SERP Analysis: Intent",
+   "rules": [
+    "U-06",
+    "U-08",
+    "U-25"
+   ],
+   "checked_by": "ledger components + K81"
+  },
+  {
+   "id": "gpt:SERP Analysis: Attributes",
+   "rules": [
+    "U-06",
+    "U-08",
+    "U-13",
+    "U-14"
+   ],
+   "checked_by": "ledger components + K81"
+  },
+  {
+   "id": "gpt:SERP Analysis: Ontology",
+   "rules": [
+    "U-06",
+    "U-08"
+   ],
+   "checked_by": "ledger components + K81"
+  },
+  {
+   "id": "gpt:Frame Semantics: Frame elements",
+   "rules": [
+    "U-07",
+    "U-09"
+   ],
+   "checked_by": "ledger components + K82"
+  },
+  {
+   "id": "gpt:KD Terms: Terms",
+   "rules": [
+    "U-26",
+    "U-137"
+   ],
+   "checked_by": "ledger components (brief path, 2026-11-13)"
+  },
+  {
+   "id": "gpt:Competitor Read: Must cover",
+   "rules": [
+    "U-26",
+    "U-58",
+    "U-211"
+   ],
+   "checked_by": "ledger components per competitor + K234 research_files.must_cover (2026-11-13)"
+  },
+  {
+   "id": "gpt:AIO Decision: Patterns",
+   "rules": [
+    "U-26",
+    "U-69",
+    "U-108"
+   ],
+   "checked_by": "ledger components (brief path) + K142 (2026-11-13)"
+  },
+  {
+   "id": "gpt:LLM Decision: Patterns",
+   "rules": [
+    "U-26",
+    "U-197",
+    "U-207"
+   ],
+   "checked_by": "ledger components (brief path) + K230 (2026-11-13)"
+  },
+  {
+   "id": "gpt:Frame Semantics: Contexts",
+   "rules": [
+    "U-07",
+    "U-09"
+   ],
+   "checked_by": "ledger components + K82"
+  },
+  {
+   "id": "gpt:Context & Perspective: Headings",
+   "rules": [
+    "U-26",
+    "U-27"
+   ],
+   "checked_by": "ledger components"
+  },
+  {
+   "id": "gpt:Context & Perspective: Contexts",
+   "rules": [
+    "U-26",
+    "U-33",
+    "U-42"
+   ],
+   "checked_by": "ledger components (the user's plugin table, 2026-11-13)"
+  },
+  {
+   "id": "gpt:Context & Perspective: Angles",
+   "rules": [
+    "U-26",
+    "U-33",
+    "U-42"
+   ],
+   "checked_by": "ledger components + K116"
+  },
+  {
+   "id": "gpt:Context & Perspective: Intents covered",
+   "rules": [
+    "U-26",
+    "U-27"
+   ],
+   "checked_by": "ledger components"
+  },
+  {
+   "id": "gpt:Context & Perspective: Additions",
+   "rules": [
+    "U-26",
+    "U-42"
+   ],
+   "checked_by": "ledger components + K116"
+  },
+  {
+   "id": "gpt:Semantic Triples: EAV",
+   "rules": [
+    "U-26",
+    "U-42",
+    "U-48"
+   ],
+   "checked_by": "ledger components + K116"
+  },
+  {
+   "id": "gpt:Entity & Attributes: Attributes",
+   "rules": [
+    "U-05",
+    "U-13",
+    "U-14"
+   ],
+   "checked_by": "ledger components + K71"
+  },
+  {
+   "id": "gpt:Keyword Segregator: Queries",
+   "rules": [
+    "U-30",
+    "U-92"
+   ],
+   "checked_by": "ledger components + K112"
+  },
+  {
+   "id": "gpt:AI Overview: Sentences",
+   "rules": [
+    "U-31",
+    "U-32",
+    "U-39",
+    "U-69",
+    "U-70",
+    "U-71",
+    "U-80"
+   ],
+   "checked_by": "ledger components + K111"
+  },
+  {
+   "id": "gpt:AI Overview: Fan-out queries",
+   "rules": [
+    "U-79"
+   ],
+   "checked_by": "ledger components"
+  },
+  {
+   "id": "gpt:AI Overview: Cited URLs",
+   "rules": [
+    "U-58",
+    "U-80"
+   ],
+   "checked_by": "ledger components + K124"
+  },
+  {
+   "id": "user:aio-reading",
+   "title": "the user's reading of three EBC AI Overviews against their cited pages",
+   "rules": [
+    "U-69",
+    "U-70",
+    "U-71"
+   ]
+  },
+  {
+   "id": "user:methodology",
+   "title": "the user's own method (ownership, ledger, gates, writer handoff, language, competitor read)",
+   "rules": [
+    "U-01",
+    "U-02",
+    "U-03",
+    "U-04",
+    "U-05",
+    "U-06",
+    "U-07",
+    "U-08",
+    "U-09",
+    "U-10",
+    "U-11",
+    "U-12",
+    "U-13",
+    "U-14",
+    "U-15",
+    "U-16",
+    "U-17",
+    "U-18",
+    "U-19",
+    "U-20",
+    "U-21",
+    "U-22",
+    "U-23",
+    "U-24",
+    "U-25",
+    "U-26",
+    "U-27",
+    "U-28",
+    "U-29",
+    "U-30",
+    "U-32",
+    "U-33",
+    "U-34",
+    "U-35",
+    "U-36",
+    "U-37",
+    "U-38",
+    "U-39",
+    "U-40",
+    "U-41",
+    "U-42",
+    "U-43",
+    "U-44",
+    "U-45",
+    "U-46",
+    "U-47",
+    "U-48",
+    "U-49",
+    "U-50",
+    "U-51",
+    "U-52",
+    "U-53",
+    "U-54",
+    "U-55",
+    "U-56",
+    "U-57",
+    "U-58",
+    "U-59",
+    "U-60",
+    "U-61",
+    "U-62",
+    "U-84",
+    "U-85",
+    "U-86"
+   ]
+  },
+  {
+   "id": "session:2026-10-16-ebc-age",
+   "title": "problems found while writing the EBC age-limit article (16 October 2026)",
+   "rules": [
+    "U-88",
+    "U-89",
+    "U-90",
+    "U-91",
+    "U-92",
+    "U-93",
+    "U-94"
+   ]
+  },
+  {
+   "id": "study:aio-cited-passages-2026-10-17",
+   "rules": [
+    "U-106",
+    "U-107",
+    "U-108",
+    "U-109",
+    "U-110",
+    "U-111",
+    "U-112",
+    "U-115"
+   ],
+   "title": "Study: 5 real EBC AI Overviews with each sentence's cited links, 50 sentence parts matched word by word against the full text of 27 cited pages by three methods (source-texts/aio-research/aio-source-check-2026-10-17.md, aio-word-match/)"
+  },
+  {
+   "id": "file:research-for-aio-claude",
+   "rules": [
+    "U-108",
+    "U-109",
+    "U-69",
+    "U-80",
+    "U-95"
+   ],
+   "title": "The user's 'Research for AIO ( Claude ).docx': AI Overview captures for 5 queries with the cited URLs of every sentence"
+  },
+  {
+   "id": "patent:WO2024064249A1",
+   "rules": [
+    "U-115"
+   ],
+   "title": "Prompt-based query generation for diverse retrieval, PROMPTAGATOR (Google LLC; application; read in full 2026-10-17)"
+  },
+  {
+   "id": "patent:WO2025102041A1",
+   "rules": [
+    "U-87"
+   ],
+   "title": "User embedding models for personalization of sequence processing models (Google LLC; application; read in full 2026-10-17)",
+   "background": "user history compressed into soft prompts for recommendations (movies, music); no search or AI Overview claim — personalisation is a design, never stated as what AI Overviews do (U-87)"
+  },
+  {
+   "id": "patent:US20240256965A1",
+   "rules": [
+    "U-87"
+   ],
+   "title": "Instruction fine-tuning machine-learned models using intermediate reasoning steps, Flan (Google LLC; application; read in full)",
+   "background": "model training (chain-of-thought annotations, instruction templates); its rater rules judge model answers, not web pages"
+  },
+  {
+   "id": "patent:US20250238443A1",
+   "rules": [
+    "U-113"
+   ],
+   "title": "Generative summarization dialog-based information retrieval system — Microsoft Technology Licensing LLC (LinkedIn), NOT Google",
+   "background": "another company's design; background only, never evidence of Google's AI Overviews (U-113)"
+  },
+  {
+   "id": "patent:US8972255B2",
+   "rules": [
+    "U-113"
+   ],
+   "title": "Audio background-noise classification — France Telecom SA (now Orange SA); the user's file 'Google patent AIO.pdf', NOT Google, NOT AIO",
+   "background": "mislabelled file; excluded"
+  },
+  {
+   "id": "article:king-ai-mode-patents-2025",
+   "rules": [
+    "U-87",
+    "U-79",
+    "U-82"
+   ],
+   "title": "Mike King, 'How AI Mode and AI Overviews work based on patents', Search Engine Land, 2 June 2025"
+  },
+  {
+   "id": "article:clarkson-bennett-aio-patents-2025",
+   "rules": [
+    "U-87",
+    "U-80"
+   ],
+   "title": "Harry Clarkson-Bennett, 'Understanding AI Overviews: a patent-by-patent breakdown', Substack, 28 May 2025"
+  },
+  {
+   "id": "article:sej-thematic-search-2025",
+   "rules": [
+    "U-81",
+    "U-87"
+   ],
+   "title": "Roger Montti, Google's Thematic Search patent (US12158907), Search Engine Journal, 29 May 2025"
+  },
+  {
+   "id": "article:sel-new-sge-2023",
+   "rules": [
+    "U-80",
+    "U-100",
+    "U-48"
+   ],
+   "title": "Search Engine Land, 'The new Google search generative experience: here's what it looks like', 10 May 2023"
+  },
+  {
+   "id": "article:seroundtable-sge-patent-2023",
+   "rules": [
+    "U-87",
+    "U-82"
+   ],
+   "title": "Barry Schwartz, Search Engine Roundtable, 'Google SGE patent: generative summaries for search results', 30 Nov 2023"
+  },
+  {
+   "id": "article:sel-sge-patent-2023",
+   "rules": [
+    "U-87"
+   ],
+   "title": "Search Engine Land, 'Google patent describes how the Search Generative Experience works', 30 Nov 2023"
+  },
+  {
+   "id": "article:patentlyze-natrag",
+   "rules": [
+    "U-87"
+   ],
+   "title": "Patentlyze, 'Google patent: one AI model that generates and retrieves' (US 2026/0310702 A1, NatRAG)",
+   "background": "a design of one model that generates and retrieves; no page instruction beyond U-87"
+  },
+  {
+   "id": "article:aws-what-is-rag",
+   "rules": [],
+   "title": "AWS, 'What is RAG (Retrieval-Augmented Generation)?'",
+   "background": "general retrieval-augmented generation explainer; no Google or page instruction"
+  },
+  {
+   "id": "notes:ai-overviews-citations",
+   "rules": [
+    "U-116",
+    "U-120",
+    "U-121",
+    "U-107",
+    "U-87"
+   ],
+   "title": "Research note: how AI Overviews and AI Mode select sources and citations (patents + vendor studies, Oct 2026)"
+  },
+  {
+   "id": "notes:core-updates-2025-2026-travel",
+   "rules": [
+    "U-117",
+    "U-118",
+    "U-119",
+    "U-120",
+    "U-121",
+    "U-95",
+    "U-100"
+   ],
+   "title": "Research note: core and spam updates Jan 2025 to Oct 2026, official guidance, travel and tour operators"
+  },
+  {
+   "id": "notes:doj-trial-and-leak",
+   "rules": [
+    "U-83",
+    "U-87",
+    "U-117",
+    "U-118",
+    "U-119",
+    "U-121"
+   ],
+   "title": "Research note: what US v. Google (DOJ) and the May 2024 Content Warehouse leak reveal about ranking"
+  },
+  {
+   "id": "notes:links-quality-systems",
+   "rules": [
+    "U-117",
+    "U-87",
+    "U-121",
+    "U-120"
+   ],
+   "title": "Research note: Google link-based, authority and site-quality systems and patents"
+  },
+  {
+   "id": "notes:semantic-ml-entity-systems",
+   "rules": [
+    "U-87",
+    "U-82",
+    "U-102",
+    "U-119",
+    "U-118"
+   ],
+   "title": "Research note: Google semantic, machine-learning and entity ranking systems and their patents"
+  },
+  {
+   "id": "report:google-ranking-patents-2026-27",
+   "rules": [
+    "U-116",
+    "U-117",
+    "U-118",
+    "U-119",
+    "U-120",
+    "U-121"
+   ],
+   "title": "Report (Hinglish): 'Trust, clicks aur passages Google 2027 jeetenge' — synthesis of the five notes with the site plan"
+  },
+  {
+   "id": "file:3-ranking-laws-cheat-sheet",
+   "rules": [
+    "U-87",
+    "U-102",
+    "U-103",
+    "U-104",
+    "U-107"
+   ],
+   "title": "The user's file '3-ranking-laws-cheat-sheet.md' (a third-party Custom GPT prompt: NAP, first 100 words, focus, authority)",
+   "background": "its patent numbers and numbers (30-second click, originalContentScore 4) are unverified; never stated as fact (U-87)"
+  },
+  {
+   "id": "file:DeViSE",
+   "rules": [
+    "L10-04",
+    "U-114",
+    "U-104",
+    "U-87"
+   ],
+   "title": "Frome et al., DeViSE: A Deep Visual-Semantic Embedding Model (Google, NIPS 2013); the user's 'Visual Semantics.pdf'"
+  },
+  {
+   "id": "paper:microsoft-vips",
+   "rules": [
+    "U-101",
+    "U-114",
+    "U-82",
+    "U-116",
+    "U-77"
+   ],
+   "title": "Cai, Yu, Wen, Ma: VIPS, a Vision-based Page Segmentation Algorithm (Microsoft Research, 2003)",
+   "background": "Microsoft research, not Google (U-113); how engines can segment pages"
+  },
+  {
+   "id": "paper:clicks-attention-satisfaction",
+   "rules": [
+    "U-78",
+    "U-121",
+    "U-116",
+    "U-107",
+    "U-115",
+    "U-68"
+   ],
+   "title": "Chuklin and de Rijke: Incorporating Clicks, Attention and Satisfaction into a SERP Evaluation Model (Google Research, CIKM 2016)"
+  },
+  {
+   "id": "paper:neural-design-network",
+   "rules": [
+    "U-68",
+    "U-72",
+    "U-74"
+   ],
+   "title": "Lee et al.: Neural Design Network, Graphic Layout Generation with Constraints (Google Research, ECCV 2020)"
+  },
+  {
+   "id": "paper:google-embedding-2",
+   "rules": [
+    "U-87",
+    "U-114",
+    "U-75",
+    "U-101"
+   ],
+   "title": "Gemini Embedding 2: A Native Multimodal Embedding Model from Gemini (Google, arXiv 2605.27295, 2026)",
+   "background": "an API embedding model; the paper does not say Google Search uses it (sources.md section 6)"
+  },
+  {
+   "id": "paper:are-llms-reliable-rankers",
+   "rules": [
+    "U-122",
+    "U-118",
+    "U-117",
+    "U-87"
+   ],
+   "title": "Xing, Li, Du, Hu: Are LLMs Reliable Rankers? Rank Manipulation via Two-Stage Token Optimization (ACL 2026)",
+   "background": "an attack study, not algorithmic authorship; no 20-60% figure (sources.md section 6)"
+  },
+  {
+   "id": "patent:US20250036621A1",
+   "rules": [
+    "U-121",
+    "U-103",
+    "L09-02",
+    "U-104"
+   ],
+   "title": "Generating query answers from a user's history (Google LLC; full text read 2026-10-17)",
+   "background": "personal-history retrieval, not AI Overview citation"
+  },
+  {
+   "id": "patent:US20240362093A1",
+   "rules": [
+    "U-87",
+    "U-82",
+    "U-115",
+    "U-75",
+    "U-80",
+    "U-121"
+   ],
+   "title": "Query response using a custom corpus (Google LLC; full text read 2026-10-17)",
+   "background": "custom corpus = third-party or personal documents via an API, not web results (sources.md section 6)"
+  },
+  {
+   "id": "patent:US8595225B1",
+   "rules": [
+    "U-83",
+    "U-102",
+    "U-117",
+    "U-121"
+   ],
+   "title": "Correlating document topicality and popularity (Google LLC; full text read 2026-10-17)",
+   "background": "the cheat sheet calls this NavBoost; it is per-topic popularity (sources.md section 6)"
+  },
+  {
+   "id": "patent:US11816176B2",
+   "rules": [
+    "U-113",
+    "L10-03"
+   ],
+   "title": "Enhancing online shopping experience - Locker 20 Inc, NOT Google",
+   "background": "the cheat sheet calls this Google's information gain patent (sources.md section 6)"
+  },
+  {
+   "id": "patent:US8661029B1",
+   "rules": [
+    "U-83",
+    "U-78",
+    "U-121",
+    "U-122",
+    "U-117",
+    "L06-01"
+   ],
+   "title": "Modifying search result ranking based on implicit user feedback (Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US9811566B1",
+   "rules": [
+    "U-83",
+    "U-121"
+   ],
+   "title": "Implicit user feedback, client-side re-ranking (continuation; Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US10229166B1",
+   "rules": [
+    "U-83",
+    "U-78",
+    "U-121"
+   ],
+   "title": "Implicit user feedback, weighted-click fractions (continuation; Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US11188544B1",
+   "rules": [
+    "U-83",
+    "U-121",
+    "U-111"
+   ],
+   "title": "Implicit user feedback on voice devices (continuation; Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US11816114B1",
+   "rules": [
+    "U-83",
+    "U-78",
+    "U-111"
+   ],
+   "title": "Implicit user feedback with audio presentations (divisional; Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US8938463B1",
+   "rules": [
+    "U-83",
+    "U-78",
+    "L06-01",
+    "U-122"
+   ],
+   "title": "Implicit user feedback and a model of presentation bias (Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US9092510B1",
+   "rules": [
+    "U-83",
+    "U-121",
+    "U-119"
+   ],
+   "title": "Temporal element of user feedback (Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US6285999B1",
+   "rules": [
+    "U-117",
+    "U-18",
+    "U-114"
+   ],
+   "title": "Method for node ranking in a linked database (PageRank; Stanford, Google LLC current assignee; full text read)"
+  },
+  {
+   "id": "patent:US6526440B1",
+   "rules": [
+    "U-117"
+   ],
+   "title": "Re-ranking by local inter-connectivity (Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US7536408B2",
+   "rules": [
+    "U-28",
+    "U-102",
+    "L09-02",
+    "U-18",
+    "U-117",
+    "U-115",
+    "U-116",
+    "U-121"
+   ],
+   "title": "Phrase-based indexing (Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US9940367B1",
+   "rules": [
+    "U-115",
+    "U-82",
+    "U-111",
+    "U-105"
+   ],
+   "title": "Scoring candidate answer passages (parent of US10783156B1; Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US8244689B2",
+   "rules": [
+    "U-103",
+    "U-104",
+    "U-80",
+    "U-102"
+   ],
+   "title": "Attribute entropy as a signal in object normalization (Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US7913163B1",
+   "rules": [
+    "U-101",
+    "U-116",
+    "U-117",
+    "U-18",
+    "U-114",
+    "U-82"
+   ],
+   "title": "Determining semantically distinct regions of a document (Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US9069855B2",
+   "rules": [
+    "U-101",
+    "U-116",
+    "U-117",
+    "U-114"
+   ],
+   "title": "Pseudo-rendering and merging nodes (Yonatan Zunger; continuation; Google LLC; full text read 2026-10-17)"
+  },
+  {
+   "id": "patent:US12536233B1",
+   "rules": [
+    "U-74",
+    "U-95",
+    "U-83",
+    "U-121",
+    "U-87"
+   ],
+   "title": "AI-generated content page tailored to a specific user (Google LLC; full text read 2026-10-17)",
+   "background": "'visual segmentation' is not in its text (sources.md section 6)"
+  },
+  {
+   "id": "file:visual-semantics-os-custom-gpt",
+   "rules": [
+    "U-123",
+    "U-68",
+    "U-72",
+    "U-74",
+    "U-87",
+    "U-98"
+   ],
+   "title": "The user's Custom GPT prompt 'Visual Semantics OS 73'"
+  },
+  {
+   "id": "google:ranking-systems-guide",
+   "rules": [
+    "U-87",
+    "U-117",
+    "U-119",
+    "U-82",
+    "U-120",
+    "U-73"
+   ],
+   "title": "Google Search Central: A guide to Google Search ranking systems (read 2026-10-17)"
+  },
+  {
+   "id": "google:spam-policies",
+   "rules": [
+    "U-117",
+    "U-122",
+    "U-118",
+    "U-74",
+    "U-123"
+   ],
+   "title": "Google Search Central: Spam policies for Google web search (read 2026-10-17)"
+  },
+  {
+   "id": "google:creating-helpful-content",
+   "rules": [
+    "U-124",
+    "U-119",
+    "U-118",
+    "L28-02",
+    "U-100"
+   ],
+   "title": "Google Search Central: Creating helpful, reliable, people-first content (read 2026-10-17)"
+  },
+  {
+   "id": "google:page-experience",
+   "rules": [
+    "U-97",
+    "U-123",
+    "U-116"
+   ],
+   "title": "Google Search Central: Understanding page experience (read 2026-10-17)"
+  },
+  {
+   "id": "google:ai-features-web",
+   "rules": [
+    "U-116",
+    "U-121",
+    "U-114",
+    "U-103"
+   ],
+   "title": "Google Search Central: AI features and your website, web version (read 2026-10-17)"
+  },
+  {
+   "id": "article:sej-centerpiece-annotation",
+   "rules": [
+    "U-77",
+    "U-116",
+    "U-101",
+    "U-102"
+   ],
+   "title": "SEJ: Martin Splitt on the Centerpiece Annotation (Duda webinar)"
+  },
+  {
+   "id": "leak:twiddler-quick-start-guide",
+   "rules": [
+    "U-73",
+    "U-96",
+    "U-103",
+    "U-116",
+    "U-87"
+   ],
+   "title": "Google internal Twiddler Quick Start Guide (2018; leaked 2019)",
+   "background": "the source of max_total and BlogCategorizer, not the DOJ documents (sources.md section 6)"
+  },
+  {
+   "id": "session:2026-10-18-live-data",
+   "rules": [
+    "U-125",
+    "U-121",
+    "U-123",
+    "U-78",
+    "U-126",
+    "U-127",
+    "U-128"
+   ],
+   "title": "setting up SerpApi, Search Console OAuth and PageSpeed Insights with the user (18 October 2026); SerpApi dropped AI Overview list items on the vaccination query"
+  },
+  {
+   "id": "session:2026-10-18-entity-apis",
+   "rules": [
+    "U-129",
+    "U-89"
+   ],
+   "title": "adding the Google Knowledge Graph Search API and Wikidata / Wikipedia with the user (18 October 2026); no card for the Cloud Natural Language API, so salience stays a manual check; first run: the brand is no Knowledge Graph entity, Wikidata gives Kala Patthar 5,645 m against 5,545 m"
+  },
+  {
+   "id": "session:2026-10-20-bing-webmaster",
+   "rules": [
+    "U-130",
+    "U-125"
+   ],
+   "title": "adding the Bing Webmaster Tools API with the user (20 October 2026); first run: Bing's search data ends 2026-05-01 and its crawl stats 2026-05-08, 1,979 URLs blocked by robots.txt, and the link API returns 0 links"
+  },
+  {
+   "id": "session:2026-10-20-seomator",
+   "rules": [
+    "U-131",
+    "U-83"
+   ],
+   "title": "adding SEOmator (local, no key) with the user (20 October 2026) after they installed Node.js LTS; first run on the homepage: score 89, weakest images 64, mobile 74, security 77, AI search 79; the one broken link was Cloudflare's e-mail protection link"
+  },
+  {
+   "id": "session:2026-10-20-paths-and-search-data",
+   "rules": [
+    "U-132",
+    "U-133",
+    "U-134",
+    "U-01"
+   ],
+   "title": "the user's request (20 October 2026): Search Console, Bing and SERP data in every brief, the SEO audit as its own gated path, and only the chosen path's steps and rules run with no step missed; first run of search_data.py: the success-rate page already ranks at 6.9 for its topic, the age-limit topic has no SERP fetch yet"
+  },
+  {
+   "id": "session:2026-10-20-extract-and-judge",
+   "rules": [
+    "U-135",
+    "U-136",
+    "U-126",
+    "U-127"
+   ],
+   "title": "the user's request (20 October 2026) that judgment rules be checked by logic, not opinion: 24 lecture rules decided by script from the brief and its extractions (K167-K186), and three judges with hidden gold items for what stays a judgment (K187); first run on the age brief found weak bridges in rows 13 and 20, rows 7 and 13 without an answering triple, and the '14 Days' link term missing from the intro"
+  },
+  {
+   "id": "session:2026-10-21-universal",
+   "rules": [
+    "U-64",
+    "U-65",
+    "U-70",
+    "U-110",
+    "U-118",
+    "U-120",
+    "U-121"
+   ],
+   "title": "the user's approval (21 October 2026) to make the skill universal ('main yeh skill sirf unke trekking company ke liye nahi banai hai'): the facts box takes the entity class's Root attributes, a place takes the measure its facts use, and examples no longer name the first client or only trekking; competitor reading and Why They Rank kept unchanged"
+  },
+  {
+   "id": "session:2026-10-25-research-steps",
+   "rules": [
+    "U-137"
+   ],
+   "title": "the user's request (25 October 2026), before ChatGPT custom GPTs shut down in December 2026, that koray make the six GPT inputs itself from three inputs (keyword list with volume, USA competitor URLs, home pages of the AI Overview's cited sites): the seven rebuilt research skills bundled in references/research/, a Python port of their page fetch, n-gram and coverage scripts, and koray_handoff.py so every output still reaches the ledger through ledger.py split; topic-based Entity & Attributes added so attributes no competitor covers are found"
+  },
+  {
+   "id": "report:slawski",
+   "title": "Bill Slawski strategy report (reports/Bill Slawski strategy.md, full archive, 2026-10-23)",
+   "rules": [
+    "U-138"
+   ],
+   "points": [
+    {
+     "point": "P-1 audience x task grid",
+     "rules": [
+      "U-152"
+     ]
+    },
+    {
+     "point": "P-2 three locations",
+     "rules": [
+      "U-156"
+     ]
+    },
+    {
+     "point": "P-3 sibling template consistency",
+     "rules": [
+      "U-157"
+     ]
+    },
+    {
+     "point": "P-4 over-coverage ceiling",
+     "rules": [
+      "U-158"
+     ]
+    },
+    {
+     "point": "P-5 brand + topic demand",
+     "rules": [
+      "U-167"
+     ]
+    },
+    {
+     "point": "P-6 URL permanence",
+     "rules": [
+      "U-154"
+     ]
+    },
+    {
+     "point": "P-7 lexical-relation pass",
+     "rules": [
+      "U-155"
+     ]
+    },
+    {
+     "point": "P-8 outbound link decay",
+     "rules": [
+      "U-182"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report:barnard",
+   "title": "Jason Barnard strategy report (reports/Jason Barnard strategy.md, kalicube.com + jasonbarnard.com, 2026-10-23)",
+   "rules": [
+    "U-138"
+   ],
+   "points": [
+    {
+     "point": "B-1 Entity Home and description",
+     "rules": [
+      "U-164"
+     ]
+    },
+    {
+     "point": "B-2 entity schema spec",
+     "rules": [
+      "U-165"
+     ]
+    },
+    {
+     "point": "B-3 entity separation",
+     "rules": [
+      "U-166"
+     ]
+    },
+    {
+     "point": "B-4 corroboration inventory",
+     "rules": [
+      "U-192"
+     ]
+    },
+    {
+     "point": "B-5 simultaneous fact change",
+     "rules": [
+      "U-183"
+     ]
+    },
+    {
+     "point": "B-6 fact correction protocol",
+     "rules": [
+      "U-193"
+     ]
+    },
+    {
+     "point": "B-7 brand SERP audit",
+     "rules": [
+      "U-191"
+     ]
+    },
+    {
+     "point": "B-8 sitelink candidates",
+     "rules": [
+      "U-163"
+     ]
+    },
+    {
+     "point": "B-9 brand-explicit nodes",
+     "rules": [
+      "U-162"
+     ]
+    },
+    {
+     "point": "B-10 review platform plan",
+     "rules": [
+      "U-172"
+     ]
+    },
+    {
+     "point": "B-11 press and mentions hub",
+     "rules": [
+      "U-169"
+     ]
+    },
+    {
+     "point": "B-12 brand images",
+     "rules": [
+      "U-170"
+     ]
+    },
+    {
+     "point": "B-13 section anchors",
+     "rules": [
+      "U-171"
+     ]
+    },
+    {
+     "point": "B-14 weakest factor first",
+     "rules": [
+      "U-195"
+     ]
+    },
+    {
+     "point": "B-15 reputation repair",
+     "rules": [
+      "U-196"
+     ]
+    },
+    {
+     "point": "B-16 credential claim format",
+     "rules": [
+      "U-151"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report:petrovic",
+   "title": "Dan Petrovic strategy report (reports/Dan Petrovic strategy.md, dejan.ai OKF bundle, 2026-10-26)",
+   "rules": [
+    "U-138"
+   ],
+   "points": [
+    {
+     "point": "D-1 grounding-likely queries",
+     "rules": [
+      "U-159"
+     ]
+    },
+    {
+     "point": "D-2 two-speed routing",
+     "rules": [
+      "U-160"
+     ]
+    },
+    {
+     "point": "D-3 snippet layer",
+     "rules": [
+      "U-146"
+     ]
+    },
+    {
+     "point": "D-4 front-load + decisive sentence",
+     "rules": [
+      "U-145"
+     ]
+    },
+    {
+     "point": "D-5 extract test",
+     "rules": [
+      "U-144"
+     ]
+    },
+    {
+     "point": "D-6 bidirectional statements",
+     "rules": [
+      "U-147"
+     ]
+    },
+    {
+     "point": "D-7 six-lens passage QA",
+     "rules": [
+      "U-148"
+     ]
+    },
+    {
+     "point": "D-8 visible by default",
+     "rules": [
+      "U-149"
+     ]
+    },
+    {
+     "point": "D-9 AI access audit",
+     "rules": [
+      "U-184"
+     ]
+    },
+    {
+     "point": "D-10 extractability audit",
+     "rules": [
+      "U-185"
+     ]
+    },
+    {
+     "point": "D-11 AI visibility measurement",
+     "rules": [
+      "U-194"
+     ]
+    },
+    {
+     "point": "D-12 AI fact audit",
+     "rules": [
+      "U-193"
+     ]
+    },
+    {
+     "point": "D-13 citation-gap PR list",
+     "rules": [
+      "U-192"
+     ]
+    },
+    {
+     "point": "D-14 blast radius",
+     "rules": [
+      "U-180"
+     ]
+    },
+    {
+     "point": "D-15 Search Console opportunity",
+     "rules": [
+      "U-181"
+     ]
+    },
+    {
+     "point": "D-16 harvested fan-outs",
+     "rules": [
+      "U-161"
+     ]
+    },
+    {
+     "point": "D-17 per-engine notes in Why They Rank",
+     "rules": [
+      "U-176"
+     ]
+    },
+    {
+     "point": "D-18 comparative rationales",
+     "rules": [
+      "U-177"
+     ]
+    },
+    {
+     "point": "D-19 test hygiene",
+     "rules": [
+      "U-190"
+     ]
+    },
+    {
+     "point": "D-20 duplicate defence",
+     "rules": [
+      "U-188"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report:king",
+   "title": "Mike King strategy report (reports/Mike King strategy.md, ipullrank.com: AI Search Manual + 65 posts, 2026-10-26)",
+   "rules": [
+    "U-138"
+   ],
+   "points": [
+    {
+     "point": "M-1 slot list",
+     "rules": [
+      "U-139"
+     ]
+    },
+    {
+     "point": "M-2 modality per sub-query",
+     "rules": [
+      "U-140"
+     ]
+    },
+    {
+     "point": "M-3 scope sentence",
+     "rules": [
+      "U-141"
+     ]
+    },
+    {
+     "point": "M-4 limits section",
+     "rules": [
+      "U-142"
+     ]
+    },
+    {
+     "point": "M-5 trade-off and intent-language sentences",
+     "rules": [
+      "U-143"
+     ]
+    },
+    {
+     "point": "M-6 passage checks",
+     "rules": [
+      "U-144"
+     ]
+    },
+    {
+     "point": "M-7 persona, need state and JTBD",
+     "rules": [
+      "U-152"
+     ]
+    },
+    {
+     "point": "M-8 seasonal page rule",
+     "rules": [
+      "U-154"
+     ]
+    },
+    {
+     "point": "M-9 follow-up questions",
+     "rules": [
+      "U-153"
+     ]
+    },
+    {
+     "point": "M-10 brand-owned comparisons disclosed",
+     "rules": [
+      "U-150"
+     ]
+    },
+    {
+     "point": "M-11 raw HTML has the content",
+     "rules": [
+      "U-184"
+     ]
+    },
+    {
+     "point": "M-12 AI-fetch speed",
+     "rules": [
+      "U-184"
+     ]
+    },
+    {
+     "point": "M-13 early answer, light chrome",
+     "rules": [
+      "U-185"
+     ]
+    },
+    {
+     "point": "M-14 heading and head hygiene",
+     "rules": [
+      "U-185"
+     ]
+    },
+    {
+     "point": "M-15 date consistency",
+     "rules": [
+      "U-186"
+     ]
+    },
+    {
+     "point": "M-16 semantic ownership and site focus",
+     "rules": [
+      "U-175"
+     ]
+    },
+    {
+     "point": "M-17 relevance checks for links and redirects",
+     "rules": [
+      "U-187"
+     ]
+    },
+    {
+     "point": "M-18 update-response protocol + regression check",
+     "rules": [
+      "U-189"
+     ]
+    },
+    {
+     "point": "M-19 rate with a range",
+     "rules": [
+      "U-194"
+     ]
+    },
+    {
+     "point": "M-20 Part A sub-query audit",
+     "rules": [
+      "U-179"
+     ]
+    },
+    {
+     "point": "M-21 co-citation neighbourhoods",
+     "rules": [
+      "U-178"
+     ]
+    },
+    {
+     "point": "M-22 positioning and claim corroboration",
+     "rules": [
+      "U-168"
+     ]
+    },
+    {
+     "point": "M-23 self-reported attribution",
+     "rules": [
+      "U-174"
+     ]
+    },
+    {
+     "point": "M-24 video brief add-on",
+     "rules": [
+      "U-173"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "session:2026-10-26-expert-layer",
+   "rules": [
+    "U-138"
+   ],
+   "title": "the user's approval (26 October 2026) to build the skill from the four expert reports with no conflict and no Koray change ('koray ka koi bhi change nah ho … AEO and GEO mein bhi harek rules use'): 68 proposals carried by U-139 to U-196 under U-138"
+  },
+  {
+   "id": "session:2026-10-28-llm-citation-test",
+   "rules": [
+    "U-197"
+   ],
+   "title": "the user's request (28 October 2026). The user had tested one page's questions in ChatGPT, Perplexity and Gemini, and every cited page was read. They asked that koray ask for the three engines' cited answers on money, YMYL, Root and UPDATE briefs, best as a doc made with the user's Claude browser extension ('chalo koray skill mein isko add karo'). Carried by U-197."
+  },
+  {
+   "id": "session:2026-10-29-citation-plan",
+   "title": "the user's 'AI Citation Strategy aur Pro-Level Skill Plan' and 'Expert Scorecard' (29 October 2026), built on the EBC trek cost test (3 queries x 4 engines, 180 quotes checked) and the EBC vaccination test (Vaccination\\geo-test-2026-10-28.md); the user asked: 'ab tumahre pass data hai chalo isko koray skill mein update karo'.",
+   "points": [
+    {
+     "point": "Layer test: facts > Koray structure > packaging; both-first; packaging conflicts with 2+ engines or queries go to the engine format inside Koray's boundary",
+     "rules": [
+      "U-138"
+     ]
+    },
+    {
+     "point": "U-140 strengthened: a confirmed format is required in the row",
+     "rules": [
+      "U-140",
+      "U-201"
+     ]
+    },
+    {
+     "point": "VERIFY -> REPLACE: every held-back number gets our own version or an owner question",
+     "rules": [
+      "U-198"
+     ]
+    },
+    {
+     "point": "Engine source preference: rules cite the official body; first-hand facts earn company citations (vaccination Q1-Q3)",
+     "rules": [
+      "U-199"
+     ]
+    },
+    {
+     "point": "'Label: full sentence' is a valid form of the Koray list rule",
+     "rules": [
+      "U-200"
+     ]
+    },
+    {
+     "point": "Pattern library with observed / confirmed / stale status; test in two other niches",
+     "rules": [
+      "U-201"
+     ]
+    },
+    {
+     "point": "Retrieval first: top 20 or a trust and brand task",
+     "rules": [
+      "U-202"
+     ]
+    },
+    {
+     "point": "Short answer, key figures, table lead sentence, style tiers",
+     "rules": [
+      "U-203"
+     ]
+    },
+    {
+     "point": "Plan, Write, Check, Fix; reviewers per expert; rule tiers; expert scorecard 8/10 each; no expert lowered",
+     "rules": [
+      "U-204"
+     ]
+    },
+    {
+     "point": "Fact lock: every draft number from the facts",
+     "rules": [
+      "U-205"
+     ]
+    },
+    {
+     "point": "Anti-repetition measured by script",
+     "rules": [
+      "U-206"
+     ]
+    },
+    {
+     "point": "Measure: publish, then the same questions at 4 and 8 weeks",
+     "rules": [
+      "U-197",
+      "U-201"
+     ]
+    },
+    {
+     "point": "Universal, locked citation audit of AIO, ChatGPT, Gemini and Perplexity: source, words, heading, format, position, EAV triple, sentence pattern, reason; patterns, never niche content rules",
+     "rules": [
+      "U-207",
+      "U-201"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "session:2026-10-30-phases-one-read",
+   "title": "the user's request (30 October 2026): Koray, the AIO / LLM experts, the competitor data collection and the API data each have their own steps and role; visual semantics is seen in the same competitor read, never a second run; every phase is locked until it is checked in code; no step is missed and nothing conflicts; ChatGPT, Gemini and Perplexity citations are read at the cited section (words, EAV, heading, format, place, reason) like the AI Overview",
+   "points": [
+    {
+     "point": "One reading pass: the competitor's above-the-fold elements are recorded in the same full read and the centerpiece reuses them",
+     "rules": [
+      "U-208"
+     ]
+    },
+    {
+     "point": "Phases with one job each, closed only by workflow.py close after their checks pass in code; next shows no later step while an earlier phase is open",
+     "rules": [
+      "U-209"
+     ]
+    },
+    {
+     "point": "LLM citations read at the cited section, not the whole page",
+     "rules": [
+      "U-197"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "session:2026-11-02-no-step-missed",
+   "title": "the user's requests (2 November 2026) after the cost-for-Indians brief: no step missed, no robotic content, competitors read well (intent, engagement, topical coverage), AI answers read well, judges once with fixes, an ID for every step and data file",
+   "points": [
+    {
+     "point": "An ID for every step and every data file, a list at the start and a full reconciliation at the end",
+     "rules": [
+      "U-210"
+     ]
+    },
+    {
+     "point": "Competitor read by agents with engagement and sub-intents quoted from the page",
+     "rules": [
+      "U-211"
+     ]
+    },
+    {
+     "point": "AI answers captured word for word, never rebuilt",
+     "rules": [
+      "U-212"
+     ]
+    },
+    {
+     "point": "The rule review is the brief's own, never copied; unrelated quotes go to the judges",
+     "rules": [
+      "U-213"
+     ]
+    },
+    {
+     "point": "The article gate blocks mechanical writing (entity name, brand, openings, keyword density) and exports only a passed draft",
+     "rules": [
+      "U-214"
+     ]
+    },
+    {
+     "point": "Judges once, two halves, gold in each, fixes written by the judges and applied by script",
+     "rules": [
+      "U-136"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "session:2026-11-08-devtools-check",
+   "title": "the user's request (8 November 2026): check the ranking pages in Chrome DevTools to see what Google valued and why they rank, for the competitors already in the brief (4 to 6 pages) and our page",
+   "points": [
+    {
+     "point": "Every competitor read in full, at most 2 further centerpiece pages and our page are checked in Chrome DevTools MCP, desktop and mobile, with one fixed extractor; the SERP shows what Google took from each page (title rewrite, bold words, snippet heading, featured snippet); a signal table marks baseline, upper-half and our gaps, patterns only",
+     "rules": [
+      "U-215"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "session:2026-11-09-visual-semantics-codex",
+   "title": "the user's request (9 November 2026): read the ranking pages' visual semantics in DevTools, add what the Codex 'why they rank' skill and its audit named, and what DevTools can add, to the universal plugin (any niche)",
+   "points": [
+    {
+     "point": "Visual semantics read in DevTools: heading hierarchy, contrast, bold, block order, captions and the sentence next to each visual, hidden text, positions of answer, table, form, price and call to action, overlays, overflow, first-screen components and main purpose, working controls (Koray's visual semantics articles and the user's reading tracker of the 9 patents and 6 papers)",
+     "rules": [
+      "U-216"
+     ]
+    },
+    {
+     "point": "Every planned link opened and its target read, the anchor compared with the target's title, H1 and headings (Codex audit: link destination)",
+     "rules": [
+      "U-217"
+     ]
+    },
+    {
+     "point": "First-party numbers read on the site's own live pages, each difference decided (Codex audit: cross-page consistency)",
+     "rules": [
+      "U-218"
+     ]
+    },
+    {
+     "point": "A rate or share claim states its denominator, period and definition (Codex measurement.md)",
+     "rules": [
+      "U-219"
+     ]
+    },
+    {
+     "point": "Section value table with observed evidence, question, assessment, confidence, label (observed, documented, hypothesis, unknown) and action; never a Google weight (Codex SKILL.md)",
+     "rules": [
+      "U-220"
+     ]
+    },
+    {
+     "point": "Each DevTools page's screenshot is looked at and noted (Codex audit: visual review)",
+     "rules": [
+      "U-221"
+     ]
+    },
+    {
+     "point": "Health, safety, legal and money guidance reviewed against its source on a YMYL page (Codex audit: YMYL safety wording)",
+     "rules": [
+      "U-222"
+     ]
+    },
+    {
+     "point": "The DevTools check also runs in the SEO audit path (the user: 'jo nahi karega audit tool woh kaha rahega')",
+     "rules": [
+      "U-223"
+     ]
+    },
+    {
+     "point": "Monitor keeps title and body changes apart, with a control and the update dates (Codex measurement.md)",
+     "rules": [
+      "U-224"
+     ]
+    },
+    {
+     "point": "Limits and unknowns register: what no tool can know, why, the route and the action (Codex SKILL.md: unknowns)",
+     "rules": [
+      "U-225"
+     ]
+    },
+    {
+     "point": "Query type mapped to page type, the main query's type served by this page (Codex SKILL.md: page-type fit)",
+     "rules": [
+      "U-226"
+     ]
+    },
+    {
+     "point": "Optional layout mock-up from the rows and the first-screen plan (Data2Website idea)",
+     "rules": [
+      "U-227"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "session:2026-11-27-human-voice",
+   "title": "the user's request (27 November 2026): our drafts end every section with a line that announces the next heading and read as AI in ZeroGPT; Koray's own svalbardi.com water articles do not; write humanized content with correct grammar that follows Koray's rules, and let the competitor-reader see for whom a page is written, whether the reader goes back to Google, and how the page is written",
+   "points": [
+    {
+     "point": "No separate bridge or summary sentence at a section's end; the next heading's word sits inside the section's own last fact (L56 [01:04], L76 [07:01]); measured on 29 Koray articles: 0 announcements, lone bridge endings 1.8%",
+     "rules": [
+      "U-93"
+     ]
+    },
+    {
+     "point": "Human voice with correct grammar: varied sentence length, the entity named once then a pronoun or synonym, sources named with their role inside the sentence, honest about thin evidence, no stock AI words, few connector openings (draft_check D18, D19, D20w)",
+     "rules": [
+      "U-228"
+     ]
+    }
+   ]
+  }
+ ]
+}

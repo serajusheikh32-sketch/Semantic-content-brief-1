@@ -1,0 +1,49 @@
+# 51-Lecture 51 - Turning Queries into Headings (5 Min.)
+
+[00:00] Hello, this is the 51st lecture of the Semantic SEO course. In this lecture we will look at another content brief and we will try to understand the methodology a little further.
+[00:09] This time we have just two columns and one of them is actually from medical news today, the other one is actually from the helpline.
+[00:15] Again, we are trying to be classified with this website but since this is one of the most comprehensive web pages according to query profiles on this specific context network,
+[00:26] we will basically actually target this specific web page but we will try to be also be related to and classified together with this specific section.
+[00:37] One more time, the queries that you have seen in this part, they are not ordered according to the volume, they are ordered according to rankings of the specific URL that appears in this area.
+[00:48] And we see that this specific web page that we are ranked out rank, it is actually ranking for the answer term, 70%, not 69, not 71.
+[00:56] We can talk about the numbers a little later because the numbers inside the queries, they affect the relevance in a really different way.
+[01:03] Sometimes it's not just about the exact number, even if the number is not exactly the same.
+[01:07] If you are using a close rated number like 71, still you can be relevant and this is about a little bit true to ranges but another topic.
+[01:16] So basically, once we start to generate questions from queries for this area, we will be creating our contextual vector.
+[01:23] But what will happen if the questions are already inside the queries?
+[01:27] In other words, what will happen if the queries are explicit question queries?
+[01:31] In this case, we will need to deepen the question context and write different variations of the specific questions as well.
+[01:40] In this case here, we ask the question in the best possible format, what is the voter percentage in body?
+[01:46] Because whenever we use this specific answer terms for this question, it will be an is sentence always, is or are, it will be there.
+[01:56] Then, after determining our specific, let's say the macro context, then we start to go variating the questions further,
+[02:05] like which organs in human body have higher voter percentage?
+[02:09] Because even if your body has a certain amount of water or percentage of water, let's say 70,
+[02:15] according to the lexical semantics, the body has different parts, but which part has what percentage of water?
+[02:22] And here we go to the organs, then we also go to the antonym of it, like higher or lower.
+[02:28] And what is the voter percentage in female and the male body or the child's body?
+[02:33] And according to what age and what conditions?
+[02:37] Then how is the voter percentage in animal bodies different from the human body?
+[02:42] Because most of these questions, yes, it always asks the human body.
+[02:46] Human body is always directly inside the queries or it is inside the query by meaning that you or we are humans.
+[02:56] But at the same time, the alternate context here, which is connected back to the actual human body, is the animal body.
+[03:03] So we go to the actual sub parts of body, which is human body, and we go to the alternates or siblings of the human body.
+[03:10] Again, we are using lexical semantics.
+[03:13] In this case, we ask animal bodies because which animal it is is not certain.
+[03:17] That's why we are trying to use the most relevant animals to the humans.
+[03:21] And we try to compare it like, is it more, is it less?
+[03:24] Then how does water help body functions?
+[03:26] And as you remember, body functions is something that we directly actually mentioned in the introduction part of benefits of drinking water.
+[03:35] It is also mentioned in the water intake in this area, too.
+[03:39] How much of your body weight is water, which is a different variation of the same question.
+[03:44] But this time we don't talk about the percentage.
+[03:47] We talk about the kilogram, which or LBS, et cetera, whichever you use.
+[03:53] And in this case, imagine that neural matching or end type matching will be changing because measurement unit that we are using changes is not a percentage anymore.
+[04:05] Then we ask, does drinking water help for weight loss, which is another topic which goes to the benefits of drinking water, which is our root of the semantic contact network.
+[04:16] What is the optimum percentage for water in the body?
+[04:20] And here we talk about actually the optimum water take and also the benefits that will be coming from that, which is that's why we keep it closer to this specific anchor text.
+[04:30] As you see, we have used only a single anchor text and it doesn't appear in our macro context.
+[04:34] It's coming from the supplementary part of the content and also the micro context.
+[04:38] And it is coming from a Boolean question with an H4 because we want it to be even more specific or the precise or the specific anchor text as well.
+[04:49] And in the next lecture, we will try to examine our contextual hierarchy and the structure.
+[04:56] For instance, here we have some doctor names or some sentence examples and a little bit deeper, because this time our contextual vector is shorter.
+[05:04] But when it comes to the structure, it's more deeper and we will look at that. Thank you.

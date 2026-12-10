@@ -1,0 +1,100 @@
+# 77-Lecture 77 - Page and Segment-side Context, Answer, Topicality Terms (8 Min.)
+
+[00:01] Hello, this is the 77th lecture of the Semantic SEO course. In this lecture, we will be examining our specific first sentences for all these list items.
+[00:09] In every list item sentence, we are directly connecting our specific contextual term to the directive water intoxication.
+[00:17] And at the same time, if you check our page-wide contextual verse here, we will realize that drink too much water.
+[00:24] It will be appearing all the page sections, nearly all paragraphs or nearly all the sentences all the time.
+[00:32] But if you look at our specific list items, you will realize that we usually have a definitional sentence and it is always connected to water intoxication
+[00:41] with the confusion or double vision or drowsiness or other types of connected symptoms.
+[00:47] And whenever we have a certain type of symptom, we have some verse that will be appearing here together with water intoxication
+[00:53] and some of them won't be appearing here. So first we actually adjust our distributional semantics.
+[00:58] Then we start to actually examine or let's say adjust our second's modeling by telling mild, severe or let's say rare symptoms or mild water intoxication.
+[01:10] And then we also start to give different types of numeric values, e-measurement units or conversions or resources as well.
+[01:17] So if I come to the bedroom trip frequency here, you will realize that we have talked about bedroom trip frequency before.
+[01:24] And in this section or in that section, basically we define this specific thing and after defining it, we directly explain normal bedroom trip frequency,
+[01:36] which is a different type of phrase seconds and also the unique engram that we have used in this area.
+[01:42] And inside the information graph or in the context of knowledge-based construction, we should understand one more thing.
+[01:48] To be able to create a successful semantic content network, it is not always about internal links.
+[01:54] It is about internally aligned information.
+[01:58] In other words, if I define bedroom trip frequency or bedroom trip in another webpage, whatever I tell here, it will be aligning with that.
+[02:08] And the search engine will be taking this paragraph in the context of water intoxication.
+[02:12] And whenever we use this specific phrase in another webpage, they will be taking this specific phrase in the context of that macro context.
+[02:20] But still the information that we are giving in this area, they will need to be aligning together.
+[02:25] So in this case, here too, we tell that it is one of the symptoms for water intoxication.
+[02:30] We classify it as normal or non-normal.
+[02:33] Then we give some certain type of numeric values and ranges.
+[02:36] We start to give the factors for that.
+[02:38] And we start to talk about hydration levels or the consumption of diuretics.
+[02:43] And here we give the examples of these specific class.
+[02:46] Then we use AND or OR context underlying medical conditions.
+[02:50] If you are going to the bathroom more than 10 times within a 24-period, it's an early signal of water intoxication,
+[02:56] which means this is an early symptom at the same time.
+[02:59] If you are drinking too much water, you will likely need to go to bathroom a lot more,
+[03:03] according to Dr. Ananya Mandel from the West Bengal, India.
+[03:07] And we have further information here for other connected contexts.
+[03:13] But my main point here is, if we have used this concept in another webpage, if we defined it,
+[03:19] you will need to align the information and you will need to expand it further.
+[03:23] If we have used it together with the water intoxication or over-hydration or different types of let's say benefits,
+[03:30] harms or the risks, all these things will be evaluated together.
+[03:34] The important thing here is, giving the most relevant and contextually related section,
+[03:40] together with a specific macro-context.
+[03:43] In another macro-context, you can use this specific section with a different type of distributional semantics
+[03:49] and second-class modelings and also semantic role labels as well.
+[03:54] So, drinking water without necessity, for instance.
+[03:58] In this area too, we give a definition, then we further expand it.
+[04:02] And these expansions too, they are representative.
+[04:05] For instance here, we just gave the normal bathroom trip frequency,
+[04:09] but we can actually give the excessive ones.
+[04:11] In this area, we directly tell how to decrease the effect of the symptom,
+[04:14] and here we give a kind of suggestion for it.
+[04:17] We can actually give suggestions for athletes, models, older senior athletes or toddlers, teenagers, etc.
+[04:27] But then, it will be an article just about the bathroom trip frequency,
+[04:31] and this is not our main context here.
+[04:33] That's why again, one more time, we give the representative answers.
+[04:36] The same thing happens here too.
+[04:38] Drinking water, necessity we talk about,
+[04:41] and it is also connected to actually how much water or daily water intake calculation.
+[04:46] That's why we give a calculation formula.
+[04:49] Then at the same time, one more time, we cite this specific doctor, which is important,
+[04:53] and to decrease the negative effects of drinking too much water,
+[04:56] connected to here, which is an early symptom,
+[04:59] which is connected to per save or per saving the specific symptom,
+[05:05] or how frequently it can be seen section is related to actually giving further information in these areas too.
+[05:11] When it is seen, how to observe, how to prevent.
+[05:14] This is always our contextual flow in these bottom parts.
+[05:18] And here too, directly we give actually certain types of suggestions or the conditions,
+[05:23] like if you feel thirsty, it is safe to assume that you need to drink more water to be properly hydrated.
+[05:29] But if you do not feel thirsty, drinking water without any need is a sign of over-iteration
+[05:33] can quickly lead to the water intake calculation.
+[05:36] And it continues like that.
+[05:38] If I choose a random one, muscle cramps or colorless hands and feet and lips,
+[05:43] lips for double vision.
+[05:45] Sorry for this voice if you hear that, because my cat is just shallow, is below and hitting me.
+[05:53] As mentioned earlier, water intoxication often feels similar to alcohol intoxication,
+[05:58] especially in the ways it affects your mental processing.
+[06:02] Mental processing, one more time, it is actually explained here like the,
+[06:08] let's say, brain functions, which is related to the micro-context area here.
+[06:13] If you are experiencing water intoxication,
+[06:16] your vision may become affected as it does with the drinking alcohol.
+[06:22] This section is important because if double vision is connected to the multiple other aspects
+[06:27] or multiple other conditions, it's important to use the same root word,
+[06:33] like let's say a different context, but test management, project management
+[06:38] or team management, business management.
+[06:41] Water intoxication and alcohol intoxication, they are actually sibling terms to each other.
+[06:46] In both ways, we are using a certain type of fluid overly or too much.
+[06:52] In this case, they have a common symptom.
+[06:54] That's why we are connecting it to the here.
+[06:56] But we don't open a new page for that because it's not relevant to our source context.
+[07:01] It could be, if you will continue to create our topical map further
+[07:05] because we have non-alcoholic drinks and the mocktails inside our topical map.
+[07:09] If you would like to go further, we could talk about the alcoholic drinks
+[07:12] and the recipes as well, but it will be a little bit too distant
+[07:15] and no need for that, at least for now.
+[07:18] If you are experiencing water intoxication as we tell,
+[07:22] in this case, choosing the right predicate section is important here,
+[07:26] experiencing water intoxication or other types of specific verse we can use.
+[07:33] Sometimes I use this type of extensions to find certain type of synonyms,
+[07:37] like living, feeling, undergoing, or encountering, etc.
+[07:40] There are many other synonyms that we can use for a certain type of context.
+[07:45] In the next lecture, we will examine our supplementary content
+[07:49] and from there, we will continue. Thank you.

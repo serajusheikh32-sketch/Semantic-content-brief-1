@@ -1,0 +1,75 @@
+# 60-Lecture 60 - Creating Information Extraction Points (6.30 Min.)
+
+[00:01] Hello, this is the 16th lecture of the Semantic SEO course and in this lecture we will try to
+[00:07] understand the contextual structure that we have created for the drinking hot water article
+[00:11] and the contextual domain. One more time we directly start with the definition of the drinking
+[00:16] hot water and here we define hot water and also drinking hot water in the context of predicate
+[00:23] drinking hot water and also the type of drinking water which has the state of being
+[00:29] hot or boiled or something similar. Then we give the main health benefit of drinking it,
+[00:35] main risk, what body parts are mostly affected from it, who should and not also, not drink
+[00:42] hot water, mention researchers and universities, we give a comment to our expert authors here,
+[00:47] explain how it affects the body functions and explain how it changes mood, brain functions
+[00:52] or the physical performance and again all these things are some certain annotations
+[00:56] to the first anchor text targeted article which is the root of the semantic content
+[01:00] network. Give one misunderstanding about it, again we are making a notation to the R actual
+[01:06] middle ground, give ideal temperature for water and its main reason and give the best
+[01:11] time for it and tell whether time affects the ideal temperature or not. So basically
+[01:16] this is a kind of summative area with the key points and again we explain the abstract
+[01:23] summary and you should remember it a little further. In the incoming modules we will have
+[01:27] more explanations and examples and the rule sets for these concepts. Once we asked what
+[01:32] are the benefits of drinking hot water we directly give a list definition and listing
+[01:37] in this area too, based on all these lists will be the same with this list. The purpose
+[01:42] of giving the same list inside headings and also inside the group or question is actually
+[01:47] increasing the chance of getting a feature snippet because here we are able to give the
+[01:52] specific answer earlier and most of the time processing the headings as a feature snippet
+[01:58] gaining opportunity it is a little harder. That's why we usually try to use this structure
+[02:04] too and I will suggest you to give always a summary in your age 2s for all the age
+[02:10] 3s as we say it before too because this is a summary for entire article, this is
+[02:15] a summary for its own group. Then we configure and order everything according to their prominence
+[02:23] and the popularity and connections to the other types of situations as well. For instance
+[02:27] digestion actually it is one of the important sections here and it appears many times inside
+[02:32] the queries. Plus it's also related to the constipation which appears in this article
+[02:37] too. So if you don't create the brief only for this article we remember the previous
+[02:42] briefs that we created too and we always consolidate the context while distributing the relevance.
+[02:49] And in this area directly we tell, explain the each benefit, role of hot water for that
+[02:55] benefit, how it helps, the process of this specific benefit happens, importance of that
+[03:01] specific benefit for instance why the digestion section here is really important. Then for
+[03:06] A5 we tell that police connect everything to the ACID reflux while mentioning it and
+[03:12] here we talk about to relieve the discomfort basically. For the A7 we talk about again
+[03:19] the blood pressure as in the cold water and as in in the root article too. Mention
+[03:24] for every section whether there is a meat or not, drinking hot water can assist to
+[03:28] relieve the discomfort because of X and Y. But for the situation that P is more than
+[03:34] C degree it doesn't affect it thus believing that hot water blah blah blah. So the purpose
+[03:41] here is that since the hot water changes from person to person there are queries about it
+[03:45] and that's why we are trying to reflect these specific misunderstandings for every benefit
+[03:51] too. Yes it is a fact that these things are coming from the hot water benefits but
+[03:57] after a certain type of degree it might not be happening as well because imagine that
+[04:02] you are trying to drink, drink a kind of 200 Celsius degrees of water. Unfortunately
+[04:10] you would be dead. The thing here is that it's hot water right? 200 Celsius degrees or
+[04:16] let's say 1000 Fahrenheit. So I am trying to democratize every measurement unit here
+[04:23] since we have a diverse audience. But basically if it is too hot it's not beneficial anymore.
+[04:28] So in this area there is a misunderstanding too and here we try to clarify it further
+[04:33] for certain types of degrees as well. And the reason that we put the misunderstanding
+[04:40] to the end it is coming from queries one more time as well. Then we ask the misunderstanding
+[04:46] one more time and we want another list here but just for the misunderstandings and
+[04:51] they will be connected to these areas as well. So when we ask the risks, risks of
+[04:56] hot water should be given in a paragraph, burning, damages and etc. Because we don't
+[05:01] want to increase this importance on that level because they don't appear in the
+[05:05] queries that much. That's why we give most of the weight here and we use
+[05:10] actually the correct format here and here we just give a certain type of
+[05:14] paragraph. But at the same time for certain types of the misunderstandings
+[05:19] we try to unite it or we try to put it for the context of
+[05:25] misunderstanding and also the possibility and the really risky
+[05:28] situation. Since this is a really risky situation we open one more in the
+[05:33] volume question section because we want to explain it in a short but also a
+[05:37] little bit certain way. The beliefs section is united with the studies
+[05:42] because it's a misunderstanding and also there are some proofs on the studies
+[05:46] that show the situation might be happening. That's why it is not under
+[05:49] this. It's under that area but it has still a connection and when you look at
+[05:54] this border and also the bridge it has a connection here and is a connection
+[05:58] here too. We slowly actually create a kind of transition to the
+[06:04] other sections. Then we ask the ideal temperature and again here we will tell
+[06:09] that this is the ideal temperature and above that it is actually it can be
+[06:13] considered after a point as hot and then we give actually why directly it is hot
+[06:19] as well. So in the next lecture we will finish this area a little bit
+[06:24] further and then from there we will see a few more please. Thank you.

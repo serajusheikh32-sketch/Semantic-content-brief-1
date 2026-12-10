@@ -1,0 +1,14 @@
+{
+ "model": "sonar",
+ "choices": [
+  {
+   "message": {
+    "content": "Mera Peak is 6,476 m high [1]. The best season is autumn [1][2].\n- Permits are needed."
+   }
+  }
+ ],
+ "citations": [
+  "https://a.com/mera",
+  "https://c.com/season"
+ ]
+}

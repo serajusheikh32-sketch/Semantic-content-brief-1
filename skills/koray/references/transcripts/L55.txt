@@ -1,0 +1,77 @@
+# 55-Lecture 55 - Consolidating Contextual Relevance (6 Min.)
+
+[00:01] Hello, this is the 55th lecture in the Semantic SEO course. In this lecture, we will examine
+[00:06] the queries a little bit further. Then from there, we will look at the contextual vector
+[00:10] one more time, and then we will examine the contextual substructure that we have created.
+[00:15] From time to time, to be able to create a proper contextual vector, I actually check the queries
+[00:20] in a different way. For example, when you look at those specific query networks that are
+[00:26] coming from the rankings of these two URLs, sometimes you can just check the variations
+[00:32] of the words and their count inside the queries as well. For instance, when we search for the
+[00:37] word actual harm, we see that it appears only probably maybe one time and the other
+[00:42] one is directly inside our structure. And when we search for the risk, for instance,
+[00:47] for the time we are getting and most probably decision three or two, since we also have
+[00:51] the word inside our brief as well. And we search for also disadvantage and it comes more.
+[00:58] The reason that actually we have used the word disadvantages and also the risks is that
+[01:03] it is coming from these queries because they both appear inside the queries. And the
+[01:07] reason that we go with the risk rather than disadvantages is that it is coming from the
+[01:12] nature or let's say the context and the theme of the verse. The word disadvantage
+[01:17] is a proper word for the team or let's say for the commercial team because products or
+[01:23] the services or the clothes might have most of these advantages. But when it comes to
+[01:28] the health related things, mostly you should go with the word risks. That's why even
+[01:33] if people search for disadvantages, we include it, but we prioritize the risk and the same
+[01:39] situation will be happening in different types of content briefs as well. When we search
+[01:43] for the word, let's say the baby, it appears on the one time and the infant, it appears
+[01:48] a few times. The word cat appears three times and a dog appears four times. And the reason
+[01:53] that actually we use the word pet, should pets drink cold water, it's coming from here.
+[01:58] I didn't ask the two different questions here like should dogs, dogs during cold water,
+[02:04] should cats during cold water, etc. These are animals which means that they are distant
+[02:10] from the you. And I don't want to give higher contextual coverage to the animal context
+[02:16] in this specific article. And this one here actually, I asked the question just with
+[02:21] the word pets as a grouper and inside the methodology, we will be going further or
+[02:26] with more details. And when it comes to the word, for instance, warm 85 times, it actually
+[02:32] appears the word hot appears more than 100 times. But still, as you see, just
+[02:36] by looking at the queries, I didn't include them that much in this area, I just include
+[02:42] it at the end because I wanted to open a new a new section or a new page for that. One
+[02:49] of the reasons for that is if you look at the queries, you as you see that these pages
+[02:53] don't rank for these queries in a really good way. And the second thing is that the
+[02:58] reason that I keep these specific Boolean question content brief short and dense is that it's
+[03:06] not a quality note. It's basically just a single question answer page, which means that
+[03:11] it can't be a quality note. And if you tell me what a quality note is, it's the web page
+[03:16] that we will be actually proving our quality and overall authority compared to the other
+[03:22] websites. And quality notes are extremely long and detailed. But when it comes to this
+[03:27] type of Boolean question web pages, therefore ranking only for that specific question. That's
+[03:32] why I didn't include both of the cold and hot water together in the macro context, I
+[03:37] just use the hot water inside my actual supplemental supplementary content directly. And when we
+[03:43] look at to do our article methodology here, basically, we tell that it's a general introduction
+[03:49] part and the reasons, importance or the popularity, or some other sections directly are added
+[03:54] here. In normal conditions, actually, here, we, we can actually add more and more details.
+[04:00] But since it's not a quality note, we don't go with that. And when we tell the actual
+[04:05] general introduction, basically, it's, it's easier to use it. Because to this point, the
+[04:11] authors and the, let's say the management of the project, since it has more experience,
+[04:17] we don't need to repeat everything with every detail all the time. And for the next one,
+[04:22] we talk about risks of the cold water should be given in a paragraph. Again, we use a
+[04:25] paragraph and the parts of the bodies that are affected by the cold water should be
+[04:29] given. In this area, we talk about the tooth, heart or the blood pressure types of
+[04:34] contexts, which means that we will need to include these specific phrases. And every
+[04:40] body part or the most important body parts, they will need to be given and the
+[04:43] teeth or the tooth, if we check that too, tooth appears 12 times, teeth appear seven
+[04:48] times as well. And if you look at here too, stomach appears 35 times, but usually
+[04:53] the stomach appears together with also with the hot water or the warm water as
+[04:58] well. And that's why you will need to differentiate it from that. So checking
+[05:02] the number is not good enough. This is just for using distributional semantics
+[05:06] sometimes in a quick way. And when you look at it here, you see that actually
+[05:12] we give the format have to answer, then we give further information like
+[05:15] does drinking cold water burn calories, for instance, we add one more question
+[05:20] and the person once they actually add this question, like does it help for
+[05:24] lose weight? Then we ask one more preceding question and we also ask for
+[05:28] it and burning calories is a context turn that is related to the actual lose
+[05:33] weight. It's like the next step of the losing weight or the reason for losing
+[05:37] weight as well. So the article methodology that we created in this
+[05:40] area, mostly it's coming from this part and this section. Sometimes we use this
+[05:45] type of numeric values and the statistics to be able to shape this
+[05:50] part too. And as you see, not just based on that, according to the relevance and
+[05:56] according to the topical map or the strategy that we are creating for taking
+[05:59] the authority state of the competitors, we try to prioritize certain sections and
+[06:04] we always don't include everything inside the macro context. In the next
+[06:09] lecture, we will check a few more sections in this area and then from
+[06:12] there we will continue. Thank you.

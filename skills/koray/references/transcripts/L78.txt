@@ -1,0 +1,86 @@
+# 78-Lecture 78 - Question and Answer Formats with Neural Matching (6 Min.)
+
+[00:01] Hello, this is the 7th to 8th lecture of the Semantic SEO course. In this lecture we will
+[00:04] come to examine our supplementary content. If we ask a border question in terms of
+[00:09] contextual border, like how do scientists define water intoxication, the purpose
+[00:13] here is helping us to use different types of measurement units as here. If
+[00:18] you're able to use more measurement units than your competitor, it is a positive
+[00:22] thing because whenever you use a measurement unit, it means that you are
+[00:26] using a different type of entity, a different type of, let's say,
+[00:31] specific unit. Whenever a unit changes in the context of neural matching, you will
+[00:35] be opening new connections to the different types of entities as well. And
+[00:39] we use different types of researchers, journals or the universities in this
+[00:43] area too. If you go to the next question like why is electrolytic loss
+[00:48] related to water intoxication, here for instance we tell connection with the
+[00:53] milligrams. And if you read here, electrolytic loss is related to water
+[00:56] intoxication and directly we are using our question format. As the excess water
+[01:02] dilute the body's natural storage of salts including electrolytes. In this part
+[01:06] I wanted to use salts together with the electrolytes because I gave the
+[01:09] specific electrolyte here, then I actually use a specific concept or the
+[01:13] context term too. Certain high TDS mineral waters or sports drink can help
+[01:19] athletes replace electrolyte if they suspect they are overheated during
+[01:23] physical activity. Journal article from Cleveland Clinic Foundation knows that
+[01:28] if water intoxication has progressed to four, these drinks will not help. The
+[01:34] only rapid, let's say, method for raising the serum sodium concentration is
+[01:38] the administration of 3% of saline. One important thing here is that
+[01:42] sometimes to be able to associate it with a specific type of
+[01:46] researchers, I use certain type of sentences from these researchers by
+[01:51] coating it with the quotation marks. If this specific section also appears in
+[01:56] their research and if I also cite them, it's a direct signal that actually
+[02:00] there is a certain type of research here. Another thing here is that we
+[02:03] didn't directly use the milligram but the percentage in this section it will
+[02:07] be covering it as well. And here we actually give the roles of the
+[02:10] electrolytes or the types of them at the same time in the context of water
+[02:16] intoxication together here in the form of image as well. So one is water
+[02:22] intoxication. Common question which is asked in this area and we give two
+[02:26] different type of events here, sports events and the military training. And
+[02:30] if you look at these specific sections like BBC report something, marine
+[02:34] course, marathon race and we always numeric values or the dates or
+[02:38] weights and different types of measurement units which actually shows
+[02:43] that there is an actual research behind these things. It's not like a random
+[02:48] generative AI has written it. How to calculate the correct water intake? One
+[02:52] more time we have if not exercising and if exercising and it should be
+[02:55] similar to you, to this part as well. And here we have the lifestyle exercise
+[03:00] and here we have one more time actually have if not and if exercising
+[03:03] as well. And here we actually have a page for let's say water intake
+[03:08] calculator and it will be going to actually water or the amount of water
+[03:12] that we will need to be taking and there actually these things will be
+[03:16] expanded even further. If you open it for instance how much water should
+[03:20] you drink a day which will be coming to do actually this specific
+[03:24] article one more time. Basically we are using different types of anchor
+[03:27] tags for the same thing. The thing is normal conditions, a calculator
+[03:31] should exist in this page. But since we didn't code one we actually
+[03:36] have written all the possible ways for everyone with all the possible
+[03:40] factors and we use the page in that context as a calculator. But if you
+[03:45] have a real calculator of course it will be very much better too. What is
+[03:49] the opposite of water intoxication? This is directly a synonym with this
+[03:53] water dehydration basically. And here we talk about the dehydration and
+[03:58] one more time we have a different content brief that creates this
+[04:01] specific article in a similar way as well. And can water intoxication be
+[04:06] seen in animals? And directly we tell yes then we also use the same
+[04:10] modality as you see here too. And we have different types of animals
+[04:16] too because if we are not able to deepen the context by giving all
+[04:23] the animal types, birds, dogs, cats, etc. or some forest animals as well
+[04:29] we want to give the most representative ones. In this case the most
+[04:31] representative animal is usually the pets which are dogs and the cats
+[04:36] and we are using especially them to be able to explain these
+[04:40] contexts there as well. If you go to the can water intoxication affect
+[04:44] babies? Now water intoxication can affect babies.
+[04:47] According to an article in Berkeley Scientific Journal, John Hopkins
+[04:51] Pediatric Center reported that they see at least three to four cases of water
+[04:56] intoxication among infants every summer. And one more time
+[05:02] here we directly have a quotation mark as well which we have common
+[05:07] word seconds as here too. So in this section we have different types of
+[05:12] conditions for babies or their let's say
+[05:17] ages in terms of being a certain type of mount
+[05:22] while growing up and we explain them with different types of ranges
+[05:26] as well. How to treat the water intoxication which is the last part
+[05:30] and here we use instructions directly in a let's say brief way as well.
+[05:36] So this is the overall article here that comes from this specific
+[05:41] brief but further examination of course will be
+[05:44] needed to be able to understand everything in that area because you
+[05:48] only to read every sentence. Since I am trying to keep every lecture
+[05:51] short it's not possible for me to read everything one by one
+[05:54] but at this when I give you the article revision videos you will be
+[05:58] able to see some other sections in a better way as well.
+[06:02] Thank you

@@ -1,0 +1,309 @@
+# 82-Lecture 82 - Topical Map Creation for Multiple Source Context (14 Min.)
+
+[00:00] Hello everyone, this is the 82nd lecture of the Semantic SEO course. In this lecture we will be creating a new topical map especially for the topic of glasses.
+[00:07] But the thing is, I didn't choose a specific type of source context here, so I will give that choice to you this time.
+[00:13] According to the source context that we have chosen, or you have chosen, you will need to change the order of the sections inside this topical map and you will need to expand further sections even further and further.
+[00:23] And when it comes to glasses, there might be many different contexts there. You might be a manufacturer, you might be a scientist or you might be an affiliate, you might be an e-commerce brand or you might be just a seller aggregator or local shop or many other things.
+[00:36] You might be an optometrist, eye doctor or eye health center just for the kids or maybe also adults too.
+[00:42] Or you might be a stylist just for the actually glasses at the same time. But semantically to define a proper business model you will need to understand the query semantics heavily.
+[00:52] And this will be a kind of test for you. You will need to send your thoughts, opinions after you make the changes on this specific topical map.
+[00:58] So, once we start this specific topical map you will realize that we start from the types of the glasses and the frames.
+[01:03] We use the glasses and the frames sometimes synonym for each other and sometimes also complementary to each other in terms of lexical relations.
+[01:09] Then we go for the aviator glasses, why favorite glasses, cat eye round, rectangle oversized glasses in terms of the dimensions of the glasses.
+[01:16] That's why we actually bolt around glasses at the same time. Horn ring glasses, semi ring glasses or dimless glasses, they are also a group.
+[01:24] Sport glasses and safety glasses are together for each other as they are closer to each other as well.
+[01:29] As a note here, the semantics or changes, they use many types of methodologies for interpreting the words and in reality shield glasses might not be about even safety at all.
+[01:38] But still I will suggest you to use it together with the sport or safety at the same time.
+[01:43] And reading glasses and computer glasses and blue light blocking glasses, they are close to each other.
+[01:47] Glasses and grading glasses, polarize and tinted glasses are clear and translucent glasses.
+[01:52] They are closer to each other as well because they will be relevant to each other.
+[01:55] At the same time we see more geometric or hexagon glasses. They are similar to each other or closer to each other.
+[02:02] Geometric one actually can come closer with the dimension section at the same time.
+[02:06] They want to keep it separate than others because they are not used that much or correlated that much on the other types of documents.
+[02:13] And I need to be a little bit similar to the other documents but also the unique.
+[02:16] And geometric glasses is not directly a glass type for face shapes which will be connected to the next sections of the topical map at the same time.
+[02:23] Vintage glasses, classic glasses and disposable glasses.
+[02:25] They are also closer to each other at the same time.
+[02:27] Now we go for the actual genders or demographics like woman, man, children or old man.
+[02:32] I didn't go for the old woman this time.
+[02:34] And you can also, in the future sections, you will also see some glasses for bold man.
+[02:39] But it will be under the styles section rather than actually directly the genders area.
+[02:43] And I can also tell that bold man is not about demographics.
+[02:46] That's why it's under a different part and it will be closer to the actual hair or beard styles part in the outer section of topical map.
+[02:53] And we have the prescription glasses, sunglasses.
+[02:55] Now we slowly go for also the history of the eyeglasses or the first glasses, virtual try on for glasses and sunglasses.
+[03:01] And now we come to the face shapes.
+[03:02] As you see, I have bolded many sections in this area because they can be expanded further.
+[03:06] At the same time, their order might be changed as well.
+[03:09] And we go to the face shapes and the glasses, oval face, square face, round face, diamond face shape.
+[03:14] And pure face shape.
+[03:15] These are the main ones and they have used together at the same time too.
+[03:18] And we have the glasses for astigmatism which will be actually expanded further.
+[03:22] And that's why here we actually made many searches.
+[03:25] And glasses for visually impaired people, it is closer to astigmatism in the context of the health,
+[03:31] like the motion sickness glasses or glasses for headache or the moisture chamber glasses,
+[03:35] which is the end of the or outside of the health.
+[03:38] That's why it is at the end.
+[03:39] And we actually put the asium with glasses to a different segment too.
+[03:42] And eyeglass repair is another segment.
+[03:44] But it is closer to the essential parts and the components of the glasses.
+[03:46] And this is where actually we start to use lexical semantics a little bit further.
+[03:49] And then we start with the lenses.
+[03:51] Lenses is the most important part and component of the glasses,
+[03:54] since most of the pricing is coming from that area.
+[03:56] It's the most technological section as well.
+[03:58] And we also a little bit mentioned, let's say, the hinges or semi-screws,
+[04:02] head arms or nose pads or some other types of, let's say, sections of the glasses as well.
+[04:08] From there we go for, let's say, in terms of the lenses,
+[04:11] we go for anti-glare lenses, anti-secret lenses, anti-blue light lenses, aspect lenses,
+[04:15] which is connected one more time to astigmatic glasses too.
+[04:19] And befocal lenses and some others.
+[04:21] According to the lens types that we have actually mentioned,
+[04:23] we go up and we bolt some certain types of glasses because
+[04:27] we don't need to open a new page for every type of lenses, basically,
+[04:30] because they will be used together.
+[04:32] According to the query context and the query, let's say, correlations
+[04:36] and query semantics, we unite them too.
+[04:38] So conference, contrast enhancing lenses or colored lenses,
+[04:42] they are used together too.
+[04:43] We put the full rim glasses directly here
+[04:45] because it is more related to the lenses section compared to the others.
+[04:49] Then we also go for gas permeable lenses, RGB or GP,
+[04:55] contact lenses at the same time because it's connected to the contact lenses
+[04:58] and morally or a bit more.
+[05:00] And we go for also high contrast lenses and we add different,
+[05:04] let's say, connections like high definition lenses
+[05:06] or high index lenses at the same time.
+[05:08] And we ask the question of polycarbonate,
+[05:10] what is the polycarbonate because it's connected to high index lenses,
+[05:13] we actually create a subsection directly inside the high index lenses too.
+[05:16] And we made contrast enhancing lenses also another section as well.
+[05:19] We go for hard lenses or soft lenses,
+[05:22] intercolor lenses or IOLS lens types or the subsections for that as well,
+[05:27] like for cataracts or for different types of health issues,
+[05:30] which is signaling the high health section
+[05:32] and can be connected to actually another source context at the same time.
+[05:35] According to the source context that we are choosing,
+[05:37] the outer and the core sections of this topical map will be changed too.
+[05:42] So mid-route lenses we mentioned based on the elevated health situation
+[05:45] and we go up and which has chosen the mid-route lens as well for connection,
+[05:49] night driving lenses or photochromic lenses,
+[05:52] polarized lenses, progressive lenses,
+[05:54] which is connected to progressive glasses as well,
+[05:56] prescription lenses and prescription glasses
+[05:59] will be connected to each other too.
+[06:01] We will also see the content variation for this topical map for the route
+[06:04] and route will be so diverse for,
+[06:07] and we will basically have multiple source contexts for that route
+[06:10] and you will be able to realize that too.
+[06:12] Then we also have added a comparison with focal,
+[06:14] theoretical or progressive lenses comparison at the same time
+[06:16] when we go for the transition lenses.
+[06:18] As you see, this is a little bit long as a deep topical map,
+[06:22] but it can be even made six times bigger than this.
+[06:25] And we go for the eye anatomy and how does eye work?
+[06:27] Evolution of eye foods and vitamins for eye health
+[06:30] and we go for all of them.
+[06:32] You should understand that even just for the vitamins for eye health
+[06:35] or specific type of foods for eye health,
+[06:37] we can even expand these sections further.
+[06:39] But if you do that, you wanted to choose multiple organs.
+[06:41] You can't open these pages just for the eye.
+[06:44] That's why I don't go deeper on that part for now.
+[06:47] And then we actually go for the essential parts of the glasses
+[06:50] a little bit further and from there,
+[06:53] actually it will be connected directly to the brands of the glasses
+[06:56] because according to the brand,
+[06:57] all these components will be changing in terms of pricing
+[06:59] or materials or design and style.
+[07:01] As far from every part of this planet,
+[07:03] we are putting all these brands in this area
+[07:05] and we will be processing them different types of macro contexts
+[07:08] or basically context mixes.
+[07:11] You can focus on the best glasses from these brands
+[07:14] or you can focus on the luxurious one.
+[07:16] You can compare all these brands to each other.
+[07:18] As I say, according to the source context,
+[07:20] it will need to be changing at the same time
+[07:23] or you can create just e-commerce category pages for them.
+[07:25] If you are an e-commerce brand, if you are an affiliate,
+[07:27] you can focus on the reviews
+[07:28] or if you have a kind of comparison segment or the context,
+[07:32] it might be different.
+[07:33] If you are a brand like that,
+[07:34] you can actually rank for your competitors
+[07:37] like Zeiss Eye Wear alternatives.
+[07:39] It will be a good query to rank if you are competing against them.
+[07:42] Then we go for even the eye exercises, eye discharge,
+[07:46] mucus in eye which is connected to one more time actually
+[07:48] to do a little bit the health context
+[07:50] and we go for etymology and meaning of the eye.
+[07:52] Difference between spectacle and glasses
+[07:54] will be connected there to definitions.
+[07:56] As I say always, it's really, really important.
+[07:58] From there, I want to tell that we even go for superior eyes.
+[08:02] This part is important.
+[08:03] We know that it's not the real eye
+[08:05] that we are actually focusing on.
+[08:07] We can put the glasses on the spiritual eyes,
+[08:09] but still when it comes to the vision or the sight,
+[08:12] these things are connected to vision, meaning of the vision
+[08:15] and connected to the spiritual eye at the same time
+[08:17] and I will need to make a distinction for a semantic brain
+[08:20] or let's say knowledge base that works at the background.
+[08:23] We go for the eye health and this section is really detailed.
+[08:26] Optic nerve and when it comes to these things,
+[08:28] you can focus on treatment symptom.
+[08:30] The best glasses for a specific disease,
+[08:32] micro-context is up to you.
+[08:34] According to source context,
+[08:35] you will need to change it further and further.
+[08:37] If your competitor is too strong,
+[08:39] I would suggest you to choose actually some middle grounds
+[08:41] that you can actually build your authority on,
+[08:43] then you can actually go for the higher ground
+[08:45] after a certain amount of hysterical data as well.
+[08:48] Optic nerve, retina, macular, road cells,
+[08:50] cone cells, lens, cornea, iris, propels,
+[08:52] or chroyate, optic disc, optic chasm, optic tract,
+[08:55] and many things there.
+[08:57] I am not even able to read loudly.
+[08:59] Usually, I read these things from internal voice.
+[09:03] Then we go for, one more time, the anatomy of the eye.
+[09:05] Together, we also go for diagram in a different way.
+[09:08] And superior optic muscle.
+[09:10] And then we realize that actually superior and inferior
+[09:12] optic muscle should be in the same page.
+[09:14] That's why we connect them to each other in the parentheses.
+[09:16] Then the carnicle, clinical, and the blood vessels of the eye.
+[09:20] We mentioned them.
+[09:21] Since we mentioned the blood vessels of the eye,
+[09:23] we also actually ask some sub-questions
+[09:25] for our design for the outer section of topical map
+[09:27] like anatomy of head, anatomy of neck,
+[09:29] because these two are connected to each other
+[09:32] for some of these oblique, inferior or superior oblique section.
+[09:35] And we also go for the types of the blood vessels
+[09:37] so that we can actually increase our overall relevance
+[09:40] and consolidation for vessels in eye
+[09:42] at the same time or anything that vessels are connected to.
+[09:45] And we also go for the definition of the optic
+[09:47] because we have many different type of mentions of the optic
+[09:49] in the context of the diseases one more time
+[09:51] like optic nerve system.
+[09:52] Then we also put the nervous system overall
+[09:55] in body, our outer section, eyeball, eye duct,
+[09:58] and optometric diseases are here.
+[09:59] Then the eye health test for children eye diseases are here too.
+[10:02] Two.
+[10:03] When it comes to the eye diseases,
+[10:05] it's even more detailed.
+[10:06] And all these eye anatomy related sections,
+[10:08] lenses, glasses, and the glasses prints, prescription glasses,
+[10:11] and also origin of the glasses,
+[10:13] all these things will be connected to each other.
+[10:15] Retinal diseases and disorders,
+[10:16] cataracts, glaucoma, age-related muscular degeneration,
+[10:19] the diabetic retinopathy,
+[10:21] corneal ulcers, eye infections,
+[10:24] eye floaters, eye twitching,
+[10:26] and many other things in this area.
+[10:28] All of them will be processed with all the possible details
+[10:31] for them with all the researchers.
+[10:33] Which means that if we create this semantic content network
+[10:36] in the best possible way,
+[10:37] it's certain that we will need really
+[10:39] alternative expert authors
+[10:41] because even if you use AI for these type of things,
+[10:43] everyone will be using it,
+[10:44] and you will need really detailed and unique information.
+[10:47] If you use just AI or rely on the AI,
+[10:49] it will be really easy for a search engine
+[10:51] to actually eliminate you in the future.
+[10:52] And you will definitely need actually
+[10:54] a real brand identity behind these things.
+[10:56] I will suggest to check actually our author ranking
+[10:58] and author research because we have written that research
+[11:02] by seeing the future of the generative AI
+[11:04] like one and a half year ago.
+[11:07] And we actually continue to write different types of diseases
+[11:10] and whenever we write a specific type of disease,
+[11:13] according to the similarities between diseases
+[11:15] or according to the part of eye
+[11:17] that they are affecting directly or treatment mutual points,
+[11:21] we directly keep them together for each other as well.
+[11:24] And we are adding new sections
+[11:25] to the author section of topical map,
+[11:26] which means that actually we are defining
+[11:28] or also designing multiple sections of the topical map
+[11:31] at the same time according to some certain types
+[11:33] of connections, associations, definitions
+[11:35] and possible source contexts at the same time.
+[11:39] And we continue to add these specific diseases
+[11:44] and some of them are actually ending with the same words
+[11:47] or starting with the same word.
+[11:48] If you're able to keep these sections closer to each other,
+[11:50] it's better for instance,
+[11:51] sometimes we search for this histography,
+[11:54] which we already have many sections for that
+[11:56] or if they are starting with the optic,
+[11:58] we keep them together as well.
+[12:00] And when it comes to the nuances,
+[12:01] we put them inside the diseases section for now directly
+[12:05] and we continue to actually add not just the diseases
+[12:10] but also according to the specific diseases,
+[12:13] we connect these things to the non-human things too.
+[12:16] For instance, here we have a comparison
+[12:17] for animal and human eye
+[12:19] and we ask for vision in fish
+[12:20] then eagle eye vision, which can be connected
+[12:23] to the definition of eye vision
+[12:24] and at the same time it can be connected
+[12:26] to really the biological eye of the eagles
+[12:29] then glasses for animals, glasses for chickens, cats
+[12:32] and alternatives of the glasses here,
+[12:34] contact glasses for men, contact glasses for women,
+[12:36] type of contact lenses, contacts versus lenses
+[12:39] are processed here too.
+[12:40] And we continue to add some certain type of let's say
+[12:43] non-central interrelated sections like let's say
+[12:46] what is ultraviolet, what is blue light
+[12:48] and we at the same time focus on
+[12:51] outer of the outer section, accessories for women
+[12:54] and accessories for men because not every glasses
+[12:56] are chosen based on the health related sections
+[12:58] and we also go for the hair styles
+[13:00] and for women men and beard styles for men
+[13:03] in the near future for certain regions
+[13:05] we can add beard styles for women as well.
+[13:07] I don't judge no one
+[13:08] but if these type of queries appear,
+[13:10] we will need to do that.
+[13:11] And then we fix the style
+[13:13] and we continue to actually check some certain sections
+[13:16] we bolt some more areas too.
+[13:17] You can realize that according to the source context
+[13:19] that we have chosen, entire topical map
+[13:21] will need to be actually changed in terms of borders, contacts
+[13:24] and one more time I'm telling this is a rough topical map
+[13:27] which means that none of the macro-contacts
+[13:30] are constructed completely.
+[13:32] None of the contextual vectors and the domains in this area
+[13:35] they are not sharpened, deepened
+[13:37] or they are not directly actually specified.
+[13:40] If you read our contextual search case
+[13:41] then you can understand these concepts in a better way.
+[13:44] And continue to complete this topical map
+[13:46] you can write your title tags
+[13:47] and you can include your macro-context there
+[13:49] then you can explain your source context
+[13:51] and from there you can send this topical map to us
+[13:53] and we can check it for you.
+[13:55] We will also create a root content brief
+[13:57] for this specific topical map
+[13:58] and we will be examining that as well.
+[14:00] So my people just try to do these things overall
+[14:04] during the practices you will be learning that.
+[14:07] And I am happy to have you here
+[14:08] so in the next one we will create one more topical map.
+[14:11] Let's go.

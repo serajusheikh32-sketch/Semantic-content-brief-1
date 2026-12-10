@@ -1,0 +1,42 @@
+# 17-Lecture 17 - Root of Semantic Content Network (4 Min.)
+
+[00:00] Hello, welcome to the 17th lecture. In this lecture we will look at the special the H1 which reflects
+[00:08] our micro context for this document. But this document is a little bit special because if
+[00:14] you look at here this is root of entire semantic content network which means that it is connected
+[00:20] to every other attribute and every other attribute related document is connected back. So in this
+[00:28] case actually the first heading that we choose is really really important. It directly tells that
+[00:34] what to know before going to Germany. But there are two predicates here one is know the other one
+[00:41] is going. I am not sure whether I have written some of these predicates somewhere but if you
+[00:46] look at here know and go they are directly here together with the Germany because these are
+[00:52] central search intent which means that whatever central search intent that you have chosen you
+[00:58] have to reflect it in your root document. That root document whenever it has that specific search
+[01:05] intent it will be able to actually create the rest of the contextual vector in a proper way.
+[01:12] And if you look at here the specific micro context section actually most of the time it is coming
+[01:18] from the other attributes related sections. For instance if you look at here the most important
+[01:24] attributes they are usually at the top and when you look at the bottom parts you can see that
+[01:28] actually flag or politics or transportation or social culture sort of structured or culture
+[01:34] or some other things they appear actually directly in this area. So basically here we can tell that
+[01:42] your first heading and especially the first heading of the root document it will be able to be
+[01:47] connected with all of the other documents and it will need to be reflected in a specific
+[01:55] the rest of the heading vectors as well. And once you are able to actually choose your central search
+[02:02] intent and connect it to your h1 then you can create your macro context and main content part
+[02:09] and you can distribute some of the important really important attributes and the search
+[02:14] behaviors for you. For instance language schools and language visa is really important for our
+[02:20] source that's why we prioritize it. I already explained the logic of this one. Then we also
+[02:25] go to the visit context then from there to the economy which will be related to the also working
+[02:30] in Germany or immigration or other types of things there as well. So basically whatever we
+[02:37] choose in h1 it will need to be connected to the next of the sections and at the same time
+[02:44] whatever we choose here according to that we will write a kind of contextual hint direction
+[02:51] so that we can actually tell authors in what way they can answer these things. It will be helping
+[02:56] us to be connected to the next heading in appropriate way as well. So in the next lecture
+[03:03] we will actually talk about a little bit the question generation and the question ordering in
+[03:08] these areas but always you should understand that your first heading in your root document
+[03:14] I can tell that it is the most important heading. If you create a kind of bad a kind of less
+[03:22] relevant and less responsive and distracted root document any other document that can be linked
+[03:28] from here they will have also less relevance too because if you look at your topical map
+[03:33] Germany which is our central entity and which will be processed with all the attributes inside
+[03:39] our root document directly also at the root of our information tree. If this one is bad which
+[03:45] will be linked from our homepage it means that search engine won't bother for going deeper
+[03:51] and all the relevance for the future sections it will be decreased too. That's why a proper
+[03:57] content brief creation or a proper semantic content network is really really important.
+[04:03] See you in the next lecture. Thank you.

@@ -1,0 +1,30 @@
+# 57-Lecture 57 - Phrase Sequences and Distributional Semantics (3 Min.)
+
+[00:01] Hello, this is the 57th lecture of the Semantic SEO course. In this lecture, we will focus on another content brief, and one more time here we have Healthline, the website that we are trying to steal the authority from, or the website we are trying to be classified together with.
+[00:16] And here we have the medical news today, the webpage that we are actually targeting for a special this contextual domain.
+[00:24] And when you look at our macro context here, we mainly use drinking hot water, health benefits and the risks.
+[00:30] The reason that we are using this specific colon is actually encapsulating most of the relevance calculation to the first part of the heating as much as possible, then using some certain types of answer and the context terms to state the overall flow of the article in a better way.
+[00:46] And here we write the health benefits before the risks and we go with the health benefits first, then the risks also come.
+[00:53] And before the benefits and the risks, we also have a bridge and we will examine it later too.
+[00:59] The article methodology that we are using in this area, it is also pretty detailed and nothing is as one more time is actually random.
+[01:07] And again, we are linking firstly, the benefits of water as much as possible.
+[01:12] Most of the time, all these queries, we check them one by one, if it is necessary, and we are taking the overall weight and the direction of the context in this query network.
+[01:23] And once we get them, we create the best possible web page from all this query network and also making further research from the other web pages or PDFs or researches and many other types of documents as well.
+[01:37] We see a few boolean questions, but these boolean questions don't appear that much inside the queries.
+[01:42] And that's why we didn't use a boolean question directly inside our macro context as well.
+[01:48] Instead of that, we have used directly specific phrase because this always appears in all these query networks, which helps us to distribute the relevance in a better way.
+[01:57] One more thing inside the macro context is actually understanding the phrase seconds creation or the seconds modeling.
+[02:04] The word seconds that we can create or the sentences that we can actually generate from the distributions or different types of combinations of these words
+[02:14] are varying according to the order that we are creating here.
+[02:18] For instance, we didn't tell just the benefits, we focused on the health.
+[02:22] In this case, health benefits and the health risks.
+[02:25] At the same time here, we have the drinking hot water, but benefits of drinking water or risks of drinking water and benefits of drinking hot water
+[02:34] or at the same time benefits of drinking hot water and the risks, all these combinations, all of them have different types of probabilities.
+[02:43] Now, according to the probability, we create this flow hierarchy and the coverage.
+[02:48] So in the next lecture, we will see further information in our contextual vector.
+[02:52] We will examine the internal links that we are creating and we will check how we create the hierarchy and the contextual structure together.
+[02:59] And before ending, actually, I can tell one more thing.
+[03:03] And it is this article here.
+[03:05] It is actually a quality node, which means that we are trying to create very much more authority with this specific article.
+[03:11] This is why it is very much more detailed than the cold water one.
+[03:15] Thank you.

@@ -1,0 +1,85 @@
+# 47-Lecture 47 - Contextual Consolidation within Vectors (8 Min.)
+
+[00:00] Hello, this is the 47th lecture of the Semantic SEO course. In this lecture, we will continue
+[00:05] to examine our contextual vector. So in the last time, we actually talk about that. There are three
+[00:11] H2s directly inside this specific article. The reason for that is actually putting certain types
+[00:17] of borders and certain types of consolidations for certain sections of the article. If you are able
+[00:23] to consolidate the format and the context to the subsections of an article, the sections that are
+[00:29] relevant to the certain sections in this query network, it will be easier for us to create
+[00:35] relevance while also protecting the context. This is something that we call context sharpening.
+[00:41] For instance, we don't use a list directly here, another list in this area and also we
+[00:46] don't repeat the same question or the same thing. Here we directly focus on the definition
+[00:50] further and then we actually directly focus on the symptoms and from there we use a contextual
+[00:56] bridge. And when we ask the symptoms of drinking too much water, the reason that we directly start
+[01:02] from the color of urine or the bathroom trip frequency or drinking water without necessarily
+[01:06] nausea, vomiting, headaches, fatigue or low blood sugar and all these things that are actually
+[01:12] ordered according to their popularity. Color of urine is a really popular symptom for many,
+[01:20] many other diseases as well. If one of the symptoms are a kind of root attribute for many other
+[01:28] entities from the same type, try to use it. In this case, color of urine in the context
+[01:35] of drinking too much water or water intoxication or different types of intoxication or drinking
+[01:42] or eating too much something else, which is another entity, it will always be there because
+[01:47] it's one of the most important health signals. That's why it is at the top. Then color of urine
+[01:52] and bathroom frequency or urine and bathroom, these two things are actually connected to each
+[01:57] other and bathroom trip basically means doing something else. And drinking water without
+[02:03] necessity is also one of the symptoms here. If you don't feel thirsty about it, if you
+[02:08] still can't drink, it is one of the popular symptoms especially for this one. So basically
+[02:15] the things that we put to the top, some of these things are symptoms for other diseases as well,
+[02:22] but some others are always and mostly relevant to this specific disease. So that's why we try to
+[02:28] actually combine the specific symptoms and the most common symptoms, but the most popular ones
+[02:34] always at the top. When you go to the specific bottom parts, difficult breathing, this is more,
+[02:40] this is rare for this one. Confusion, double vision or drowsiness. This is also where colors
+[02:46] have fits and leaps. These are the low muscle crumbs and the low blood sugar. Many other things
+[02:52] can create these things as well. So that's why put most relevant symptoms and the popular ones to
+[02:58] the top and try to create a kind of popularity and a kind of importance based on that because
+[03:03] according to the search engine, importance of something mainly comes from the search demand.
+[03:08] So that's why we try to put these things especially at the top. Once we finish the symptoms,
+[03:15] always be careful that you are giving more symptoms than your competitors while connecting
+[03:20] all these things to each other. In other words, whenever we focus on some of these subsections,
+[03:26] this will always be our main context here. So basically in an article we can tell that we
+[03:32] always have a macro context directly it is here and it will be reflected in entire webpage
+[03:39] all the time. And in some of the subsections like this, we always have some main contexts
+[03:46] for these specific sub areas, but they are getting their main context from the root question.
+[03:52] And root question takes its context from this area as well. And that's why I'm always telling
+[03:58] that if you want to create a contextual vector, it always will need to be a straight line without
+[04:03] any interruption. When it comes to our contextual bridge that we are using in this area, it's also
+[04:09] a little bit tricky sometimes because we directly asks how scientists do define water intoxication.
+[04:16] This is a variation or modification of the actual what is too much water intake or
+[04:22] what happens when you're doing too much water or basically what is water intoxication.
+[04:27] We ask this question like that because I want to force my author to use more and more scientists
+[04:33] and more institutions or the researchers. And beyond managing the authors to give more expert
+[04:40] level of content, we also want to create a kinds of transition area. That's why this is H2.
+[04:46] Then we talk about the electrolyte loss and why it is related to water intoxication,
+[04:53] which means that the term or the contextual term that appears after is, is the main entity in this
+[05:00] question. And this is actually the minor entity in this question, which means that right now we
+[05:07] are in the supplementary content and we are focusing on the micro semantics and the micro context.
+[05:12] This is coming from micro context, but inside the question, it is not main entity. This is
+[05:17] the main one, but we want to focus on this specific concept in terms of science and we
+[05:24] want to take only its definition and connection to the water intoxication. So we use this specific
+[05:31] the concept or scientific term, especially after this question. And once we start to focus on some
+[05:38] micro context in this area, then we ask when is water intoxication common? Sports events and
+[05:45] military training. These two things are not directly relevant to the drinking water or
+[05:50] drinking too much water, but we take these two in terms of again, intoxication, because
+[05:55] during these events, it is happening. So slightly we are going away from water intoxication.
+[06:02] Then we actually focus on how to calculate the correct water intake, which links to the
+[06:07] water intake calculator. And then we ask what is the opposite of water intoxication?
+[06:13] It is actually water dehydration because we want to always focus on antonyms or opposites
+[06:20] in the supplementary content and how to calculate x intake, which is a query template. If you have
+[06:27] a template, use it and always use the most relevant context for that. So for calculating x
+[06:35] intake, to be able to use this template, we directly focus on the too much water concept.
+[06:41] Then we also talk about intake here too, and it appears in this area too, and we justify this
+[06:46] specific anchor text. Then we ask what is the opposite of water intoxication? Then we use
+[06:52] Boolean questions in this area, and we focus on infants and dogs, which appears in these areas or
+[06:59] in these query networks as well. You can see the words like newborns or infants in these
+[07:05] specific areas as well. And we distribute these specific context terms to our article while
+[07:10] talking about slightly different areas. Then we talk about the treatment section at the end,
+[07:16] and here we directly give an instruction list and this definition. We will talk about instruction
+[07:22] lists later, but basically the things that you see in these areas, this is an instruction list
+[07:27] because we always give a kind of predicate. But imagine that instead of telling what it does,
+[07:33] here we tell what you should do. And we put treatment here to the bottom because it's the
+[07:39] least important actual attribute directly. And at the same time, we don't have that much anchor
+[07:44] text here, as you see. So still we are able to actually talk about the treatment. And since we
+[07:49] can't open a new page because there is not enough level of search demand, we put it to the bottom
+[07:54] rather than actually put it into a different webpage. So I know that getting the contextual
+[08:01] vector as it should be, sometimes it's a little complicated. But once you are able to do these
+[08:06] things by yourself, you will start to feel how what kinds of a transition you should be creating
+[08:11] or how you should order these things. And we will be together always in the community. Thank you.

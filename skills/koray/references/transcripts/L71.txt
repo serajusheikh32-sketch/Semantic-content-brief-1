@@ -1,0 +1,52 @@
+# 71-Lecture 71 - Exact Denitive and Declarative Answers (8 Min.)
+
+[00:01] Hello, this is the 71st lecture of the Semantic SEO course. In this lecture, we will try to
+[00:05] understand some of the rules that we are using inside our articles, and this is about modality.
+[00:11] So modality is an important part of the semantics, especially for the formal semantics, because
+[00:17] according to the question that we are asking and the question format, the answer will need
+[00:22] to reflect it back. If you are actually answering a can or could question with a present tense
+[00:28] fact sentence, it means that the answer and the question format doesn't match with each
+[00:32] other always. If we use a present tense sentence, it means that we are giving a kinds of always
+[00:38] on fact that there is a consensus on it. If we use can, could, or might, it or may,
+[00:46] it means that actually we are talking based on the researches. If we are using the
+[00:50] word should, we are reflecting a kinds of personal experience and also personal suggestion.
+[00:57] When we talk about these modalities, you can see how these things are reflected in our article.
+[01:03] For instance, here we tell it takes into account not only muscle strength, power, and endurance,
+[01:08] but inputs from many other body organs and systems such as bones, balance, as well as
+[01:15] various cardiovascular and neurologic aspects. In this case, this specific sentence here,
+[01:20] it actually reflects a kinds of certain fact. But when you look at in this area,
+[01:25] first we give a kinds of research, we explain the research as a result or the indications,
+[01:30] and then we directly tell that it can happen in that way. But when it comes to telling that
+[01:36] water is vital for life, we don't tell water might be vital, water can be vital,
+[01:42] because we all know that it's already vital. It means that according to the researches that
+[01:48] you are using or according to do, let's say certain types of aspects that you are using,
+[01:54] you will need to match these modalities. When it comes to the using a little bit personal
+[01:59] experience language, while giving examples, if you look at here, we use the word you from
+[02:04] time to time together with the word actually should. And if you come to do this question
+[02:09] for master, you will always see actually should is followed by you. And these are
+[02:13] direct Boolean questions that we are actually using. And in this case, our purpose here
+[02:19] is reflecting a certain type of aspect because inside this specific type of health related
+[02:25] articles, we should be able to giving some certain types of suggestions to be able to
+[02:30] make it a kinds of regular situation, we also ask the questions or if we create our contextual
+[02:37] vector also with the shoot questions as well. One more thing, or one more rule that we
+[02:43] follow in this area is that we always give letters, then we also use gallons or also the
+[02:50] cups, because all these things will be appearing directly inside the queries. And we try to
+[02:56] use all these specific type of let's say, specific type of measurement units, sometimes
+[03:04] it is awesome. Sometimes it's gallon, sometimes it's pounds owns or some other types of
+[03:10] things. The purpose here is that by using all these calculations and conversions in a correct
+[03:18] way, we actually show the authenticity of the article and also the human effort on that.
+[03:25] Mainly we use later because it's the main preference. But when it comes to using others,
+[03:30] whether cup, gallon or others, we also reflect them as well. And if you look at here,
+[03:35] sometimes our numeric values, they are highly detailed. We don't tell 3.7, we tell 3.785. So it
+[03:43] actually has very much more detail in this case as well. The purpose of these detailness is actually
+[03:49] creating more relevance and giving the same answer for different types of, let's say, possible,
+[03:56] possibly generated questions. Because if we generate the question like, how many laters,
+[04:01] then the laters will be relevant. If you ask the question or if the search engine generates
+[04:06] a question by using the owns or other measurement units, then still we will be actually relevant
+[04:12] for that too. Sometimes even, of course, milliliter as well. Inside the images as
+[04:20] well, you can see LBS or some other types of measurement units too. So basically, while
+[04:25] reflecting our personal experience, sometimes we use the word you. If we give examples, again,
+[04:32] we are using a personal language by telling you, especially in these specific examples,
+[04:38] and we always use as much as possible different types of, let's say, measurement units as well.
+[04:44] In the next lecture, we will try to see our article methodology or contextual structure
+[04:50] for our supplementary content, and we will examine our paragraph answers as well. Thank you.

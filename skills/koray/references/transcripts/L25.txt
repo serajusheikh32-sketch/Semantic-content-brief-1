@@ -1,0 +1,131 @@
+# 25-Lecture 25 - Large Language Models and Semantic Algorithms of Google (12 Min.)
+
+[00:00] Hello, welcome to the 25th lecture of the Semantic SEO course. In this lecture, we will just examine
+[00:06] some of the language models that actually Google published and we will try to understand
+[00:09] their angle. And in the future, you will need to do these type of researches by yourself
+[00:14] too because we are a kind of in the age of the large language models. In the future
+[00:21] lectures also, in the future, we will see actually how to use LLMs for printing websites
+[00:28] or what kinds of different methodologies we can use for fine-tuning them and improve the
+[00:33] results further and further. So basically, the first language model here that we will be
+[00:40] showing, it is for, it is actually Pegasus and it is for actually summarizing an article.
+[00:45] When it comes to the summarization of an article, actually, the thing that Google usually
+[00:49] uses is the key points and the key points are coming from the facts, not from the opinions
+[00:54] or the relative probabilities. The same thing also happens in scientific Google documents.
+[00:59] In the Google documents, there is always a kind of summary creator or summarization engine
+[01:04] and that summary creator also uses the same methodology and the mindset too. As you look
+[01:09] at here, the Pegasus actually gets four sentence. First one says Pegasus is mythical, the other
+[01:16] one tells pure white, other one tells it is the modern name, other one tells the
+[01:20] cool name. As you see, the model actually doesn't take the sentence of pure white or
+[01:26] cool name because these are not facts, these are just relative opinions or the statements.
+[01:32] When it comes to the definitional articles or definitional questions as inside in the
+[01:37] question types, always go with the, as much as possible, always go with the actually absolute
+[01:43] facts or try to create a consensus, at least in your document, do not have conflicting
+[01:50] declarations. Even a single adjective or a single ad word that are used in a destructive
+[01:56] way can actually eliminate that answer according to the search engine. In the future, we will
+[02:01] be ranking our answers, not just for the blue title links or for feature snippets. Basically,
+[02:06] we will be ranked inside a kind of chat window and once it happens, you will realize that this
+[02:11] type of single or simple word choices might affect your overall rankability. Another thing here
+[02:18] that is actually augmenting this specific, let's say, the concepts, even if it is not
+[02:24] told there. For example, the sentence of, we paid 20 at the Buckingham Palace gift shop.
+[02:30] Here, as you see, we don't have the word actually, the word pound, but search engine
+[02:35] guess that Buckingham Palace is located in the United Kingdom and official currency of the United
+[02:40] Kingdom is pounds, so this should be the pounds. The thing here is that these type of
+[02:45] algorithms are expensive, so this might give everything explicitly, as I stated in our rule
+[02:51] set, give definitive answers by mentioning every attribute. Do not just tell, for instance, Putin,
+[02:57] tell that the president of the Russian Federation or 56, they don't have 56, I guess, but whatever,
+[03:04] just try to give the number, president or country name or others, use the long form answers
+[03:10] by giving every kind of details there. And here, from Bill Slavski, I'll be showing you one thing,
+[03:16] because in this part, you will see that this is already inside the patterns. The pound is the
+[03:21] United Kingdom currency. So this is actually how I do SEO for the last five years, and I'm using
+[03:28] topical authority actually overall for the four years. The thing here is that if Google publishes
+[03:33] a research paper, and if they also publish an announcement, then if they also get a patent for
+[03:41] that, it means that actually they are using that technology in a really, really, for instance, this
+[03:47] is patent, Red Rivel augmented language model, predraining and defined tuning. These are the
+[03:53] inventors here, and as you see, it is pretty modern. And when we come to the here, you will
+[03:58] see that actually it's same. And some of these names actually even might overlap with each other,
+[04:04] you can check them, for instance, I guess, yeah, this one here, but there is one letter missing
+[04:10] here, but I assume they're same person. So in this case, if they get patent, if they publish
+[04:16] research paper, it means that they are using it especially for the knowledge domain, or let's
+[04:22] say, knowledge based construction for different types of knowledge domains. And once you get
+[04:26] this patent, once you read it, once you find these research papers, then you can actually
+[04:31] extract different types of results from these, then you can understand search engines, or their
+[04:36] classifications. For instance, we have a document here, another document and another document here.
+[04:41] And basically here, the search engine tries to choose the most relevant document based on the
+[04:44] nearest, let's say nearest neighborhood. And they're extracting this information from this
+[04:49] document to fill the gap. So they don't use this one. And this is already similar to the
+[04:54] response generation that we will be seeing soon with the Google board, or maybe while
+[04:59] you are watching this, we already have solved that. And probably if it happened, which will
+[05:03] be happening, there will be new lectures for that too. And the next one is conversational
+[05:10] search experience. So conversational section here is important. It is published in 2022.
+[05:15] But still conversational search is important because this is what we do with the chat GBT
+[05:20] as well. We search while giving some types of conversations. So this is important because
+[05:26] as you remember, in previous lectures, we talk about the query path, right? So check here,
+[05:31] we search for turkey recipe, we see the recipes, then we search for carving. And then we get
+[05:39] definition of the carving. But now we search for turkey recipes. Then we search for the carving.
+[05:45] And since there is a query path from recipe to the carving with turkey carving the turkey
+[05:50] appears here. If you do the same like this, the polar express, for instance, and if you
+[05:57] search for a Christmas story, for example, they already know what they should be actually
+[06:03] suggesting us inside this specific carousel. So that's why I am telling that always give
+[06:08] the query meaning from the user behaviors as much as possible. And in this case,
+[06:14] you will need to guess all these connections and associations and you will need to continue
+[06:19] from there. You already know the lambda, I will keep it simple. And probably when I share some
+[06:24] of other presentations, private presentations at the lectures, you will get them already. But
+[06:29] basically, you should understand that every question has been connected to another question
+[06:34] as language agnostic. So basically, this is what we do actually inside our content briefs
+[06:39] too. We generate a question, match it in an answer, then move on to the next question.
+[06:44] And usually the questions inside the headings, they are representative questions,
+[06:47] and supporting questions and the supporting evidences, they come after the representative
+[06:52] main question. You already know the mom. And in this part, I will be talking about a little bit
+[06:58] actually, the topical map creation. So let's say we talk about actually, let's say hiking to the
+[07:05] mountain Fuji. So in this case, there are a few things. For instance, if you create a topical map
+[07:12] as a tracking route, consultancy company, let's say, in this case, you will need to get all the
+[07:19] tracking groups, all the mountains for tracking and all the necessities and the guides for the
+[07:23] tracking. If you talk about just mountain Fuji, your topical map will be mainly about the
+[07:28] mountain Fuji and the activities that can be done in mountain Fuji, and it will go beyond
+[07:33] just the tracking. If we actually talk about overall, let's say the shoes or the tracking shoes,
+[07:39] in this case, our topical map one time, one more time, it will be changing because we will have
+[07:44] different types of products, and we will need to focus on actually product reviews a little bit
+[07:49] further. Basically, according to the central entity and the source context, all of the specific,
+[07:54] let's say, the semantic content network that we will be creating will be changing. In this
+[07:59] example, we actually search for mountain Adams or the mountain Fuji and fitness training for the
+[08:05] activity or the equipment for the activity or all the necessities are given to you for that context
+[08:11] vector. But if you augment it further as a website, then you will need to actually choose
+[08:16] different types of connections. One more time I am telling that according to your source context,
+[08:22] your topical map will need to be changing. If you focus on mountain Fuji, the restaurants there
+[08:28] or tennis courts there, hotels there, tracking routes there, but beyond that, some other things,
+[08:33] even the mythological meaning of the mountain Fuji will need to be actually processed.
+[08:37] If you focus on tracking all the tracking mountains, the routes or the riversides,
+[08:42] you will need to also process them together with the tips, guides, books or famous trackings or
+[08:47] tracking apps. If you focus on, let's say, tracking shoes, then the context one more time
+[08:53] will be changing because shoes is mainly a product type. And from there, you will need to
+[08:57] focus on the tracking, but together with the e-commerce activities as well. So one more thing
+[09:03] here is open sourcing the actual bird. We already have seen that you can actually work on the bird
+[09:08] to understand the overall relevance. Here, as you see, we actually have the man went to the store,
+[09:13] then he bought a gallon of milk. And it says that this is the next sentence. This is called
+[09:18] discourse integration. While creating our answers, you will need to use this type of
+[09:23] word seconds understanding a little bit. When it comes to count, this is about actually
+[09:27] verification or accuracy checking of the declarations. Here, we can use knowledge base
+[09:33] for verbalizing it. This is really important because in the future lectures, especially after
+[09:39] Google bird, and once the AI is better, we will be actually printing websites from the knowledge
+[09:43] basis together. And that's why this session is important to understand about basically they can
+[09:49] take your document, they can extract some certain facts from it, then they can directly actually
+[09:54] check the knowledge base, verbalize it, and they check whether your declarations are similar
+[10:00] to the day you're actually information in the knowledge base or not. Then they publish this
+[10:04] poll, which is one of the biggest one language models right now. And it uses all the possible
+[10:11] let's say explanations or the glue benchmark, or let's say understanding the efficiency of the
+[10:19] language model, cause effects or emoji movie game or definitions or many other things. All the tests
+[10:25] are giving positive results. You can also check it because it also works with the prompts.
+[10:29] Google already has these type of things for code writing or many other things. And of course,
+[10:33] ethical consideration is always there. So one more thing is the column. The column has an
+[10:38] exit layer to decrease the amount of time that is necessary for generating text or the response
+[10:43] to the prompt. That's why when the confidence is good enough, they just exist. It means that once
+[10:48] we have the Google bar, they will need to use the column for actually decreasing the overall cost.
+[10:53] And this is the latest launch from them in the 10th or 10th of March. This is the 11th March.
+[10:58] And basically here actually they have a multi model version. And this is not a coincidence,
+[11:04] because they are using Palm for visuals as well. And today chat, sorry, GPT-4 has been announced
+[11:11] and it's also using actual visuals. You are able to modify or change the images in a really quick
+[11:17] way too. So basically they are actually following each other as well. So I want to keep this
+[11:23] lecture here. And in the future, we can maybe have more lectures like this if you demand.
+[11:29] But in the next lecture, we will actually focus on some other existing projects
+[11:33] from our repository, real world case studies. Then we will be creating some
+[11:37] topical maps and the content previous together. See you later.

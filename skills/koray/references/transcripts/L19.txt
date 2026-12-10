@@ -1,0 +1,54 @@
+# 19-Lecture 19 - Root, Rare, Unique Attributes for Question Generation (5 Min.)
+
+[00:00] Hello, welcome to the 19th lecture. In this lecture, we will talk about the root attributes,
+[00:05] rare attributes, and the unique attributes for question generation methodologies. So when
+[00:11] you look at the root attributes, there is something that you will always be realizing.
+[00:15] These attributes appear all of the instances of that class. If you choose the city as
+[00:21] an instance here, you will realize that city has always a population, always an area.
+[00:26] And usually we have a mayor or governor, and you can actually converge it to do something
+[00:31] different, but still it's actually a governor. Then we have possibly parks, business centers,
+[00:37] game centers, safety, related measurements, and the demographics. These things don't
+[00:42] change from city to city, from Berlin to London, from Istanbul to the OI, or many
+[00:47] other cities. On this planet, you will actually see these attributes. When it comes to the
+[00:53] rare attributes, they don't appear in all the cities, for instance. Not every city has
+[00:58] a nuclear plant, or historical size, or beaches, forests, or the rivers. When it comes to the
+[01:03] unique attributes, you actually have a certain type of future that can appear only for that
+[01:09] city. For instance, Paris actually has the Eiffel Tower. I guess I have written it wrong,
+[01:15] but who cares for now? And then we have the Hagia Sophia for the Istanbul. So when
+[01:22] you look at the unique attributes, you should understand one thing. If you want to create
+[01:26] higher relevance, always focus on the unique attributes first, then the root, then the
+[01:30] rare attributes. Because when you talk about the unique attribute, it will be a qualifier
+[01:35] and definitive new German, or definitive feature for that entity, which will be like using
+[01:41] the synonym of that city. It will be like other name of the city. When it comes to
+[01:46] the root attributes, you will need to use them for actually providing accuracy and comprehensiveness.
+[01:51] Then you will need to talk about the rare attributes for actually qualifying and signifying
+[01:55] that entity in a better way. When it comes to the question generation, mainly we have
+[01:59] four type of questions inside our content briefs. One is bullying questions. Most of the time,
+[02:05] they can answer it by telling yes or no. Then we have definitional questions, and usually
+[02:11] they start with the question of what, and in this case, actually, we try to define
+[02:15] a certain type of area. Grouping question, usually we have multiple instances from a
+[02:21] same type with a context, like historical sites. Comparative questions, usually we have
+[02:26] a superlative or comparative word inside these questions. Of course, there are many other
+[02:31] questions types that we can use, but most of the time, we will be focusing on these
+[02:35] types. And when you look at the bullying questions inside our actually content briefs, most of
+[02:41] the time, they won't be appearing at the top. Most of the time, they will be actually
+[02:46] appearing at the bottom parts like this, and sometimes they will be used for expanding
+[02:51] the previous question's context just a little bit further. So if we repeat, every entity
+[02:56] has these three type of attribute types, root, rare, unique. And while creating our
+[03:02] content briefs, this will be prioritized, then this, then this area. When I look at
+[03:08] the question types, comparative grouping, definition, and bullying questions, and we
+[03:12] will use these questions with a proper seconds or proper less I ordered. And while doing
+[03:18] that, one more time, we should tell there are different types of other questions too,
+[03:22] but mostly, they will be focusing on this, at least in this fundamental section, because
+[03:27] we will have many different types of lectures as well. So when you look at this specific
+[03:33] area too, for defining the Germany, for instance, if we, from this question section, or from
+[03:40] this query terms, if you come to this area slowly, you will realize that whatever we write
+[03:46] at the end of every section, it is a signal or signifier for the next heating. The thing
+[03:54] here is that if I search for the H2, whatever we write in the H1 area, it will be a kinds
+[04:00] of unification of all these H2s. If we have an H3, whatever we write here, there will be
+[04:09] a kinds of contextual breach from here to here as well. According to the order of these
+[04:14] things, we also create a kinds of definitional or contextual opening, then we define and
+[04:20] give the answer, then we make a kinds of intro to the next heating as well. This way,
+[04:26] we always actually protect the proximity between different types of terms as well. So in the
+[04:31] next lecture, we will write some questions, then we will order these questions, then we
+[04:36] will move on to the hierarchy and the structure. Thank you.

@@ -1,0 +1,116 @@
+# 69-Lecture 69 - Auditing Distributional Semantics (7.30 Min.)
+
+[00:01] Hello, this is the sixth and ninth lecture of the Semantic SEO course and in this lecture we will try to understand our sentence structures a bit further by looking at our macro context sections further.
+[00:12] So here we always tell give the definition of the noun inside this specific heading and as you look at here we tell physical performance from a medical point of view.
+[00:22] So we have to tell from medical point of view because we talk about the human health effect for drinking water.
+[00:29] In this case if I just tell the physical performance from the first word seconds it won't be understood what the main context there is.
+[00:37] If I tell physical performance it might be athletic performance, it might be different types of physical performance or any kinds of actual context.
+[00:45] But if I tell medical point of view it will be understood from a certain point as well.
+[00:50] So I am trying to give or adjust my context from the beginning.
+[00:54] So since I was doing this type of things for the last five years you can realize that this is nearly playing with the language model or the language understanding capacity of the search engine.
+[01:05] We are talking to search engine in this area as much as the users.
+[01:08] And if you play with the generative AI and if you tell in your prompt give me the definition of the physical performance from a medical point of view,
+[01:17] you will see a different definition there and different word seconds rather than just telling give me the definition of the physical performance.
+[01:24] If you tell it directly most probably it will be giving you different types of aspects whenever you ask it.
+[01:29] It might be for athletic performance, it might be actually for football or to be honest it might be even for your sexual life.
+[01:35] But when you look at this section we directly adjust the context from here because this entire section will be just about the medical point of view.
+[01:44] If you don't tell it the overall relevance and discourse integration in this area it will be lower.
+[01:49] You should understand that every sentence has been connected to each other.
+[01:52] How these sentences are connected and followed each other it will be affecting overall quality.
+[01:57] If one word seconds here is not properly adjusted it means that this sentence will be less relevant.
+[02:02] Which means the next sentence will be less relevant and the relevance of this paragraph will be affecting this paragraph as well.
+[02:09] And the relevance of this heading will be affecting the next heading.
+[02:12] And the relevance of this heading will be affecting our overall macro context terms which will be affecting this page.
+[02:17] And the relevance of this page will be affecting the next content briefs or the targeted webpages relevance as well.
+[02:23] That's why we call it semantic content network because all these things are connected to each other.
+[02:28] So let's look at the second one.
+[02:30] Energy refers to the set ring and vitality required to sustain physical or mental activity.
+[02:35] Why do we do that?
+[02:36] Because energy might also mean actually oil or electricity or many other contexts that can actually be refined.
+[02:43] Even you can use the word energy as a synonym sometimes based on just motivation to be honest.
+[02:49] If I look at this one water improves brain function such as a concentration and the memory.
+[02:55] So we directly go from this area because we have defined the water already.
+[03:00] And in this case actually we directly focus the water and its effect for human health in the context of the brain function.
+[03:07] So when you look at here drinking water treats constipation that arises from the insufficient fluid intake
+[03:13] especially when one has diarrhea or fever which promote dehydration.
+[03:18] From time to time you should realize that we use the word hydration and dehydration a lot
+[03:23] because drinking water is opposite of the let's say dehydration.
+[03:28] And whenever we actually talk about the benefit of drinking water the hydration is something that we prevent.
+[03:34] That's why it is always there.
+[03:36] When it comes to the specific section here we actually give the definition of the treatment of the constipation
+[03:42] only from insufficient fluid.
+[03:45] Because for these type of sentences we can't directly tell drinking water treats constipation.
+[03:50] If you tell it like this it's a really wrong sentence
+[03:54] and you probably will have some quality assessment from the search engine in the future core algorithm updates.
+[04:00] You should always tell that drinking water treats constipation if only it is caused by insufficient fluid intake.
+[04:08] If you tell it because like this it means that only reason for this specific disease is insufficient fluid intake
+[04:14] but there are many other reasons for that as well.
+[04:16] And in this case actually we directly see a kind of comparison between mineral water
+[04:22] let's say magnesium content of mineral water and sodium content at the same time.
+[04:27] And here we try to actually give these specific brands and we give their specific let's say content
+[04:34] and we try to compare these brands to each other from different countries in terms of the benefits.
+[04:40] And in this area we directly don't put our brand only here
+[04:43] because we try to actually protect our objectivity as much as possible in this area.
+[04:48] So helps for kidney stones, urinary stone which is a synonym for this
+[04:53] are collections of mineral crystals and here we give these crystals or minerals inside these crystals
+[04:58] that occur in the urinary system and can cause significant discomfort.
+[05:02] Kidney stones which originate in kidneys are the most common type.
+[05:06] Now we give the definition of the kidney stone.
+[05:09] This is actually a certain let's say context adjustment and connection to the micro-context at the same time.
+[05:15] Now from there we actually connect ourselves to the kidney stone.
+[05:19] The next sentence actually starts with a definition one more time.
+[05:22] It will always be connecting and continuing in the same way.
+[05:26] Drinking water helps with loss by increasing feelings of being full.
+[05:32] And in this area we can also mention one more thing.
+[05:35] If you look at our specific headings here we always tell improves, increases, improves, treats, helps, helps, prevents.
+[05:43] Because all these H2s are connected to main entity inside are actually micro-context or the heading one
+[05:50] which is drinking water, a type of water.
+[05:53] And inside these specific definitions we directly use the drinking water at the first specific sentence
+[05:59] as the first word seconds.
+[06:02] And once we use the drinking water we actually repeat the words inside our heading
+[06:06] which means that we are actually increasing this specific type of confidence that the search engine can understand
+[06:12] or extract from this heading hierarchy that we actually have.
+[06:16] We repeat what we tell with the headings inside our first sentence one more time
+[06:20] while defining everything inside the headings and explaining everything here in a scientific way as well.
+[06:26] If I go to let's say the ninth one, here the oxygen absorbed through the lungs from the surrounding air
+[06:33] is bound to the red blood cells which are dissolved in plasma, the liquid component of the blood that allows circulation.
+[06:40] Plasma is 90% water.
+[06:42] Once you tell this, basically you are telling that plasma or let's say the blood is actually 90% water
+[06:50] which means that water is already included in the first sentence.
+[06:54] Even if you don't tell it explicitly, indirectly you are actually telling that one more time.
+[06:59] And here actually we give our connection and from there we continue.
+[07:03] Plasma normally makes up 55% of the body's total blood volume.
+[07:07] Maintenance of the plasma volume is performed by a complex system.
+[07:10] Involving the renal and the neuro-docrin systems.
+[07:15] Under normal circumstances all that is needed to maintain the plasma volume necessary to remove the waste products
+[07:21] and transport oxygen and nutrients is to adhere to the recommended daily water intake requirements
+[07:27] and to let our bodies to the rest.
+[07:30] The important thing here is recommended daily water intake.
+[07:33] One more time it is actually connected to water.
+[07:35] In every paragraph we define, we connect it to the other specific sections like let's say complex systems
+[07:42] or renal and the neuro-docrin systems and again from there we go back to the drinking water
+[07:47] or daily water intake as much as possible.
+[07:50] And since in our micro-context area we told that 50% and 60% of the body weight
+[07:57] it is actually connected from that blood plasma water percentage.
+[08:04] It will be connected to our micro-context one more time.
+[08:07] So I want to show you one more example here.
+[08:10] Let's say body temperature is air.
+[08:12] Again we give a definition and from here water is essential for regulating body temperature.
+[08:17] We connect it back to the water one more time.
+[08:19] Electrolytes are bla, bla, bla, bla, bla.
+[08:21] We directly give actually let's say definition and what it does.
+[08:25] And once you mention the bloat or blot, second time here,
+[08:29] the context of the word blot will be taken from the previous sections
+[08:33] which means it will be connected to the water one more time in a direct way.
+[08:36] And this area too in the human body, the most common electrolytes are sodium, potassium,
+[08:41] chlorate or magnesium, calcium, phosphate and etc.
+[08:45] In this section too, all this potassium or whenever we use the word potassium
+[08:49] it will be connected to the brands that we even have used before
+[08:52] if they also involve it.
+[08:54] And one more time directly it is connected to the electrolytes as well.
+[08:59] It will always go like that.
+[09:01] We always connect everything to the benefit
+[09:03] and its usefulness, definitions of these specific things
+[09:07] and it will always be connected back to the actual scientific research
+[09:13] a kind of let's say percentage and unique image at the same time.
+[09:17] Thank you.

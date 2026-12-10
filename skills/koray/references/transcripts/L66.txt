@@ -1,0 +1,99 @@
+# 66-Lecture 66 - Auditing Article Relevance and Responsiveness (7.30 Min.)
+
+[00:00] Hello, this is the 66th lecture of the Semantic SEO course, and in this lecture we will start
+[00:06] to examine our content briefs, because as you see, this was the kitchen side of the things.
+[00:11] In normal conditions, before making authors write my content briefs, I give them a kinds
+[00:16] of certain type of education and the rule set for following. But for now, we will be
+[00:21] examining the specific articles, as I do, and I will be giving some of these rule sets
+[00:26] directly here. You already have seen some of them inside this rule section, but
+[00:30] also there are some other things that I am using, but they are a little bit deeply
+[00:34] complicated. So to keep things easy, and the simple, and direct, and brief, for now
+[00:39] we will be examining them together and directly. According to the Ashrefs, this
+[00:44] specific URL has just 10 referring domain and 12 backlinks, and I didn't
+[00:48] add them there, I even don't care these numbers to be honest. And here these are
+[00:52] the beginning results or actual results, and the latest core update even increased
+[00:57] the traffic for this specific URL even further. And one more time we are
+[01:01] competing against really important gullible authorities. So to be able to
+[01:09] understand whether an article is created in a proper way or not, sorry, but to be
+[01:17] able to understand whether an article has been created in a proper way or not,
+[01:20] usually I put this specific brief article like this, then I put the
+[01:25] brief together to this area like that. The next step for me is just checking the
+[01:30] headings, whether they are same or not. Most of the time, 90% of the time I don't
+[01:34] allow authors to change any word in this area. If they really want to change
+[01:39] something because of their own expertise, I put some certain rules there too, like
+[01:43] not changing the order of the nouns, or not changing the connections of the
+[01:47] words to each other, or not changing the predicate certainly. But most of the
+[01:52] time they listen to me and they put these things as they are. As you realize
+[01:57] here we have this specific h1 to the top, then this is a table of content. You can
+[02:01] realize that most of the headings, actually all of the headings, they are
+[02:05] directly in this area. So the next step here is actually starting to examine
+[02:11] the specific paragraphs which are directly coming from this section. And of
+[02:16] course I will suggest you to actually examine the heading levels in this
+[02:20] area too, but since it is easy to do, and also it is a little bit easier to see, I
+[02:24] won't be doing it right now here. But here's a practical suggestion to you is
+[02:30] try to learn typography and be sure that your heading to font size and the
+[02:37] font weight are not heavier and bigger than the h1. Whenever you go a deeper
+[02:43] level inside your heading hierarchy, try to use four pixels smaller, and
+[02:49] if you have let's say 100 lighter font weights, so that actually visually as well,
+[02:54] you can reflect and represent your hierarchy as well. So let's look at
+[02:59] the specific methodology and the article from this area together. Definition of
+[03:04] the drinking water. Here we tell the drinking water, then also we use
+[03:08] portable water as a synonym in this area. And this is important because if
+[03:13] you use this type of synonyms, it means that you are connecting your context to
+[03:17] another query network and another possibilities of the word secondance,
+[03:20] which will be increasing your satisfaction possibility. Here we use an
+[03:25] is sentence with a passive voice and we tell that it is coming from these type
+[03:30] of resources or the sources, and it meets with a certain type of quality
+[03:35] thresholds, then actually with the safety standards. And to be able to
+[03:40] actually use it, it has to be aligning with these specific standards and we
+[03:45] directly tell human consumption in this area too. So which means that this is the
+[03:50] first time that actually we mentioned this specific word human and we define
+[03:53] the specific water with its sources. Then we give another definition and this
+[03:59] definition actually comes from its benefit. And as you see here we talk about
+[04:03] the main benefit of the drinking water with the scientific terms. Water is vital
+[04:07] for life and makes up 50% for in females and 60% males of an
+[04:11] adult's body weight. Psychologically here we tell directly and it is also here too
+[04:17] there, sorry physiologically. Water is the main
+[04:22] constituent of the cells and again this is a definitive sentence. One more time we
+[04:27] are using scientific terms, cells, tissues and organs. Most of the time I
+[04:31] use three examples to actually make the specific contextual connection in a
+[04:37] better way. Here first time we use a pronoun because a few times more than a
+[04:42] few times actually we use the words drinking water, water, water and now it
+[04:48] goes with a pronoun. Supports. This time we actually give its main benefit numerous
+[04:52] biological processes and ensures homoesthetic functioning by acting as a
+[04:57] building material. Solvent, participant in enzymatic reactions, transporter of
+[05:03] nutrients and weights and something else, something else, something else. So my
+[05:08] point here is that again we are using scientific terms, we are giving the main
+[05:12] benefits and the benefit types as well. For instance some of the benefits are
+[05:16] actually classified under this and we are giving its further examples with all
+[05:22] these things because anything that we write in this area it is directly
+[05:25] under this one and connected through this specific class as well. Then if you
+[05:30] continue from here, drinking water contains nutritional beneficial minerals
+[05:35] such as sodium, potassium, calcium, magnesium, phosphat. I say that there is
+[05:40] no nutritional value before but I say that in terms of calorie because
+[05:43] calorie there is from water is zero in but from these specific sections as you
+[05:50] see whether it's sparkling water or soda or mineral water we will be having
+[05:54] these specific concepts. In this case you should also understand that the
+[05:58] word mineral it has been used closely to this specific section and it's easy to
+[06:03] actually connect potassium, sodium, calcium, magnesium or phosphat directly
+[06:07] some of these specific functions as well. So functions of the water and the
+[06:11] benefits of water directly are connected to these specific things. If I go to the
+[06:15] Google and if I will search for some of these together with these specific
+[06:20] nutrients I will be getting actually certain types of context vectors or
+[06:24] specific type of let's say signals. I have chosen a random one by the way. You
+[06:28] can do it by yourself by changing the combinations but you will always
+[06:32] actually get enough level of results to connect these things to each other in
+[06:35] the same webpage and again we see that actually magnesium, enzymatic reactions
+[06:41] are connected to each other and water will be inside these articles as well. We
+[06:45] can also do it by telling entitled water or you can use some other types
+[06:50] of sections as well. We even have magnesium water or magnesium sulfite in
+[06:55] water or definition of magnesium rich mineral water and we are trying to be
+[07:00] connected to the all these specific contexts and all these constructed in
+[07:04] the in basis as well by optimizing actually the word proximities too. So
+[07:09] examining specific articles will be taking further time and I will be
+[07:12] giving more and more explanations but at the same time you will need to look
+[07:16] at here and look these areas by yourself as well. You will have that
+[07:20] opportunity. We will continue further and in the next lecture I will be
+[07:24] finishing the macro context area then I will be examining especially these
+[07:28] instructional parts then we will go to do specific supplementary
+[07:32] content. Thank you.

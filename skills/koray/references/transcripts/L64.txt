@@ -1,0 +1,88 @@
+# 64-Lecture 64 - Connecting Attributes of Central Entity (8 Min.)
+
+[00:00] Hello, this is the 64th lecture of the Semantic SEO course. In this lecture, we will dive into
+[00:05] our article methodology. Once we ask about how to know about the pH of the drinking water,
+[00:11] in this area, one more time, we tell that this is actually a general introductionary part,
+[00:15] which means that whatever we tell in this area or in this area or here, they all will be back
+[00:22] connected to this section as much as possible. Defining the pH of the water, acidity, alkali
+[00:27] water or features of these waters, usages or uses of these water benefits and harms
+[00:32] of these water types, they should be given in a somewhat a way. Which means that we won't
+[00:36] keep this section so long because if we keep it so long, the specific question in this area,
+[00:41] it will be less relevant. This way, our purpose here is giving an overall summary and starting
+[00:46] actually our definitive part as much as possible. And in this area, as you see here, we define
+[00:51] the pH of the water, but here we just define the pH. So we actually give both of the
+[00:56] definitions as much as possible and in a better way too. And we keep this part also short too.
+[01:02] Basically, we are balancing our overall contextual weight to stay in the borders of this query
+[01:08] network as much as possible. We usually call this contextual coverage. If you cover in this area
+[01:13] too much, then asking this question here, it will be redundant and the next parts, like the
+[01:18] parts in this area, they will be less relevant. When it comes to here, as you see, we directly
+[01:22] tell that human health section should be actually explained because as you already know, the benefits
+[01:28] of the water, which is connected to the quality of the water and it will be connected back to
+[01:32] the actual luxury of water. This is the most important attribute for us in a direct way.
+[01:38] When you look at this section, we directly tell our author to use this phrase, drinking water
+[01:43] pH level chart, and it is an image annotation. We give the image example here.
+[01:48] pH effects on water should be explained. We tell taste effect or health effects or how pH effects
+[01:56] the taste of the drinking water specific questions should be mentioned. And we put the chart to the
+[02:01] end of the specific area or at the end of the area as well. In our chart, if we are able to
+[02:07] mention the words like sparkling water, tap water, bottled water in a representative way,
+[02:12] it will be also helpful for us for further relevance and responsiveness too. Because if
+[02:17] we are able to use this represented image directly to be served in the search engine
+[02:21] result pages, it will be affecting our overall responsiveness and of course CTR and historical
+[02:26] data one more time. And when it comes to the testing, the pH level of the drinking water,
+[02:31] we talk about pH meter for the water and what kinds of metals and the tools actually can be
+[02:37] used for that. Then we directly ask to save pH ranges. In this section, you should understand
+[02:42] one more thing. pH levels, pH measurement and pH ranges and which ones are safe. All these
+[02:50] contexts and the phrases, they are actually connected to each other. And here we want
+[02:54] author to especially use these 9.5 pH water specific phrase and the best pH for drinking
+[03:02] water specific phrase should be used too. How this range is determined and what pH level is
+[03:08] dangerous to drink. So we give also the risk. It is important to use the word dangerous here
+[03:13] or the risk because it's an afternoon with the safe as well. Once we talk about the risks
+[03:18] and the dangers, then we actually go to the harms context directly. We ask the harms of the
+[03:24] high pH and also the low pH one more time. So we give its health effects, the benefits,
+[03:29] and then we give actual harms for both of them. And here we talk about alkaline water.
+[03:33] We define it one more time. Then we actually try to link it and alkaline water and acidic water in
+[03:39] a closer related way to each other because these are nearly opposite. Then we give the acidic water
+[03:44] and we give the harms and the benefits from the point of comparison section. Then we talk about
+[03:51] how to lower the pH of the drinking water. In this section, we try to give the specific tips
+[03:56] or some other types of measurement methodologies as much as possible. All the purpose in this area
+[04:01] when it comes to lowering the pH or let's say making it higher for certain types of purposes,
+[04:09] all the sections in this area, it is actually mainly for connecting these specific things to
+[04:14] each other with a fuzzy logic, which means that, as you know here, we mentioned the 9.5
+[04:21] or there are some other types of levels in this area. But from time to time, if we have a soda,
+[04:26] then if these are the pH levels here and if we need to drink the soda, but if we can't drink
+[04:33] water from this pH level, how we can change it. And if we change it, what will be the effect for it?
+[04:38] So we try to actually take an attribute for all the water types, then we measure it, calculate it
+[04:44] and change it. And then we try to understand how it affects the definition of that specific
+[04:49] water type one more time. And this is actually, this section is directly a contextual border here
+[04:57] before this part, these are actual main content directly. And after this specific question,
+[05:02] these are the supplementary content section as much as possible. And in this area, we have chosen
+[05:08] this question in a direct way because we try to take one of the attributes of a type of water
+[05:13] and we try to manipulate it like in any other water type. And once we ask this specific
+[05:19] question, what are the common drinking water pH levels? We actually, again, one more time,
+[05:23] annotating the information, our image, which is the representative image. And we start to give the
+[05:28] definitions of all these water types and we are giving their pH ranges and we are giving the
+[05:33] effect or the benefit of this water in the context of pH one more time. And then for just the A13,
+[05:41] which is distilled water, we tell give subtypes of bottled water and their pH level with an exact
+[05:47] answer, like bottled mineral water, bottled spring water, bottled artesian water, bottled glacial
+[05:53] water, bottled alkaline water, bottled rain water. If I want to structure my second or word second
+[06:03] or second models further, I use this specific structure in this area. And we are trying to
+[06:08] use all these seconds together with the bottled water because once we have the distilled water
+[06:15] in this area, we will need to actually connect the context back to the bottled water. And from
+[06:21] there, we will be able to direct the process to pH levels and their health effects and their
+[06:26] pH ranges and how they are measured and some other sections as well. So as you see here,
+[06:31] one more time, we have a micro context and a micro context. Again, we have a main content
+[06:35] and supplementary content and we have a contextual border. One more time, according to the target
+[06:40] page that we have chosen here, we have chosen some representative queries. And then from here,
+[06:45] we have connected everything back to the actual water or the last IPH level of the water. Then
+[06:51] we have connected everything back to the types of the water. We even modeled our second sense
+[06:56] in the context of bottled water because we are a bottled water brand. And once we do it,
+[07:00] we directly connect context to our specific brand type. And we go for sparkling water because it
+[07:07] has really good amount of source demand and disconnected to the also bottled water one more
+[07:11] time. And then we also use these specific anchor tags in this area ways to test pH of the water.
+[07:19] We didn't create it directly. alkaline, acidic, or some of these sections are not created in a
+[07:24] direct way as well, but they have been covered in some of the other brand other content briefs.
+[07:29] Since we didn't have enough level of budget or time, it wasn't easy to choose which one
+[07:34] to process directly or the first. That's why we needed to define these things inside these areas.
+[07:40] Since we didn't open alkaline or acidic water directly, we actually defined them in this area
+[07:45] in a better way too. So in the next lecture, we will talk about these contextual bridges
+[07:49] a bit further, then we will go to the articles. Thank you.

@@ -1,0 +1,82 @@
+# 07-Lecture 7 - Topic Distillation with Information Architecture (6 Min.)
+
+[00:01] Hello, this is the 7th lecture in the Semantic SEO course and we will talk about URLs and structure,
+[00:06] how we should be writing our URLs. In my methodology, I don't repeat the verse inside the URL. If
+[00:12] I tell Germany, I won't tell German a life or life in Germany or etc. I always try to
+[00:17] use single verse or two verse at top. If I use the same word two times inside my URL breakdowns,
+[00:26] it usually means that I will be using a kind of internal link between them. For instance,
+[00:31] here we actually have the culture and culture comes after the life, under the life. And
+[00:36] if you look at it here too, you see the culture one more time and it is under the visa, which
+[00:40] means that between this and between this one in this part, we will be creating an
+[00:44] internal link. And at the same time, I put the most important attribute to the top
+[00:49] in my topical map as a priority, but I also process the culture in the context of life
+[00:55] and religion comes again in the context of life in Germany. So, according to your
+[01:00] source context, the central search intent, and the core section of topical
+[01:05] math, you will need to understand what should be coming where exactly. As I say,
+[01:10] this is actually about sub-site retrieval. Because if you want to process and
+[01:16] retrieve information from this specific URL breakdown or this specific part,
+[01:22] it means that actually it will be coming in the context of Germany. One more thing
+[01:26] is that you should know about the URLs is that it is the first thing that the
+[01:31] Googlebot or Bingbot or any kind of search engine sees. Basically, if your
+[01:35] URLs is logical and if they reflect your main topic and if they are able to
+[01:40] align with each other together with your website topicality too, even the URLs
+[01:45] actually can provide a better initial rankings too. It's a small or minor
+[01:49] effect when it comes to ranking, but since it is the first thing that the
+[01:54] search engine crawlers actually see, the search engines can decide whether they
+[01:58] should crawl it or whether they should not crawl it. As you see in the Google
+[02:02] Search Console, we have a section like explored or that's explored but not
+[02:08] crawled, which means that actually they have seen the URLs but they didn't
+[02:11] crawl them. But if you are able to use a proper contextual crawl path and if
+[02:16] you are able to connect all these things to each other in a proper way,
+[02:19] the words that they see, it will be united and processed in the context of
+[02:26] life and Germany here. Then they will understand the main topic and if these
+[02:30] two are quality enough, they will assume that these will be quality too and
+[02:33] they will be crawling it as well. Our purpose here is actually convincing the
+[02:37] search engine faster and in an easier way. And with that said, when it comes to
+[02:42] the author section of the topical map, we actually go deeper inside our URLs
+[02:46] but when it comes to the core section, usually it is more flat. In the core
+[02:50] section, everything comes just under the visa. In the author section, most of the
+[02:55] things just come under the life. Life will be linking visa, anything under the
+[03:00] life, again they will be linking visa one more time. So you actually create
+[03:04] two main subsections and they will be connected actually back to the root.
+[03:08] When it comes to my methodology, inside my semantic content networks, most of
+[03:13] the time I actually have three hierarchies. One is root, the other one is
+[03:17] seed, the last one is not. So people usually use concepts like silo pages or
+[03:22] hub pages etc but most of the time SEOs actually use concepts without a
+[03:26] disciplined mindset. So when you look at the hubs, you will see that they are
+[03:31] actually a kind of ontology. When you look at the silos, they are a kind of
+[03:34] taxonomy. In semantic content networks, in these three layers, we actually use
+[03:38] both of them at the same time. If I just open my paint one more time in a natural
+[03:44] way and I like improvising things. So if you look at here, this is
+[03:51] basically what a hub is. It goes like that. Everything is connected to a
+[03:57] specific root and when I look at the silo, it is usually actually visualized
+[04:01] like this. And here, let's say. So this is a kind of silo structure or
+[04:09] example. The thing here is that in our structure, usually we have a root
+[04:13] which everything will be connected back to that and root will be connected
+[04:17] to your homepage. And this is the where actually you will be linking
+[04:20] from your homepage as well. Then at the same time, we have one minor
+[04:25] section and another minor section. And from here, they actually continue
+[04:30] to expand even further and further as well. And these things sometimes
+[04:35] interchangeably, they link each other as well. They always go to the
+[04:39] upper part and they go to the root and together they also link each
+[04:43] other too. The thing here is that these three layers, the root, the
+[04:47] seed, the node, all these three layers, actually, they provide a
+[04:53] kind of contextual crawl path. And this is where we actually create our
+[04:57] URLs structures. According to the, according to the URL structure
+[05:03] and the information tree, the relevance will be changing. If I
+[05:06] take religion from culture to the politics, everything will change
+[05:11] there because now I need to process the religion in the context
+[05:14] of politics. So it might be a political issue now rather than
+[05:19] something else, which means that we were reflecting actually our
+[05:23] overall macro context inside our title tag, which means however my
+[05:28] URL structure will be created, the title tags will be changing
+[05:31] according to them as well. In this case, if I put religion under
+[05:35] the politics, the title tag actually would be like religion
+[05:38] effect on politics or on elections in Germany, or religious
+[05:44] parties or religious political parties in Germany, which
+[05:47] would put me in a situation that I will, I will need to
+[05:50] process all the other types of political parties, political
+[05:52] issues, and it will be a political website, rather than
+[05:56] it is a related website. So you will need to configure these
+[05:59] things in that way. In the next lecture, we will talk about
+[06:02] the exceptions. Thank you.

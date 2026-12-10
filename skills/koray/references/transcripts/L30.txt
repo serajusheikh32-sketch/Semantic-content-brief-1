@@ -1,0 +1,60 @@
+# 30-Lecture 30 - Information Tree and Sub-site Retrieval (Sensing Importance) (5 Min.)
+
+[00:01] Hello, this is the 13th lecture in the Semantic SEO course. In this lecture, we will focus on
+[00:07] the information tree that we actually created in this area. So as I say, this was the first
+[00:13] main attribute that we have focused on. And then we see that benefit directly comes after
+[00:18] the voter. So I won't dive into the theories, but as I say, if you want to learn the logic
+[00:23] here, you should actually read about a topic distillation and sub-site retrieval. But basically,
+[00:29] I use single words in my URLs, and there is always a contextual connection between
+[00:34] them, voter benefit. There is no need to repeat the same word like this. And at the
+[00:39] same time, I am giving the most important term inside my URL because URL is the first
+[00:43] thing that the search engine crawlers will be seeing. As digestion starts in our mouth,
+[00:50] and the same way, the relevance calculation starts with the URL. So from even the beginning,
+[00:55] by optimizing the microseconds, I give the most important thing in URLs. You can tell
+[01:00] me why this is here. It's here because of the Shopify. I'm not a big fan, but it was
+[01:04] an obligation. And if you look at here, first we go with the benefit of the voter, then
+[01:10] we go with the certain types of conditions based on the voter, whether over-hydration,
+[01:15] retention, or percentage of water in the human body, or limon water, which is again
+[01:21] important for health or, let's say, a little bit burning fat. And it is important for water
+[01:27] fasting context as well. Then we have the amount of water that we should be actually consuming
+[01:33] a day and consuming water during the morning and living or not consuming water and living
+[01:38] like that. Then water and the minerals in water and their benefits as well. Then here,
+[01:45] we have fasting bottled on the versus tab. This section is important too, because here
+[01:49] actually we compare two different types of water in the context of all these things,
+[01:54] which means that actually two different types of these ends, they will be processed in the
+[02:00] context of all these and all other sections too. Then we have microplastics in the water, hot
+[02:06] water, cold water, which are antonyms to each other. And we definitely use internal links
+[02:11] between these two. And the sparkling water, which also is a type. At the same time,
+[02:17] you can tell me that why don't you have also bottled versus sparkling water? This section is
+[02:22] about actually contextual domains and a little bit how the search engines create indexes or indices
+[02:31] based on the documents. So the thing is that the bottled water, whenever we see this concept,
+[02:36] it is coming together with the tapped water. And since these two concepts, they are so close
+[02:42] to each other. Search engines usually associate them with each other and they assume that these
+[02:47] is actually a single contextual domain. And that's why the best approach that I can use here
+[02:53] in terms of macro context is just a comparison. But when it comes to the cold water or the hot
+[03:00] water or sparkling water, these have good amount of search demand as alone. And usually in the
+[03:07] semantic SEO projects or overall SEO projects, I suggest everyone to create less or fewer pages,
+[03:13] especially at the beginning of your SEO project. It will be very much more helpful for you.
+[03:19] Then we have drinking water with empty stomach, losing weight, which is connected again to the
+[03:25] burning fat or fasting distilled water, which is like sparkling or bottled and tap.
+[03:31] Then scarcity of the water, which is a different but connected thing to the living without water
+[03:37] and again, water fasting. Then we have over-hydration symptoms at the same time. And
+[03:42] as you see here, we process these two things in a different way. Because when you look at the
+[03:48] over-hydration, this is a state and symptoms is an attribute of this one. If it is really
+[03:53] important, usually you process it like this. If this website wouldn't be a Shopify website,
+[03:59] you will see that actually the URLs structure will be a little bit more different in this
+[04:03] case as well. Then we have contaminants in the water, which is also important for pollution
+[04:09] and the quality indicators for the water. And this is actually the most important section or
+[04:14] one of the most important sections for us one more time, which is connected to the benefits
+[04:19] of the water, types of water, brands for water, or recipes for water. So we start with the most
+[04:25] important attribute. And from here, we start to create the kinds of bridge to the other
+[04:29] sections as well. The next parts are not processed, but it will be really good if
+[04:34] you will be able to process them too. Since I know the topic of water from the water
+[04:41] filtration as well, it was easier for me. In some contexts, if you stick with the topic,
+[04:46] you will start to realize that all the entities and attributes on this specific topic are connected
+[04:51] to each other and queries are connected to them as well. Then you will start to feel and sense
+[04:56] how the search engine perceives all these things inside that specific topic. In the next lecture,
+[05:02] we will actually look at the headings or the H1s that we are choosing. And from there,
+[05:08] we will go to the a little bit image URLs and the image alt tags. Then we will check these
+[05:12] specific content briefs. Then we will check the specific articles and their methodology behind it.
+[05:17] See you soon.

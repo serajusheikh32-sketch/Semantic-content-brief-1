@@ -1,0 +1,95 @@
+# 76-Lecture 76 - Content Configuration with Algorithmic Authorship (9 Min.)
+
+[00:01] Hello, this is the 76th lecture of the Semantic SEO course and we examined this content brief before.
+[00:07] Directly we will dive into the article this time. We say definition of the water
+[00:11] intoxication will be the first section because it's synonym of the drinking too much water.
+[00:16] And directly we see the intoxication also inside our image and in this area we directly see that
+[00:21] we start with an is-a sentence and water intoxication is directly here too. A medical
+[00:26] condition included when too much water is consumed over a short period as defined by
+[00:31] Angus Whithill in the British journal of general practice. So first we have given our declaration,
+[00:36] then we have given our resources, then we give a certain type of synonym of it like hyponatremia
+[00:44] or hyperhydration. The overconsumption of water dilute about salt and electrolyte levels which
+[00:51] list the homostatic disruption and some other specific scientific terms here are being used.
+[00:58] You should always keep the distributional semantics and statistical linguistics in your mind.
+[01:03] For instance, if I will tell this search engine to list the pages from this source that uses
+[01:09] the word electrolyte in a closer rated way with the salt and the water and also the let's say
+[01:15] homostatic, a few pages will be coming together. The thing is all these pages are linking each
+[01:20] other and at the same time there are certain types of words that don't appear as words and contexts
+[01:26] that appear here but don't appear in the other one. The purpose here is actually bringing all
+[01:31] these pages closer to each other especially in the macro context and flowing it into a different
+[01:37] let's say direction. One more time we see a different brands section and we are linking
+[01:42] page rank here which I don't like but okay I won't talk about the page rank here at least.
+[01:47] So then we give the main symptom and the main reason. Wild water intoxication is right,
+[01:52] it's a severe condition and can lead to the commas and even the death according to the
+[01:56] with yield, higher endurance athletes or others who engage in intense physical activity. One more
+[02:02] time physical activity and athletes are used because the article that links here this one
+[02:08] athletes was directly inside our contextual vector and physical activity or physical performance was
+[02:14] directly inside actually our specifically the root article two. So we are actually overlapping
+[02:20] or we are constructing a knowledge base here and we give actually let's say the main effect or
+[02:25] the main symptoms or different types of context that we have written in this area and in this
+[02:30] section too. So they have been also been documented case of water intoxication caused by other
+[02:36] underlying health conditions and here actually one more time physical conditions by telling
+[02:41] physical conditions we connect it back to the word or the context of physical effects,
+[02:45] performance activity or diseases and then we give some certain types of let's say examples for them
+[02:52] and we use certain type of again universities days and the researchers one more time and
+[02:58] different types of researchers have been used in this area too and there are certain type of
+[03:04] let's say is sentence sincere and whenever we use actually some of these is sentences water
+[03:09] intoxication is always at the left water intoxication water intoxication one more time
+[03:14] and water intoxication one more time but here we actually have a certain type of
+[03:19] adjective this time which is which brings actually even more unique engrams for us
+[03:23] again water intoxication one more time we tell is. So there are some methods of calculating
+[03:30] water intake which comes here and in this part actually we try to prevent the let's say water
+[03:37] intoxication by diving into the water needs or the water need calculation. If you check the table
+[03:44] of content you will see the same of this directly here too and what is too much water intake we ask
+[03:49] because this is like the asking the same thing with a different type of definition and elevate
+[03:54] a different angle we tell that focus things or lesser connecting to the age and gender here.
+[03:59] So let's check the amount that qualifies as too much water intake varies based on age,
+[04:05] age, weight and physical activity levels and we give a resource. The standard advice from the
+[04:10] US national academics of the sciences engineering and the medicine is that 2.7 for women and 3.7
+[04:16] for liters of liquid or fluids is a healthy intake per day. One more time we have repeated a certain
+[04:22] type of answer as you see you don't always have to use a different source by the way as long as
+[04:26] you're able to connect that fact and the resource and that numeric values and the fact basically
+[04:31] to this specific context it will be good for you. One more time we are using a numeric value
+[04:36] representative image and we even give actually like percentage of the water in the bodies in
+[04:42] a representative way as well and we give sources to this part too. So if you continue to read here
+[04:49] to more specifically determine or determine what the best water intake for you is use calculations
+[04:54] based on your weight and exercise. If not exercising we just connect it over here as
+[04:59] remember it was in this section too. Basically if we use cross page natural language inferring
+[05:07] we are always aligning with ourselves we are not conflicting with ourselves. If we turn entire
+[05:13] website into a single pdf and if you go to the humeta AI or this type of other sources and if
+[05:20] we would upload entire pdf to this source and if you would ask AI that is there any conflicting
+[05:27] information or something like that you will realize that even if there is a conflicting
+[05:31] information it will be coming from the different resources or the sources. So we are always aligning
+[05:36] with ourselves as much as possible in these areas. So what are the effects of drinking too
+[05:43] much water? Again one more time we are actually using a we tell user paragraphs harms effects
+[05:48] should be described. The effects of drinking too much water includes basically we are using
+[05:53] directly our question format here too. Then we tell includes mild issues such as excessive
+[06:02] urination, moderate issues such as vomiting and crumbs and serious issues. You should understand
+[06:08] one more thing if you have watched the Saigon speech that I have given we don't tell just
+[06:12] issues we tell mild issues then serious issues and also moderate issues. We have given three
+[06:19] different ranges here and we created three different classifications for these things
+[06:23] which we basically go even further from other sources as well. If the person asks that what
+[06:28] are the severests or the most important issues connected to here we will be able to answer it
+[06:36] but for the rest it won't be that much possible. But there is not that much medical evidence of
+[06:41] the long-term effects of the consistent over-hydration. So we also talk about short-term
+[06:46] and the long-term effects as well. Although fairly rare doctors like Dr. Brenda Davie
+[06:51] acknowledge that over-hydration can be just as dangerous as a dehydration and here we connect
+[06:56] or also compare it to the others too. Here we ask are there dangerous effects of drinking excess
+[07:01] of water and this section we use a specific word dangerous here then directly here too which is
+[07:06] a kind of context let's say contextual direction and the context hint that we are giving for the
+[07:12] next section so that this can bridge here to the here and directly we tell yes there are
+[07:18] dangerous effects of drinking too much water that can become dangerous or even fatal if they lead to
+[07:23] the severe water intoxication the word fatal here is a sub-classification of for dangerous as well
+[07:29] because there are dangerous but not non-fatal effects as well these include seizures commas
+[07:35] brain damage organ failure the video blah blah blah science etc shows it etc. When we talk about
+[07:42] the symptoms one more time you will realize that we give list definition on listing in this
+[07:46] area definition and the listing and it will be good to use one more image here since we have a
+[07:52] priority here it will be easier as well and when we talk about the color of urine in this part you
+[08:00] will realize that the color of urine can signal water intoxication it is an observable symptom
+[08:06] because the kidneys blah blah blah the important thing here is if you tell observable symptom
+[08:11] which means there are also non-observable symptoms as well and you will need to define them
+[08:15] and at the same time we directly tell we don't tell for instance directly tell what the color
+[08:22] of urine is we tell why it is important for water intoxication directly we start from there
+[08:28] as well and in this part we even give the shades of urine or specific health related sections as
+[08:34] well so in the next lecture we'll continue to examine this article since this one is
+[08:39] really long in the next one

@@ -1,0 +1,61 @@
+# 29-Lecture 29 - Prioritization of Topics with Attribute Filtering (5 Min.)
+
+[00:00] Hello, this is the 29th lecture of the Semantic SEO course. In this lecture we will dive into
+[00:05] this diagram to understand the topical maps a little further. Most of the time I
+[00:10] don't suggest you to use this type of visualizations. This is just an exception
+[00:13] because the client wanted to see something like this and we created it.
+[00:17] But this is a good sample to be able to see some of the root attributes. From the
+[00:22] previous lectures you should remember the root attributes, rare attributes, unique
+[00:27] attributes and attribute filtering. So when you look at here there are some
+[00:32] root attributes that we actually have chosen together with some certain types
+[00:36] of contacts. For instance, quality is actually the most important attribute
+[00:40] that we have chosen and there is a derived attribute from there. If you
+[00:45] check the entity attribute value case study you will get what I mean with a
+[00:48] derived attribute. And from here we actually get the most important
+[00:54] derived attribute which is the benefits. Section important here because we didn't
+[00:59] talk about water benefits directly. First we have actually moved to the quality.
+[01:04] From quality we came to the benefits and from benefits to the section that
+[01:09] actually we mainly processed we see like benefits of mineral water, drinking
+[01:15] water in the morning or drinking water before bed, can water lower blood
+[01:22] pressure or these type of health related things. So you can tell me that
+[01:26] why mainly actually we have focused on the health industry in this specific
+[01:31] project. The purpose of the topical authority is showing that you are more
+[01:35] authoritative plus quality responsive relevance and you are a better brand
+[01:41] than the others based on the information that ripples the
+[01:44] accurate knowledge that you actually have. And to be able to do that
+[01:48] you will need to show the search engine that you are able to outrank or you
+[01:53] deserve to outrank the top authorities. If I would start to go with the water
+[01:58] types and the water brands and bottle design for instance these specific
+[02:04] queries or these specific topics like the tourism related things or mocktails
+[02:09] or other types of foods and drinks even if I am able to outrank these
+[02:13] specific web sources that rank in these contextual domains they won't give me that
+[02:19] much authority. But if I am able to actually outrank especially the sources
+[02:24] like Healthline, WebMD, Medical News Today, Everyday Health for a really long
+[02:30] time it will basically tell the search engine algorithms that Svalbard is a
+[02:34] website or a brand that can actually give more accurate richer information
+[02:39] compared to the top authorities. If you are able to outrank top authorities for
+[02:44] really important attributes for your central entity which is water here then
+[02:50] after certain amount of time you will actually have an established authority.
+[02:56] Once you get this authority state then you can go to the other topics way
+[03:01] much easier because the clicks that we are taking here they are coming from
+[03:05] the most important authorities and if you are able to decrease your cost of
+[03:10] retrieval while increasing the quality of your index pages and if you are
+[03:16] able to reflect these quality pages directly inside your actual homepage which
+[03:21] means whenever they come to your website they directly see these pages which are
+[03:25] really quality and you pass all the page train internal page train through
+[03:29] these pages all the images are unique there are really good amount of
+[03:33] researchers and studies then it means that after certain amount of time you
+[03:37] will be actually perceived an authority like this the first thing that you
+[03:41] should do in semantics is that actually being classified together with the top
+[03:46] authorities you wouldn't like to be associated or classified with ordinary
+[03:52] blogs or low-quality forum websites so that's why instead of going with the
+[03:59] recipes the first topic that I have chosen was YL niche topics and
+[04:04] most people do the opposite they go with the easy queries easy topics first
+[04:08] but in my situation I always wanted to be an alternate first to these top
+[04:13] authorities then I want to make them to follow me as being the main authority
+[04:20] on their specific contextual domain so it was the reason that we actually
+[04:25] processed mainly these area with all these 27 or 28 article and then of course
+[04:32] we didn't process the rest but this is the overall look and the anatomy of the
+[04:37] topical map here of course these connections here they reflect the
+[04:40] possible internal links but only like 10% of the internal links are here in
+[04:45] reality is very much more so we will dive in further thank you

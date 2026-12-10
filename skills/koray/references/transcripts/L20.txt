@@ -1,0 +1,76 @@
+# 20-Lecture 20 - Question Generation, Ranking and Canonicalization (6 Min.) (1)
+
+[00:00] Hello, welcome to the 20th lecture. In this lecture we will generate some questions and
+[00:05] to be able to make it more authentic actually, as I always like, I will just
+[00:09] improvise. So this is random word generator. I just want actually three
+[00:13] words and then I will generate them. I don't use any kinds of qualifier here so
+[00:18] let's go with the friendship. So to be able to generate these questions since we
+[00:25] have an unnamed entity here, which is a concept, first you should understand
+[00:29] what types of words can actually appear after the friendship. It might be a type,
+[00:34] it might be style, it might be problems or relationships, let's say. Then after
+[00:41] writing some certain types of types you can even continue from this area. You
+[00:45] can tell that for instance you can group the friendships as let's say bad
+[00:49] friendships or let's say the good friendships. You can also tell that let's
+[00:57] say eternal friendships or friendship examples from history or let's say also
+[01:04] let's say moods of friendship and many other things. They can directly come
+[01:11] under the type area but of course there are many more friendships. For instance
+[01:15] we can also talk about friendship types in let's say business places or we
+[01:21] can talk about friendship directly in sport too. But while creating these
+[01:26] context vectors we should be actually starting to create some certain types of
+[01:31] questions for these things. So we focus on type, style, problems, relationships or
+[01:36] friendship in business place or sport and if you talk about the type for
+[01:40] instance we can group them according to the bad or good or eternal which
+[01:45] means that the benefit of friendship brings actually good and bad. Then
+[01:51] duration of the friendship brings things like long-term friendship or
+[01:54] eternal friendship or short-term friendship. Then we also have examples
+[01:58] for all these things from maybe history or at the same time we can have
+[02:04] different types of moods or different types of motives for different types of
+[02:08] friendships as well. Since we don't know everything about this concept since
+[02:14] we don't know or since we didn't read something as an SEO when you don't
+[02:18] have that much time you will need to train the search engine for
+[02:22] the questions that you are generating. And there are 99 different ways of
+[02:27] generating the same question with different types of words or word
+[02:30] orders or sequences. For instance what is the definition of friendship? We can
+[02:37] also ask let's say what is friendship directly. We can also tell what does
+[02:42] friendship mean. Then we can also ask that what does friendship mean in
+[02:49] dictionary. We can also tell and we can actually change this question even
+[02:54] further and further by telling that what is the meaning of friendship. But if you
+[02:59] ask this question like this the meaning of friendship might actually signal as a
+[03:04] purpose of friendship like what's the point of friendship and we can also ask
+[03:09] that too. What's the point of friendship? We can also tell that what is the
+[03:19] concept of friendship and we can tell that what is the first definition of
+[03:26] concept of friendship. So when it comes to question generation as I say we can go
+[03:32] to the chat GPT or somewhere and we can generate 200 more. But most of the
+[03:36] time when it comes to semantics I always suggest you to use your brain
+[03:39] first then go through. So in this case if I will tell you something like this
+[03:43] which one of these questions is best to use in your content brief. So here maybe
+[03:49] I have written it too but question ranking is something that the search
+[03:53] engines always does. For instance from the Google's example here if you use
+[03:57] the query advocacy meaning then we actually generate questions and
+[04:01] according to the Google's latest model in this research paper the specific
+[04:06] advocacy meaning actually ranks this specific question first what is the
+[04:11] meaning of advocacy rather than let's say what is the meaning advocacy. So in
+[04:17] this case you will need to actually get what kinds of questions are ranked
+[04:21] based on what by checking the search engine result pages or you will need
+[04:25] to read this type of research papers or you will need to read patterns and then
+[04:29] you will start to implement these rules. But there are some certain things
+[04:33] there. First of all the shortest question is actually better then after you ask
+[04:40] the shortest question just fix the grammar as an expert. In this case
+[04:44] actually what is the definition of friendship is the best question that you
+[04:48] can ask here because if you just ask what is the friendship the friendship might
+[04:54] even signal actually a kinds of movie or movie genre the friendship movie let's
+[05:00] say or the game or something like this game or something I didn't plan it as you
+[05:06] see it was just random and here we definitely have a movie there so to be
+[05:10] able to actually signal your context directly and you mean you should mean
+[05:15] that the definition once you ask your representative question then go deeper
+[05:21] with let's say specific context question in this case you can ask even there
+[05:27] what is this second definition or you can even tell what is the definition of
+[05:33] friendship let's say in childhood and in this part you are actually going
+[05:38] deeper for certain type of contextual vectors according to the query network
+[05:43] that your target you will need to generate more relevant questions through
+[05:46] this query group and according to that you will need to expand your answers
+[05:50] further and further. So in the next lecture we will be focusing on
+[05:55] actually contextual hierarchy and contextual structure and we will return
+[05:59] slightly back to the contextual vector sometimes after the first fundamental
+[06:05] lectures we will dive in to do some other actual real-world case study
+[06:09] examples then we will create these things by ourselves thank you

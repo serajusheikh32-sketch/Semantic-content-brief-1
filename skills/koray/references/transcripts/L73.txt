@@ -1,0 +1,81 @@
+# 73-Lecture 73 - Bending Meaning and Context (Talking to Search Engine) (6.30 Min.)
+
+[00:01] Hello, this is the 73rd lecture of the Semantic SEO course. I was about to start then I actually
+[00:05] got a kinds of notification and I realized that Microsoft launched their image creator
+[00:11] and due to the momentary context I used this specific prompt, even if I have written this
+[00:16] wrong, a luxurious Arctic water company logo. I can tell that this is the only one nearly
+[00:21] that is luxury due to the font, family, color and the background. This is too Arctic but
+[00:26] it seems like good but of course it basically uses dale which is not new but it's in a ways
+[00:33] free at least for limited amount of users for now. So when we look at our supplementary content
+[00:39] in this area, we ask a few more questions and one of them is what is the difference
+[00:44] of luxury drinking waters. When we tell the luxury drinking waters as you see here we
+[00:50] tell drinking waters which is the plural form of the specific phrase and drink,
+[00:55] drink or drinking or other types of lemmatizations or the stomachs. If you
+[01:00] have certain types of words or the wordings inside your macro context try to always
+[01:05] variate them as long as it makes sense. The purpose here is that bringing a new
+[01:10] meaning to the word seconds of drinking waters. Instead of water we tell waters
+[01:16] which is an annotation for bottled drinking water brands. If you are able to
+[01:22] bring this specific phrase closer to this one from here to here and from here
+[01:28] to these specific brands it will be an advantage for us because when you tell
+[01:33] benefits of drinking water it will be like benefits of bottled drinking
+[01:38] waters. The purpose here is creating at least even if it is teeny tiny
+[01:43] possibility that for changing the meaning of this specific phrase seconds
+[01:48] when it is plural to this area it means that based on the similarity of this
+[01:54] phrase to this one there will be a possibility that we are actually asking
+[01:59] and talking and processing about the benefits of Svalbard. So the purpose
+[02:05] here is being objective and especially connecting the Svalbard to the
+[02:10] benefits of drinking water or connecting this article back to our source
+[02:14] context and at the same time changing the meaning of these specific phrase
+[02:17] seconds in the eyes of search engine as well by adding just a single letter.
+[02:21] That's why we didn't tell bottled luxury water or drinking water brands here.
+[02:26] We just change a single letter or edit one more letter by keeping this
+[02:31] highly similar to the original macro context word and we change its meaning
+[02:34] further. We have given the country origin and we have given the most
+[02:37] important unique attribute for all of them and as you see most detail is
+[02:42] directly in this area. The others they don't have that much related verse it
+[02:47] says gold and silver which has a different context with luxury.
+[02:50] Champagne is different as well. Crystal again different. Glacial melt water
+[02:55] source from Patagonian wilderness again that not that much but when you look at
+[03:00] here bottled water, rare iceberg, source, carbon negative, award winning packaging.
+[03:05] So the purpose here is actually connecting this brand mostly to the
+[03:09] specific section and you can tell why it is in the first rank. The purpose there
+[03:13] is actually keeping the specific list more more objective and natural at the
+[03:18] same time. How to avoid the hydration? The first thing that we will need to be
+[03:23] doing is actually defining the specific thing like the hydration refers to a
+[03:27] significant loss of body water and the electrolyte at a rate greater than the
+[03:31] body's ability to restore it varying degrees of their variation can lead
+[03:35] etc. Then after definition we directly give the best way for actually doing
+[03:41] that and this specific way will be connected through this definition and
+[03:46] then we actually give multiple other ways ways to ensure you drink enough
+[03:50] water and avoid the effects of the hydration include having a glass of
+[03:54] water when you wake up in the morning which is connected one more time to do
+[03:58] drinking water in the morning. The reason that you don't see directly the
+[04:02] morning created question here is that it is it is directly answered many times
+[04:08] inside the article but whenever you don't have a specific contextual layer
+[04:13] inside your contextual vector you can actually add it directly to these type
+[04:17] of specific sections as well and once we give these type of let's say
+[04:24] suggestions we reflect them in all the images so basically in these areas or
+[04:30] whether in these supplementary areas there are some certain rules that we are
+[04:33] using also for anchor text for instance we don't link from the first word we
+[04:39] always try to link after we give the definition of the specific entity
+[04:45] inside the specific question after the definition we answer the question with
+[04:50] the specific predicate then actually we give the specific anchor text as well and
+[04:55] if you go back or if you go this article you will realize that these specific
+[04:59] definition with this type of words it will be repeated in this area by
+[05:02] enriching it further because we want the best possible definition for this
+[05:06] context or this entity to be in in this in this article since it has it
+[05:13] inside its macro context then we use this representative image directly we
+[05:17] give certain types of unique unique explanations and also suggestions for
+[05:22] that as well and if you ask what are the symptoms of drinking too much water one
+[05:27] more time which is the last question that we have asked and the most
+[05:31] prominent of the nine signs you are drinking too much water are nausea
+[05:35] rosiness or and the confusion one more time we give the most important ones
+[05:39] and these are just a three out of nine then we actually give certain types of
+[05:44] let's say reasons causes or suggestions for preventing it as well so basically
+[05:50] this was the first article check that we have to have done together and in the
+[05:54] future lectures after certain amount of time I will be publishing the videos
+[05:59] that I was revising these articles by editing in inserting new new concepts
+[06:07] or checking their efficiency as well and these videos are like one year from
+[06:13] one year ago which means that you will be able to see me while I am just
+[06:17] creating these things with notes as well so in the next lectures we will see one
+[06:22] more article check together thank you

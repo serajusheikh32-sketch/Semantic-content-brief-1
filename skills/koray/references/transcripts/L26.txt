@@ -1,0 +1,64 @@
+# 26-Lecture 26 - Semantic Content Item Brief Template (Sensing Content Network) (6 Min.) (2)
+
+[00:01] Hello, welcome to the 26th lecture of the Semantic SEO course. In this specific lecture, we will
+[00:06] examine how we actually set structure the within that net project for all of the countries,
+[00:11] then we will actually check the results. And you should understand that whatever we have
+[00:15] shown in this area in cytotopical map, title tags, URLs, or these labels, rules, content
+[00:21] configuration section, or this contextual vector hierarchy set structure and the connection,
+[00:27] and processing query terms for generating questions, ordering questions, giving them
+[00:31] a hierarchy, and giving a structure and a format. And based on the attribute filtration methodologies
+[00:38] or the attribute types, question generation methodologies as well, we do all these things
+[00:43] for all the countries, which means that if you want to go in a fast way with these
+[00:48] methodologies, the topical map structure that you created, you should understand that you
+[00:52] are not creating it only for this specific entity, you are creating it for all the countries.
+[00:59] That's why you will need to decrease the amount of differences between different types
+[01:04] of countries or different types of entities from the same, let's say the parent type
+[01:10] or the class. So basically, for certain types of countries, sometimes economy or sometimes
+[01:16] policy or famous artists might be actually more important than others based on these
+[01:21] specific attributes. But still, mostly you will need to follow this order, because we
+[01:26] are actually creating a certain type of content item brief template, which means that this
+[01:33] template here, it has been created for this source with a specific type of search intent,
+[01:39] which is a central search intent. And while doing that, actually, we try to decrease
+[01:44] or minimize the differences between these entities. So basically, most of the time,
+[01:50] this specific anchor text or this specific anchor text or this one, mostly it will stay
+[01:55] same. But according to the unique attributes or the rare attributes that we have shown here,
+[02:01] it will be changing. And basically, if we come to the Asia, Europe or North America,
+[02:06] you will see that actually, we have done this specific process for all these attributes
+[02:12] with all different questions for different queries. And while doing that, we usually
+[02:18] try to keep things similar. The purpose of that is also understanding the overall efficiency
+[02:25] of the semantic content network. Because for this specific question, for let's say
+[02:30] the climate or the religion, etc, if we actually ask this question for France, for Poland,
+[02:37] for other countries inside Europe, and if we always ask this question at the second
+[02:42] part, and then if we go to the another age two, like this directly, then we can
+[02:47] check what kinds of actual query terms that we are writing, especially for these entity attribute
+[02:53] pair and the targeted, let's say the content brief. If we see that mostly, we are missing
+[03:00] the features in the past. If we see that mostly, we are not able to pass relevance
+[03:04] to these specific anchor text and the targeted article, it means that directly, we can change
+[03:11] the place of this question with this one in 30 countries or in 30 different semantic
+[03:17] content network. This process here actually provides you a quick content configuration process.
+[03:25] You can change actually maybe even 100 pages like this. And all of the time, you know
+[03:30] that all of these pages just change the place of these two question or you added two more
+[03:36] question by focusing on these type of attributes or the query terms that involved entities
+[03:42] and the attributes. The thing here is that a query that exists for Germany, it might
+[03:47] not exist for France, but still, in the context of synthetic search queries, the search engines
+[03:53] will be actually using the same queries or combined queries for the entities from
+[04:00] the same type. For instance, religion in France might not be a query that has been
+[04:05] searched by the users. But if it is searched for Germany, it will be a phrase taxonomy
+[04:09] or phrase seconds that you will be able to use there inside headings or the structure.
+[04:15] So in this context, this methodology here, it will be helping to you actually see the
+[04:20] overall picture. You should understand that the connection or let's say, the specific
+[04:27] correlation between articles and content briefs, it should be closer to each other. If we
+[04:33] see this specific heading for this specific content brief, it should also exist inside
+[04:37] the article so that you can analyze your semantic content network between these tabs
+[04:43] in a really quick way by checking what you have written, in what order and in what format
+[04:48] for what kinds of a coverage weight for the entire network. Then for other entities
+[04:55] from the same type, suddenly you can remove, change or add more so that you can take
+[05:00] a feedback from search engine. To take the feedback from the search engine, you need
+[05:05] to do bulk changes in a quick way and in an understandable way. One more thing is that
+[05:10] always remember that we are creating these semantic content networks for all the entities
+[05:15] from the same type. Then during the content configuration, according to the unique attributes,
+[05:21] we add more things, especially in the e-commerce SEO. We have many examples like that. One
+[05:27] brief might work really well for a product, but for another, it might work less. In this
+[05:32] case, we try to find the distance and the differences and then we continue to configure
+[05:36] it further. Thank you. In the next lecture, we will look at another example from another
+[05:43] project.

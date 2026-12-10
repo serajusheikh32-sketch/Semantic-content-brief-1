@@ -1,0 +1,3945 @@
+{
+ "version": 2,
+ "lecture_sha256": "98b2181b208f7582ffa70787f8290684509249190dd211867f419d2e275a4228",
+ "lecture_lines": 446,
+ "rules": {
+  "L01-01": {
+   "text": "a51cb2a5cefca53e",
+   "checks": []
+  },
+  "L01-02": {
+   "text": "25c81e18ac019f8a",
+   "checks": []
+  },
+  "L01-03": {
+   "text": "cc722e5f4dd630a6",
+   "checks": []
+  },
+  "L01-04": {
+   "text": "212a2e38901686fa",
+   "checks": []
+  },
+  "L01-05": {
+   "text": "095a1e62af1353e9",
+   "checks": []
+  },
+  "L01-06": {
+   "text": "f08b175a9af7c845",
+   "checks": []
+  },
+  "L02-01": {
+   "text": "439545f16af02b40",
+   "checks": []
+  },
+  "L02-02": {
+   "text": "db76d8b4e0a28cb2",
+   "checks": []
+  },
+  "L02-03": {
+   "text": "3c8ab65edf59fc26",
+   "checks": []
+  },
+  "L02-04": {
+   "text": "e48250809bcc11e7",
+   "checks": []
+  },
+  "L02-05": {
+   "text": "439dd6080f7f1b9e",
+   "checks": []
+  },
+  "L03-01": {
+   "text": "fb17e80275176e75",
+   "checks": []
+  },
+  "L03-02": {
+   "text": "bea25a56bfa9bdd6",
+   "checks": []
+  },
+  "L03-03": {
+   "text": "3cbd1a5d76fcea0f",
+   "checks": [
+    "A01"
+   ]
+  },
+  "L03-04": {
+   "text": "32c1495eb2a3c611",
+   "checks": []
+  },
+  "L03-05": {
+   "text": "e387c5e3cc468b22",
+   "checks": [
+    "A03"
+   ]
+  },
+  "L04-01": {
+   "text": "43fce5e2ed2a59e5",
+   "checks": []
+  },
+  "L04-02": {
+   "text": "94263bbb38325eed",
+   "checks": [
+    "K148w"
+   ]
+  },
+  "L04-03": {
+   "text": "86c680f1d0cab7fb",
+   "checks": [
+    "A09"
+   ]
+  },
+  "L04-04": {
+   "text": "4f9f1c7c6de79578",
+   "checks": []
+  },
+  "L04-05": {
+   "text": "dc4e2b05191e5068",
+   "checks": []
+  },
+  "L05-01": {
+   "text": "ddb0b2ee6bd817f3",
+   "checks": [
+    "A27w"
+   ]
+  },
+  "L05-02": {
+   "text": "58ff81ef61e64f32",
+   "checks": [
+    "A28w"
+   ]
+  },
+  "L05-03": {
+   "text": "580441ff0086a378",
+   "checks": []
+  },
+  "L05-04": {
+   "text": "32254f87ff1629a2",
+   "checks": []
+  },
+  "L05-05": {
+   "text": "f006edb17d341d9c",
+   "checks": []
+  },
+  "L05-06": {
+   "text": "25cf9b66e54d81c3",
+   "checks": []
+  },
+  "L05-07": {
+   "text": "6f2c4b29b89e7213",
+   "checks": [
+    "A29w"
+   ]
+  },
+  "L06-01": {
+   "text": "0e0bb6694e55a416",
+   "checks": []
+  },
+  "L06-02": {
+   "text": "a69abba122dfe9d1",
+   "checks": [
+    "A06"
+   ]
+  },
+  "L06-03": {
+   "text": "c84922a6723e7c5a",
+   "checks": [
+    "A27w"
+   ]
+  },
+  "L06-04": {
+   "text": "25bdbde846e813b3",
+   "checks": []
+  },
+  "L06-05": {
+   "text": "e4eac55acd92899f",
+   "checks": []
+  },
+  "L07-01": {
+   "text": "3dbf4cbfaed27de8",
+   "checks": []
+  },
+  "L07-02": {
+   "text": "6aac38b46c225ddc",
+   "checks": [
+    "A03"
+   ]
+  },
+  "L07-03": {
+   "text": "fcff5e10a633604a",
+   "checks": [
+    "A17"
+   ]
+  },
+  "L07-04": {
+   "text": "a99d7d66a42125ad",
+   "checks": [
+    "K103"
+   ]
+  },
+  "L07-05": {
+   "text": "46e075f26adcfd11",
+   "checks": [
+    "A02"
+   ]
+  },
+  "L07-06": {
+   "text": "6f4609751310cb67",
+   "checks": []
+  },
+  "L07-07": {
+   "text": "ab4ef972a89de6c3",
+   "checks": []
+  },
+  "L07-08": {
+   "text": "5d89a4867e096d04",
+   "checks": [
+    "A30w"
+   ]
+  },
+  "L08-01": {
+   "text": "8ce3ebb0f7b2ac78",
+   "checks": []
+  },
+  "L08-02": {
+   "text": "42c9dc9cdb3619c0",
+   "checks": []
+  },
+  "L08-03": {
+   "text": "775e7724f773b572",
+   "checks": []
+  },
+  "L08-04": {
+   "text": "f70463fa71c62834",
+   "checks": []
+  },
+  "L08-05": {
+   "text": "1fb30baf1c47c165",
+   "checks": []
+  },
+  "L09-01": {
+   "text": "216933645771b576",
+   "checks": [
+    "K20"
+   ]
+  },
+  "L09-02": {
+   "text": "29dcfb970b17fbf6",
+   "checks": [
+    "K185"
+   ]
+  },
+  "L09-03": {
+   "text": "bdedd50b8fdb83d5",
+   "checks": []
+  },
+  "L09-04": {
+   "text": "fa560ff09508a90c",
+   "checks": [
+    "A08"
+   ]
+  },
+  "L09-05": {
+   "text": "e3854273dcfe3a33",
+   "checks": [
+    "A31"
+   ]
+  },
+  "L09-06": {
+   "text": "4a7ad6bccbe33589",
+   "checks": []
+  },
+  "L09-07": {
+   "text": "b03122b93a43fc43",
+   "checks": []
+  },
+  "L09-08": {
+   "text": "01b980f894974af2",
+   "checks": []
+  },
+  "L10-01": {
+   "text": "6152d404c1eca46e",
+   "checks": [
+    "A03"
+   ]
+  },
+  "L10-02": {
+   "text": "fb5f83e412a224de",
+   "checks": [
+    "A04"
+   ]
+  },
+  "L10-03": {
+   "text": "9c1ed2c6c43a29b9",
+   "checks": []
+  },
+  "L10-04": {
+   "text": "e44fdc086eaadd34",
+   "checks": []
+  },
+  "L10-05": {
+   "text": "75c65dd0582bfbbe",
+   "checks": []
+  },
+  "L11-01": {
+   "text": "51246efc11ac36c4",
+   "checks": []
+  },
+  "L11-02": {
+   "text": "2d82d8d4133e3ddb",
+   "checks": []
+  },
+  "L11-03": {
+   "text": "3907ddd8ae8eaeee",
+   "checks": []
+  },
+  "L11-04": {
+   "text": "a0a30081848b9653",
+   "checks": []
+  },
+  "L12-01": {
+   "text": "e2abbecf0c7d330b",
+   "checks": [
+    "A01"
+   ]
+  },
+  "L13-01": {
+   "text": "9b17dc6fc869c366",
+   "checks": []
+  },
+  "L13-02": {
+   "text": "420bb441803fa8a5",
+   "checks": []
+  },
+  "L13-03": {
+   "text": "8d5f5d7d8f3f533b",
+   "checks": []
+  },
+  "L13-04": {
+   "text": "f0e31811e7b385ac",
+   "checks": []
+  },
+  "L13-05": {
+   "text": "9bdda7183321435e",
+   "checks": []
+  },
+  "L13-06": {
+   "text": "b404b4a55a4f26ca",
+   "checks": []
+  },
+  "L14-01": {
+   "text": "1f973dfb3dbcb836",
+   "checks": []
+  },
+  "L14-02": {
+   "text": "2d083a06df534e2c",
+   "checks": [
+    "K133"
+   ]
+  },
+  "L14-03": {
+   "text": "f33d497763eb0dda",
+   "checks": []
+  },
+  "L14-04": {
+   "text": "186d0ec6605908f5",
+   "checks": [
+    "K12"
+   ]
+  },
+  "L14-05": {
+   "text": "1606e97b99f51747",
+   "checks": [
+    "K14"
+   ]
+  },
+  "L14-06": {
+   "text": "ff135b901548a1a5",
+   "checks": []
+  },
+  "L15-01": {
+   "text": "b635a9fd309d65be",
+   "checks": []
+  },
+  "L15-02": {
+   "text": "9faed31c74e6fe21",
+   "checks": [
+    "K50"
+   ]
+  },
+  "L15-03": {
+   "text": "f192d9983c2aca58",
+   "checks": []
+  },
+  "L15-04": {
+   "text": "6791bb3cb710e626",
+   "checks": []
+  },
+  "L16-01": {
+   "text": "d868c6186792a344",
+   "checks": [
+    "A10",
+    "K104"
+   ]
+  },
+  "L16-02": {
+   "text": "273a580d130ad98c",
+   "checks": [
+    "K70"
+   ]
+  },
+  "L17-01": {
+   "text": "935b8d9c16cdaea3",
+   "checks": [
+    "K147"
+   ]
+  },
+  "L17-02": {
+   "text": "5b4c02fe24d4ef14",
+   "checks": []
+  },
+  "L17-03": {
+   "text": "f377f480aea4a1a2",
+   "checks": [
+    "K169"
+   ]
+  },
+  "L17-04": {
+   "text": "c507cb59e63e97fb",
+   "checks": []
+  },
+  "L18-01": {
+   "text": "aa3a9763b2cfa4cd",
+   "checks": [
+    "K146w"
+   ]
+  },
+  "L18-02": {
+   "text": "fe0247b2491b9cf2",
+   "checks": [
+    "K177"
+   ]
+  },
+  "L18-03": {
+   "text": "5707856bf0b74c83",
+   "checks": []
+  },
+  "L18-04": {
+   "text": "8589d95740e7edab",
+   "checks": []
+  },
+  "L18-05": {
+   "text": "f08f99475c18ec73",
+   "checks": []
+  },
+  "L18-06": {
+   "text": "d62d351033c372a5",
+   "checks": [
+    "A32w"
+   ]
+  },
+  "L18-07": {
+   "text": "c14f27bddf5d8c27",
+   "checks": []
+  },
+  "L19-01": {
+   "text": "4415a012b2da52b6",
+   "checks": [
+    "A10",
+    "K71"
+   ]
+  },
+  "L19-02": {
+   "text": "2075870aa9fe6b7f",
+   "checks": [
+    "K152w"
+   ]
+  },
+  "L19-03": {
+   "text": "2f74267a5b86606f",
+   "checks": [
+    "K167"
+   ]
+  },
+  "L19-04": {
+   "text": "4cc00bf9ae9413cf",
+   "checks": [
+    "K114"
+   ]
+  },
+  "L20-01": {
+   "text": "91177541b3dfad58",
+   "checks": []
+  },
+  "L20-02": {
+   "text": "231f7cb15935528d",
+   "checks": [
+    "K176w"
+   ]
+  },
+  "L21-01": {
+   "text": "efc3652dc755ec3c",
+   "checks": []
+  },
+  "L21-02": {
+   "text": "90d1826faa16f670",
+   "checks": [
+    "K76"
+   ]
+  },
+  "L21-03": {
+   "text": "4b321c754bc65fcf",
+   "checks": [
+    "K133"
+   ]
+  },
+  "L21-04": {
+   "text": "50d462811cc7b563",
+   "checks": []
+  },
+  "L21-05": {
+   "text": "6e24443e287c10a9",
+   "checks": [
+    "K171"
+   ]
+  },
+  "L21-06": {
+   "text": "bce69b0a4b6fee0f",
+   "checks": []
+  },
+  "L22-01": {
+   "text": "87f57e56d31bb7a5",
+   "checks": [
+    "K149"
+   ]
+  },
+  "L22-02": {
+   "text": "4464cd8e360d4432",
+   "checks": []
+  },
+  "L22-03": {
+   "text": "d8b48ae0eca03437",
+   "checks": [
+    "K50"
+   ]
+  },
+  "L22-04": {
+   "text": "1b426392d5059205",
+   "checks": []
+  },
+  "L22-05": {
+   "text": "c7a635ad4413ea6d",
+   "checks": [
+    "K150w"
+   ]
+  },
+  "L23-01": {
+   "text": "6da5c07cfabf393f",
+   "checks": [
+    "K151"
+   ]
+  },
+  "L23-02": {
+   "text": "55879331e82c2af0",
+   "checks": [
+    "A20",
+    "K11"
+   ]
+  },
+  "L23-03": {
+   "text": "06e31f2dbf50c62c",
+   "checks": []
+  },
+  "L23-04": {
+   "text": "98a905057237d3a6",
+   "checks": [
+    "K160w"
+   ]
+  },
+  "L23-05": {
+   "text": "02e6c9b17635b510",
+   "checks": [
+    "K161w"
+   ]
+  },
+  "L23-06": {
+   "text": "e99559ae225e08fe",
+   "checks": []
+  },
+  "L23-07": {
+   "text": "9cbb6ed8452e7784",
+   "checks": []
+  },
+  "L24-01": {
+   "text": "a8c04591fba42540",
+   "checks": [
+    "K21"
+   ]
+  },
+  "L24-02": {
+   "text": "0eecf23988dfa22e",
+   "checks": []
+  },
+  "L24-03": {
+   "text": "3629ed611abbb9de",
+   "checks": []
+  },
+  "L24-04": {
+   "text": "6692348ba3ad3f85",
+   "checks": []
+  },
+  "L24-05": {
+   "text": "ba4b0d7e5156daec",
+   "checks": []
+  },
+  "L24-06": {
+   "text": "8c82d11a12a0eaa8",
+   "checks": []
+  },
+  "L25-01": {
+   "text": "91e5446a5abb3690",
+   "checks": []
+  },
+  "L25-02": {
+   "text": "2f138bc79722998a",
+   "checks": []
+  },
+  "L25-03": {
+   "text": "6dede7c06deeb738",
+   "checks": [
+    "K40"
+   ]
+  },
+  "L25-04": {
+   "text": "560a73b6b02df491",
+   "checks": []
+  },
+  "L25-05": {
+   "text": "ffb0f48265573bd3",
+   "checks": []
+  },
+  "L25-06": {
+   "text": "4f37b09234e63527",
+   "checks": [
+    "K144"
+   ]
+  },
+  "L26-01": {
+   "text": "bc93710c0945a958",
+   "checks": []
+  },
+  "L26-02": {
+   "text": "a906c842c42ac146",
+   "checks": []
+  },
+  "L26-03": {
+   "text": "69ba30e3705d26ee",
+   "checks": []
+  },
+  "L26-04": {
+   "text": "548c23e43a0a4067",
+   "checks": []
+  },
+  "L26-05": {
+   "text": "6168526719368560",
+   "checks": []
+  },
+  "L27-01": {
+   "text": "c919802cd069ab07",
+   "checks": [
+    "K74"
+   ]
+  },
+  "L27-02": {
+   "text": "0a5ab55fb15986db",
+   "checks": [
+    "K184"
+   ]
+  },
+  "L27-03": {
+   "text": "c4265206beeb98bc",
+   "checks": []
+  },
+  "L27-04": {
+   "text": "ed2b8a63dbd29d6e",
+   "checks": []
+  },
+  "L28-01": {
+   "text": "1a45ae485276d435",
+   "checks": []
+  },
+  "L28-02": {
+   "text": "7bc9045c95012418",
+   "checks": [
+    "K93"
+   ]
+  },
+  "L28-03": {
+   "text": "50b6f21901f4c4ce",
+   "checks": [
+    "A16"
+   ]
+  },
+  "L28-04": {
+   "text": "450186965d57d319",
+   "checks": []
+  },
+  "L29-01": {
+   "text": "d563bdbba0b673eb",
+   "checks": []
+  },
+  "L29-02": {
+   "text": "87d3af0605b945e6",
+   "checks": []
+  },
+  "L29-03": {
+   "text": "486ffbf83b1ccfe6",
+   "checks": [
+    "A28w"
+   ]
+  },
+  "L30-01": {
+   "text": "ee492afaf30951eb",
+   "checks": []
+  },
+  "L30-02": {
+   "text": "4801fbe8184f9735",
+   "checks": []
+  },
+  "L30-03": {
+   "text": "2c117496f946e75d",
+   "checks": []
+  },
+  "L30-04": {
+   "text": "f6a910ddb9d63463",
+   "checks": []
+  },
+  "L30-05": {
+   "text": "eb49d6b862e6ecde",
+   "checks": []
+  },
+  "L30-06": {
+   "text": "af393e1598c425b7",
+   "checks": []
+  },
+  "L30-07": {
+   "text": "a6a74d3635138aa4",
+   "checks": []
+  },
+  "L31-01": {
+   "text": "f93d29f1de89ef7f",
+   "checks": []
+  },
+  "L31-02": {
+   "text": "3b94df8e252f6950",
+   "checks": []
+  },
+  "L31-03": {
+   "text": "93b8431ba8969b28",
+   "checks": []
+  },
+  "L31-04": {
+   "text": "888d7a5c62eaafd9",
+   "checks": []
+  },
+  "L31-05": {
+   "text": "04183d853dfef5e4",
+   "checks": []
+  },
+  "L31-06": {
+   "text": "8e0fb8197641b663",
+   "checks": []
+  },
+  "L32-01": {
+   "text": "fa309231c4d2130f",
+   "checks": [
+    "A04"
+   ]
+  },
+  "L32-02": {
+   "text": "3ae81557c8774042",
+   "checks": [
+    "K162w"
+   ]
+  },
+  "L32-03": {
+   "text": "61ddffc618f5ca58",
+   "checks": []
+  },
+  "L33-01": {
+   "text": "adb2ad38ec3de4f9",
+   "checks": [
+    "A11"
+   ]
+  },
+  "L33-02": {
+   "text": "bee2404055e80dc6",
+   "checks": []
+  },
+  "L33-03": {
+   "text": "98d0fbfb576bd338",
+   "checks": []
+  },
+  "L34-01": {
+   "text": "a92d8ccdb9c18d2c",
+   "checks": [
+    "A11"
+   ]
+  },
+  "L34-02": {
+   "text": "595154c63179a548",
+   "checks": [
+    "K95"
+   ]
+  },
+  "L34-03": {
+   "text": "4ee32656a3891f55",
+   "checks": []
+  },
+  "L35-01": {
+   "text": "876fd87c9770b5fa",
+   "checks": []
+  },
+  "L35-02": {
+   "text": "b69e0487a990490c",
+   "checks": [
+    "K22"
+   ]
+  },
+  "L35-03": {
+   "text": "cc3cb4c2f4d8cb39",
+   "checks": [
+    "K175"
+   ]
+  },
+  "L35-04": {
+   "text": "1f64453f58c375f3",
+   "checks": []
+  },
+  "L35-05": {
+   "text": "f14c827fa208d92d",
+   "checks": []
+  },
+  "L36-01": {
+   "text": "12f9393b5f00a6c1",
+   "checks": [
+    "K22"
+   ]
+  },
+  "L36-02": {
+   "text": "febeb293fdfa0109",
+   "checks": []
+  },
+  "L36-03": {
+   "text": "51920b9c479e4ce6",
+   "checks": []
+  },
+  "L36-04": {
+   "text": "c725aaa71ec5e766",
+   "checks": []
+  },
+  "L36-05": {
+   "text": "901c4359436ceff1",
+   "checks": [
+    "K40"
+   ]
+  },
+  "L36-06": {
+   "text": "7329ad11574ac101",
+   "checks": []
+  },
+  "L37-01": {
+   "text": "17b1ebec6e88610d",
+   "checks": [
+    "K20"
+   ]
+  },
+  "L37-02": {
+   "text": "5a630ad630af6bf0",
+   "checks": [
+    "K20"
+   ]
+  },
+  "L37-03": {
+   "text": "ee1da554e829d175",
+   "checks": []
+  },
+  "L37-04": {
+   "text": "254131cbc048b8aa",
+   "checks": [
+    "K183w"
+   ]
+  },
+  "L37-05": {
+   "text": "117cc11076d1ba4c",
+   "checks": [
+    "K96"
+   ]
+  },
+  "L37-06": {
+   "text": "5a3b03906dc9d89a",
+   "checks": [
+    "K150w"
+   ]
+  },
+  "L37-07": {
+   "text": "480eff3db0181e8c",
+   "checks": []
+  },
+  "L38-01": {
+   "text": "10faff0b93c9431c",
+   "checks": [
+    "K22"
+   ]
+  },
+  "L38-02": {
+   "text": "10fc2a754f276af4",
+   "checks": [
+    "K152w"
+   ]
+  },
+  "L38-03": {
+   "text": "40c8d9e5fb9b606e",
+   "checks": []
+  },
+  "L38-04": {
+   "text": "3aec3fc9ace267e3",
+   "checks": [
+    "A33w"
+   ]
+  },
+  "L38-05": {
+   "text": "14066cee7a4146d8",
+   "checks": []
+  },
+  "L38-06": {
+   "text": "973dbd1d1a0055ec",
+   "checks": []
+  },
+  "L38-07": {
+   "text": "851113fa1e69b2ce",
+   "checks": [
+    "K178"
+   ]
+  },
+  "L39-01": {
+   "text": "8c4718bfdc374188",
+   "checks": []
+  },
+  "L39-02": {
+   "text": "b733aa26d4ba8be2",
+   "checks": []
+  },
+  "L39-03": {
+   "text": "b5337dda5fb70d8f",
+   "checks": []
+  },
+  "L40-01": {
+   "text": "000d9b24956f528d",
+   "checks": []
+  },
+  "L40-02": {
+   "text": "2901ce3dd166a61a",
+   "checks": []
+  },
+  "L40-03": {
+   "text": "fddb1ceb4d3cdf6a",
+   "checks": []
+  },
+  "L40-04": {
+   "text": "321281e411fd1b18",
+   "checks": []
+  },
+  "L41-01": {
+   "text": "e7320c6135a46531",
+   "checks": []
+  },
+  "L41-02": {
+   "text": "1915d1f828376d7e",
+   "checks": []
+  },
+  "L41-03": {
+   "text": "bacc8aa20215fe08",
+   "checks": []
+  },
+  "L41-04": {
+   "text": "149399c9f649fc47",
+   "checks": [
+    "K180"
+   ]
+  },
+  "L42-01": {
+   "text": "5b494776a050751c",
+   "checks": []
+  },
+  "L42-02": {
+   "text": "772a81eecd9492af",
+   "checks": []
+  },
+  "L42-03": {
+   "text": "f2963d91a6d2dba0",
+   "checks": []
+  },
+  "L42-04": {
+   "text": "6ddc1ac27241a835",
+   "checks": []
+  },
+  "L42-05": {
+   "text": "cc30066f247a3fca",
+   "checks": [
+    "K179"
+   ]
+  },
+  "L43-01": {
+   "text": "4b90473ae23bf70c",
+   "checks": [
+    "K20"
+   ]
+  },
+  "L43-02": {
+   "text": "c03145192439e45d",
+   "checks": []
+  },
+  "L43-03": {
+   "text": "0518b155d4f7b572",
+   "checks": [
+    "K182"
+   ]
+  },
+  "L43-04": {
+   "text": "da9d7f9d5bc33a76",
+   "checks": []
+  },
+  "L43-05": {
+   "text": "3980790e2391ea98",
+   "checks": [
+    "K97"
+   ]
+  },
+  "L43-06": {
+   "text": "32a5c1290143d94d",
+   "checks": []
+  },
+  "L44-01": {
+   "text": "c0333f6854767996",
+   "checks": [
+    "K10"
+   ]
+  },
+  "L44-02": {
+   "text": "cd5e7d5bbe85989f",
+   "checks": []
+  },
+  "L44-03": {
+   "text": "00ec594072c74cf0",
+   "checks": []
+  },
+  "L45-01": {
+   "text": "85362a9783d43334",
+   "checks": []
+  },
+  "L45-02": {
+   "text": "2d75036a537a5e1c",
+   "checks": []
+  },
+  "L45-03": {
+   "text": "5cb361b431499c00",
+   "checks": [
+    "K171"
+   ]
+  },
+  "L45-04": {
+   "text": "0966b7144b0e9f62",
+   "checks": []
+  },
+  "L46-01": {
+   "text": "3a196c19e994e9ee",
+   "checks": []
+  },
+  "L46-02": {
+   "text": "791db05eaae83673",
+   "checks": []
+  },
+  "L46-03": {
+   "text": "06971fecd8ce94af",
+   "checks": []
+  },
+  "L46-04": {
+   "text": "b270fef06c5d3f01",
+   "checks": [
+    "K171"
+   ]
+  },
+  "L46-05": {
+   "text": "0efe83bcace0d145",
+   "checks": [
+    "K158w"
+   ]
+  },
+  "L47-01": {
+   "text": "f9dd5749bef490fc",
+   "checks": [
+    "K159w"
+   ]
+  },
+  "L47-02": {
+   "text": "5b0e5b11bc628fbf",
+   "checks": []
+  },
+  "L47-03": {
+   "text": "62c88c8ecd4cf921",
+   "checks": []
+  },
+  "L47-04": {
+   "text": "71d66b63539dcd4e",
+   "checks": []
+  },
+  "L47-05": {
+   "text": "9e0c8558dfa07156",
+   "checks": []
+  },
+  "L47-06": {
+   "text": "9b1cf40ac56e5dbd",
+   "checks": []
+  },
+  "L48-01": {
+   "text": "f375f0de0bef3344",
+   "checks": []
+  },
+  "L48-02": {
+   "text": "92fd9da0f05f7582",
+   "checks": []
+  },
+  "L48-03": {
+   "text": "cf970d31ec5223ca",
+   "checks": [
+    "K180"
+   ]
+  },
+  "L48-04": {
+   "text": "b1d3e1c19177dc79",
+   "checks": []
+  },
+  "L49-01": {
+   "text": "8e10e97f776a5fea",
+   "checks": [
+    "K170w"
+   ]
+  },
+  "L49-02": {
+   "text": "2bb35400b68767b3",
+   "checks": []
+  },
+  "L49-03": {
+   "text": "fca89db3a62857cc",
+   "checks": []
+  },
+  "L49-04": {
+   "text": "ef45386fcf466afb",
+   "checks": [
+    "K168"
+   ]
+  },
+  "L50-01": {
+   "text": "717f1f6e69702fef",
+   "checks": [
+    "K86"
+   ]
+  },
+  "L50-02": {
+   "text": "d63af6e221213581",
+   "checks": []
+  },
+  "L50-03": {
+   "text": "a99389d09acdb1d0",
+   "checks": []
+  },
+  "L50-04": {
+   "text": "5e4376e91cb8b1de",
+   "checks": [
+    "K154"
+   ]
+  },
+  "L51-01": {
+   "text": "12ebb8dbd70d7dc2",
+   "checks": []
+  },
+  "L51-02": {
+   "text": "0d7104abbc2002fe",
+   "checks": []
+  },
+  "L51-03": {
+   "text": "f9d6965967f054aa",
+   "checks": []
+  },
+  "L52-01": {
+   "text": "c3d9f331531f6ad4",
+   "checks": []
+  },
+  "L52-02": {
+   "text": "84f068625fa98a76",
+   "checks": []
+  },
+  "L52-03": {
+   "text": "76a1923f477dfdef",
+   "checks": []
+  },
+  "L52-04": {
+   "text": "c833f6a798f46870",
+   "checks": []
+  },
+  "L53-01": {
+   "text": "dbf69ab6d3e5a7b1",
+   "checks": []
+  },
+  "L53-02": {
+   "text": "a8fee37ec89a8b42",
+   "checks": []
+  },
+  "L53-03": {
+   "text": "977f4ba95c1a7870",
+   "checks": []
+  },
+  "L53-04": {
+   "text": "61355c3a81884a9a",
+   "checks": [
+    "K98"
+   ]
+  },
+  "L54-01": {
+   "text": "c624285c588094d7",
+   "checks": []
+  },
+  "L54-02": {
+   "text": "9a68e34b731cd691",
+   "checks": []
+  },
+  "L54-03": {
+   "text": "1a8db9346cb90b43",
+   "checks": [
+    "K173"
+   ]
+  },
+  "L54-04": {
+   "text": "193bf3bd32fde0be",
+   "checks": []
+  },
+  "L54-05": {
+   "text": "229cee132e3cb5d7",
+   "checks": []
+  },
+  "L55-01": {
+   "text": "e8772a0ab5c39fa6",
+   "checks": []
+  },
+  "L55-02": {
+   "text": "b29d94a3369b8ae8",
+   "checks": []
+  },
+  "L55-03": {
+   "text": "a2b38b996a3e6884",
+   "checks": []
+  },
+  "L55-04": {
+   "text": "0fce40e61ca04605",
+   "checks": []
+  },
+  "L55-05": {
+   "text": "1b99190b536fa18c",
+   "checks": []
+  },
+  "L56-01": {
+   "text": "6145ff77cb6d9931",
+   "checks": []
+  },
+  "L56-02": {
+   "text": "43516b093d8f2f44",
+   "checks": []
+  },
+  "L56-03": {
+   "text": "9784f46962a55721",
+   "checks": []
+  },
+  "L56-04": {
+   "text": "764c0800c0d06cb3",
+   "checks": []
+  },
+  "L56-05": {
+   "text": "32dbd770a69ecf0c",
+   "checks": []
+  },
+  "L57-01": {
+   "text": "ff9b459a0248b4af",
+   "checks": [
+    "K155"
+   ]
+  },
+  "L57-02": {
+   "text": "e350cd1545a6ad40",
+   "checks": []
+  },
+  "L57-03": {
+   "text": "009438cbfd36b760",
+   "checks": []
+  },
+  "L57-04": {
+   "text": "db2a592498610060",
+   "checks": []
+  },
+  "L58-01": {
+   "text": "eefc792fe52c6a22",
+   "checks": [
+    "K172"
+   ]
+  },
+  "L58-02": {
+   "text": "755c4ab7de9e45a5",
+   "checks": []
+  },
+  "L58-03": {
+   "text": "2daaa3d7e9047705",
+   "checks": []
+  },
+  "L58-04": {
+   "text": "b0730e4b9e611cd9",
+   "checks": []
+  },
+  "L58-05": {
+   "text": "34910b72a559d47a",
+   "checks": []
+  },
+  "L59-01": {
+   "text": "c36d22265e13d1dd",
+   "checks": []
+  },
+  "L59-02": {
+   "text": "ede55f8dda72d81d",
+   "checks": [
+    "K78w"
+   ]
+  },
+  "L59-03": {
+   "text": "175a770d5876d605",
+   "checks": []
+  },
+  "L59-04": {
+   "text": "b3f6c864be0e2f78",
+   "checks": []
+  },
+  "L59-05": {
+   "text": "6fb472b61192166d",
+   "checks": []
+  },
+  "L59-06": {
+   "text": "d8a83e0e4ce7b9af",
+   "checks": []
+  },
+  "L60-01": {
+   "text": "206631aff984677d",
+   "checks": [
+    "K85"
+   ]
+  },
+  "L60-02": {
+   "text": "c080bfea0ff11d25",
+   "checks": [
+    "K181"
+   ]
+  },
+  "L60-03": {
+   "text": "cfb0c2dbc6e5a475",
+   "checks": []
+  },
+  "L60-04": {
+   "text": "557f6cb3cbdf96ed",
+   "checks": []
+  },
+  "L61-01": {
+   "text": "b5051cecec0a87bf",
+   "checks": []
+  },
+  "L61-02": {
+   "text": "5373792e57c95748",
+   "checks": []
+  },
+  "L61-03": {
+   "text": "c5485a8e3c08a8ec",
+   "checks": []
+  },
+  "L61-04": {
+   "text": "c76acca2c3933a3f",
+   "checks": []
+  },
+  "L61-05": {
+   "text": "3001231785006b9e",
+   "checks": []
+  },
+  "L62-01": {
+   "text": "13287fd840969ec0",
+   "checks": []
+  },
+  "L62-02": {
+   "text": "e40bb25ce4ed514d",
+   "checks": []
+  },
+  "L62-03": {
+   "text": "92e1c7f0b5d89534",
+   "checks": []
+  },
+  "L62-04": {
+   "text": "de080afc55b5c4df",
+   "checks": []
+  },
+  "L62-05": {
+   "text": "0faf94c0f357fee8",
+   "checks": []
+  },
+  "L62-06": {
+   "text": "c587bdada8d9d2d0",
+   "checks": []
+  },
+  "L62-07": {
+   "text": "450807de9980ff1f",
+   "checks": [
+    "A21",
+    "K89"
+   ]
+  },
+  "L63-01": {
+   "text": "6fc981f0dde92213",
+   "checks": []
+  },
+  "L63-02": {
+   "text": "2e5832650984db1a",
+   "checks": [
+    "K174"
+   ]
+  },
+  "L63-03": {
+   "text": "f0427257321b4c69",
+   "checks": [
+    "K163"
+   ]
+  },
+  "L63-04": {
+   "text": "7fc7cf755f1ae7b2",
+   "checks": []
+  },
+  "L63-05": {
+   "text": "7785d02fa0e0b83c",
+   "checks": []
+  },
+  "L64-01": {
+   "text": "879c17f062d7e5ec",
+   "checks": []
+  },
+  "L64-02": {
+   "text": "74f58eca4927b2d8",
+   "checks": [
+    "K186w"
+   ]
+  },
+  "L64-03": {
+   "text": "e3ff5657303253af",
+   "checks": []
+  },
+  "L64-04": {
+   "text": "7b78e2e9b6de3518",
+   "checks": []
+  },
+  "L64-05": {
+   "text": "988148069fbe5398",
+   "checks": []
+  },
+  "L64-06": {
+   "text": "311b6f582886082b",
+   "checks": []
+  },
+  "L65-01": {
+   "text": "65a8ce6dec0b56b0",
+   "checks": []
+  },
+  "L65-02": {
+   "text": "1467a505e27bb9e5",
+   "checks": [
+    "K40"
+   ]
+  },
+  "L65-03": {
+   "text": "55aa7b42e0755e2c",
+   "checks": []
+  },
+  "L65-04": {
+   "text": "f3db2838d5f497e3",
+   "checks": []
+  },
+  "L65-05": {
+   "text": "f28d15a882270f2a",
+   "checks": []
+  },
+  "L65-06": {
+   "text": "4f74dd039ae0e751",
+   "checks": []
+  },
+  "L65-07": {
+   "text": "a83cfbc19bfda371",
+   "checks": []
+  },
+  "L66-01": {
+   "text": "3aff9a9b9643abf6",
+   "checks": []
+  },
+  "L66-02": {
+   "text": "8832eb409b2358bf",
+   "checks": []
+  },
+  "L66-03": {
+   "text": "14cbf4f98070590b",
+   "checks": []
+  },
+  "L66-04": {
+   "text": "f71a0c9c96fb35bf",
+   "checks": []
+  },
+  "L66-05": {
+   "text": "619932b770433912",
+   "checks": []
+  },
+  "L66-06": {
+   "text": "7af6e774db26414a",
+   "checks": []
+  },
+  "L67-01": {
+   "text": "7e5ec771e9bff10a",
+   "checks": []
+  },
+  "L67-02": {
+   "text": "4e0642b46794e010",
+   "checks": []
+  },
+  "L67-03": {
+   "text": "3da82d19596122fe",
+   "checks": []
+  },
+  "L67-04": {
+   "text": "dc71abf9cae47526",
+   "checks": [
+    "K84"
+   ]
+  },
+  "L67-05": {
+   "text": "82f9d70f251cf4ae",
+   "checks": []
+  },
+  "L67-06": {
+   "text": "00277a177bb26d26",
+   "checks": []
+  },
+  "L67-07": {
+   "text": "344ac673733d4079",
+   "checks": []
+  },
+  "L68-01": {
+   "text": "6b22b4be177471a7",
+   "checks": [
+    "K86"
+   ]
+  },
+  "L68-02": {
+   "text": "c9d002108162b138",
+   "checks": []
+  },
+  "L68-03": {
+   "text": "8cbfb76d4d51f063",
+   "checks": []
+  },
+  "L68-04": {
+   "text": "94f4fa5ac9f7c7e4",
+   "checks": []
+  },
+  "L68-05": {
+   "text": "1ee7f93b9c12935c",
+   "checks": []
+  },
+  "L69-01": {
+   "text": "50ddba954d16992d",
+   "checks": []
+  },
+  "L69-02": {
+   "text": "966a789a600613f2",
+   "checks": []
+  },
+  "L69-03": {
+   "text": "9a5e83b96e7623df",
+   "checks": []
+  },
+  "L69-04": {
+   "text": "45b2d53e417c3bba",
+   "checks": []
+  },
+  "L69-05": {
+   "text": "258628e2833a6a00",
+   "checks": []
+  },
+  "L69-06": {
+   "text": "9178f99bf8dfb3e6",
+   "checks": []
+  },
+  "L70-01": {
+   "text": "5e9383cbeb6af217",
+   "checks": []
+  },
+  "L70-02": {
+   "text": "f360ddb7f7846cc0",
+   "checks": []
+  },
+  "L70-03": {
+   "text": "c84e7b46b3e870eb",
+   "checks": []
+  },
+  "L70-04": {
+   "text": "dbc5b60db0a357eb",
+   "checks": [
+    "K92"
+   ]
+  },
+  "L71-01": {
+   "text": "e4a2839d89803d8a",
+   "checks": []
+  },
+  "L71-02": {
+   "text": "218670f5246d3330",
+   "checks": []
+  },
+  "L71-03": {
+   "text": "43e77174afcfd82f",
+   "checks": []
+  },
+  "L72-01": {
+   "text": "dd030617b48e0faa",
+   "checks": []
+  },
+  "L72-02": {
+   "text": "68dd453efa1cfb4d",
+   "checks": []
+  },
+  "L72-03": {
+   "text": "fc6f9f7225926f44",
+   "checks": []
+  },
+  "L72-04": {
+   "text": "859c4210af9bc075",
+   "checks": []
+  },
+  "L72-05": {
+   "text": "b77c71ca443aa604",
+   "checks": []
+  },
+  "L72-06": {
+   "text": "ba865c0ba5aecc0e",
+   "checks": []
+  },
+  "L73-01": {
+   "text": "012bed0dd3a6cab0",
+   "checks": []
+  },
+  "L73-02": {
+   "text": "40569eb73dee4bc4",
+   "checks": []
+  },
+  "L73-03": {
+   "text": "bdb43e2f9a4a15be",
+   "checks": []
+  },
+  "L73-04": {
+   "text": "183d583973484a48",
+   "checks": []
+  },
+  "L73-05": {
+   "text": "80be6ee5d31c6530",
+   "checks": []
+  },
+  "L73-06": {
+   "text": "c2d50465b8e91277",
+   "checks": []
+  },
+  "L74-01": {
+   "text": "6950081087707b94",
+   "checks": [
+    "K90"
+   ]
+  },
+  "L74-02": {
+   "text": "659c2918c3a57e8d",
+   "checks": []
+  },
+  "L74-03": {
+   "text": "18241db9bda081bd",
+   "checks": []
+  },
+  "L74-04": {
+   "text": "87ebf284d214f2a5",
+   "checks": []
+  },
+  "L74-05": {
+   "text": "1a2d7f97c904ecb4",
+   "checks": []
+  },
+  "L74-06": {
+   "text": "c25370089aa8c72b",
+   "checks": [
+    "K40"
+   ]
+  },
+  "L75-01": {
+   "text": "1d11833d6edd7be9",
+   "checks": []
+  },
+  "L75-02": {
+   "text": "28feade89d1ef5b0",
+   "checks": []
+  },
+  "L75-03": {
+   "text": "ed9e372ea2d78a57",
+   "checks": []
+  },
+  "L75-04": {
+   "text": "36f799cdb0d6ff0d",
+   "checks": []
+  },
+  "L76-01": {
+   "text": "4d1fc69ef95f6eee",
+   "checks": []
+  },
+  "L76-02": {
+   "text": "1b86a180ec369288",
+   "checks": []
+  },
+  "L76-03": {
+   "text": "c3a26a4de9e8d39c",
+   "checks": []
+  },
+  "L76-04": {
+   "text": "edf63786b4f12f1b",
+   "checks": [
+    "K169"
+   ]
+  },
+  "L76-05": {
+   "text": "cea2ec391383a84e",
+   "checks": [
+    "K40"
+   ]
+  },
+  "L76-06": {
+   "text": "6866e380bb4b43eb",
+   "checks": []
+  },
+  "L77-01": {
+   "text": "208414e6180e5851",
+   "checks": []
+  },
+  "L77-02": {
+   "text": "ff04eaf66cf8eb8d",
+   "checks": []
+  },
+  "L77-03": {
+   "text": "b2168c756b431c0e",
+   "checks": []
+  },
+  "L77-04": {
+   "text": "fdf00bdc2ad4cf8e",
+   "checks": []
+  },
+  "L77-05": {
+   "text": "659d18e1a5ec37a2",
+   "checks": []
+  },
+  "L78-01": {
+   "text": "a2bfc88e224719da",
+   "checks": []
+  },
+  "L78-02": {
+   "text": "6b94becab194865f",
+   "checks": []
+  },
+  "L78-03": {
+   "text": "3b50499ca51dfd4e",
+   "checks": []
+  },
+  "L78-04": {
+   "text": "0a8412390971b623",
+   "checks": []
+  },
+  "L78-05": {
+   "text": "2c7ca6ff2e7429f1",
+   "checks": []
+  },
+  "L79-01": {
+   "text": "4d0f826e519ea75e",
+   "checks": []
+  },
+  "L79-02": {
+   "text": "d3325d985386f4fd",
+   "checks": []
+  },
+  "L79-03": {
+   "text": "695069db185378bd",
+   "checks": []
+  },
+  "L79-04": {
+   "text": "376c16471b415c0c",
+   "checks": []
+  },
+  "L79-05": {
+   "text": "b1b5d32fe05f0006",
+   "checks": [
+    "K87"
+   ]
+  },
+  "L79-06": {
+   "text": "c841421db254a5a0",
+   "checks": []
+  },
+  "L80-01": {
+   "text": "32c51f95b92770b7",
+   "checks": []
+  },
+  "L80-02": {
+   "text": "4ac1e41c45211600",
+   "checks": []
+  },
+  "L80-03": {
+   "text": "c0b45b7d7fca61fd",
+   "checks": []
+  },
+  "L80-04": {
+   "text": "c43b044990aa662b",
+   "checks": []
+  },
+  "L80-05": {
+   "text": "3615e5f1c5906c4f",
+   "checks": []
+  },
+  "L80-06": {
+   "text": "d2e851879d4eeccb",
+   "checks": []
+  },
+  "L80-07": {
+   "text": "4df62db212f6dcae",
+   "checks": []
+  },
+  "L81-01": {
+   "text": "460998ec48a2f493",
+   "checks": [
+    "A18"
+   ]
+  },
+  "L81-02": {
+   "text": "44770480617fcf85",
+   "checks": []
+  },
+  "L81-03": {
+   "text": "32b8f701b1b7601d",
+   "checks": []
+  },
+  "L81-04": {
+   "text": "1ab38ed9b2580db1",
+   "checks": []
+  },
+  "L81-05": {
+   "text": "6959ec281c10a26a",
+   "checks": []
+  },
+  "L81-06": {
+   "text": "9406a44b3459db3f",
+   "checks": []
+  },
+  "L81-07": {
+   "text": "dca648e171607682",
+   "checks": []
+  },
+  "L81-08": {
+   "text": "a457a0c69b26a7e9",
+   "checks": []
+  },
+  "L81-09": {
+   "text": "aadc2146b9e229cd",
+   "checks": []
+  },
+  "L81-10": {
+   "text": "4de57886d4aa657a",
+   "checks": []
+  },
+  "L81-11": {
+   "text": "f64019521becae04",
+   "checks": []
+  },
+  "L81-12": {
+   "text": "f844cccc09af108d",
+   "checks": []
+  },
+  "L82-01": {
+   "text": "c5847fb965b64145",
+   "checks": []
+  },
+  "L82-02": {
+   "text": "4a6f4dcfb0eebbbc",
+   "checks": []
+  },
+  "L82-03": {
+   "text": "bd7736a46615e3c5",
+   "checks": []
+  },
+  "L82-04": {
+   "text": "9294450b5101ed52",
+   "checks": []
+  },
+  "L82-05": {
+   "text": "3c1e203df6138ec6",
+   "checks": []
+  },
+  "L82-06": {
+   "text": "c2385738d1b73a72",
+   "checks": [
+    "K93"
+   ]
+  },
+  "L82-07": {
+   "text": "d7b13c4aa8f3218a",
+   "checks": []
+  },
+  "L82-08": {
+   "text": "beda8a4603604d6f",
+   "checks": []
+  },
+  "L82-09": {
+   "text": "8741fca391b7d202",
+   "checks": []
+  },
+  "L83-01": {
+   "text": "f474722186ee76fb",
+   "checks": [
+    "A18"
+   ]
+  },
+  "L83-02": {
+   "text": "00222c8f9e7b87ab",
+   "checks": []
+  },
+  "L83-03": {
+   "text": "40757e4eceb6cf30",
+   "checks": []
+  },
+  "L83-04": {
+   "text": "b841c0ff159ad957",
+   "checks": []
+  },
+  "L83-05": {
+   "text": "8d7d6581a3ba102f",
+   "checks": []
+  },
+  "L83-06": {
+   "text": "4445c8b01761355e",
+   "checks": []
+  },
+  "L83-07": {
+   "text": "00397ef31cb8ea0f",
+   "checks": []
+  },
+  "L83-08": {
+   "text": "e5f11cc6df5f9aeb",
+   "checks": []
+  },
+  "L84-01": {
+   "text": "bfcb4b4ff06c54df",
+   "checks": []
+  },
+  "L84-02": {
+   "text": "1ec6f53cb1002c1f",
+   "checks": []
+  },
+  "L84-03": {
+   "text": "e2b9e2b0d10cd556",
+   "checks": []
+  },
+  "L84-04": {
+   "text": "c38e08b11f48e4f3",
+   "checks": []
+  },
+  "L84-05": {
+   "text": "0e3f07e657a29736",
+   "checks": []
+  },
+  "L84-06": {
+   "text": "8ae50afd69f8fb50",
+   "checks": [
+    "K165"
+   ]
+  },
+  "L84-07": {
+   "text": "428b5a551a6726a4",
+   "checks": []
+  },
+  "L84-08": {
+   "text": "2675b7ebdd3cace0",
+   "checks": []
+  },
+  "L84-09": {
+   "text": "fe9ae5f24d85f857",
+   "checks": []
+  },
+  "L84-10": {
+   "text": "1b7c698c187794ce",
+   "checks": []
+  },
+  "L85-01": {
+   "text": "72730b2854187d68",
+   "checks": []
+  },
+  "L85-02": {
+   "text": "ae93056141730854",
+   "checks": []
+  },
+  "L85-03": {
+   "text": "50d1a22e14f1e6d2",
+   "checks": []
+  },
+  "L85-04": {
+   "text": "d1bdef2b8a91e8b5",
+   "checks": []
+  },
+  "L85-05": {
+   "text": "7560d5825a81c79d",
+   "checks": []
+  },
+  "L85-06": {
+   "text": "91c3656bde363542",
+   "checks": []
+  },
+  "U-01": {
+   "text": "46c02eaf42c6b554",
+   "checks": [
+    "K13"
+   ]
+  },
+  "U-02": {
+   "text": "985084185cdb8ddc",
+   "checks": [
+    "A07"
+   ]
+  },
+  "U-03": {
+   "text": "a9db8819298f32fc",
+   "checks": [
+    "K30"
+   ]
+  },
+  "U-04": {
+   "text": "831d9e7a86bf1795",
+   "checks": [
+    "K60",
+    "K77"
+   ]
+  },
+  "U-05": {
+   "text": "4bf2ba894afd0550",
+   "checks": [
+    "K71"
+   ]
+  },
+  "U-06": {
+   "text": "6eb056cb79345470",
+   "checks": [
+    "K81"
+   ]
+  },
+  "U-07": {
+   "text": "788d762a45122524",
+   "checks": [
+    "K82"
+   ]
+  },
+  "U-08": {
+   "text": "57f81fc590991939",
+   "checks": [
+    "A13"
+   ]
+  },
+  "U-09": {
+   "text": "7f016e61451c4484",
+   "checks": [
+    "A14"
+   ]
+  },
+  "U-10": {
+   "text": "6e670f4dad527855",
+   "checks": [
+    "K99"
+   ]
+  },
+  "U-11": {
+   "text": "238248598844b487",
+   "checks": [
+    "A15"
+   ]
+  },
+  "U-12": {
+   "text": "268cbe457e9b31a7",
+   "checks": []
+  },
+  "U-13": {
+   "text": "ad34c6a86250172e",
+   "checks": [
+    "A10",
+    "K104"
+   ]
+  },
+  "U-14": {
+   "text": "1b4b8918622317f1",
+   "checks": [
+    "A10",
+    "K71"
+   ]
+  },
+  "U-15": {
+   "text": "da3f0b3b169777e1",
+   "checks": [
+    "A23",
+    "K105"
+   ]
+  },
+  "U-16": {
+   "text": "a9328355424eae5a",
+   "checks": []
+  },
+  "U-17": {
+   "text": "f32a934c068b0871",
+   "checks": [
+    "K103"
+   ]
+  },
+  "U-18": {
+   "text": "f35c149296881071",
+   "checks": [
+    "A19"
+   ]
+  },
+  "U-19": {
+   "text": "36c845f955e4c379",
+   "checks": [
+    "A20",
+    "K11"
+   ]
+  },
+  "U-20": {
+   "text": "a26baa1d50dd174f",
+   "checks": [
+    "A24"
+   ]
+  },
+  "U-21": {
+   "text": "c6cf3ba191e95eca",
+   "checks": [
+    "A12"
+   ]
+  },
+  "U-22": {
+   "text": "3afd548f8dde0c5a",
+   "checks": [
+    "A25",
+    "K106"
+   ]
+  },
+  "U-23": {
+   "text": "e13a442d989a547d",
+   "checks": [
+    "K107"
+   ]
+  },
+  "U-24": {
+   "text": "ec62e503af3a7c69",
+   "checks": [
+    "K23"
+   ]
+  },
+  "U-25": {
+   "text": "441700e28fc132a2",
+   "checks": [
+    "K108",
+    "K109"
+   ]
+  },
+  "U-26": {
+   "text": "08a3abccd5a6cb13",
+   "checks": [
+    "A23",
+    "K105"
+   ]
+  },
+  "U-27": {
+   "text": "59c29a3a5571f961",
+   "checks": [
+    "A23",
+    "K105"
+   ]
+  },
+  "U-28": {
+   "text": "e6822752133ba656",
+   "checks": [
+    "K110"
+   ]
+  },
+  "U-29": {
+   "text": "a23e6861426c926d",
+   "checks": []
+  },
+  "U-30": {
+   "text": "840083f6e517d4f8",
+   "checks": [
+    "A23",
+    "K105",
+    "K112"
+   ]
+  },
+  "U-31": {
+   "text": "8bcd03d21c40a1ba",
+   "checks": [
+    "K111"
+   ]
+  },
+  "U-32": {
+   "text": "2c65461bc1f5f498",
+   "checks": []
+  },
+  "U-33": {
+   "text": "cbf62c72fd7f0ae8",
+   "checks": []
+  },
+  "U-34": {
+   "text": "1ea7fc14b4f38c65",
+   "checks": [
+    "K115",
+    "K125"
+   ]
+  },
+  "U-35": {
+   "text": "e62e3d8c39c4565c",
+   "checks": [
+    "K113"
+   ]
+  },
+  "U-36": {
+   "text": "b7b41034ac964fdf",
+   "checks": []
+  },
+  "U-37": {
+   "text": "05e6000776b9372e",
+   "checks": []
+  },
+  "U-38": {
+   "text": "7572dce2399f213e",
+   "checks": [
+    "K114"
+   ]
+  },
+  "U-39": {
+   "text": "cfe247b3f2742876",
+   "checks": []
+  },
+  "U-40": {
+   "text": "be8f00ef99a23217",
+   "checks": []
+  },
+  "U-41": {
+   "text": "718866e2a470cb7d",
+   "checks": []
+  },
+  "U-42": {
+   "text": "11dc014b8d4a4c70",
+   "checks": [
+    "K116"
+   ]
+  },
+  "U-43": {
+   "text": "60c64a32a91bc84d",
+   "checks": [
+    "K110"
+   ]
+  },
+  "U-44": {
+   "text": "06b0eec6b40fbcc0",
+   "checks": [
+    "K105"
+   ]
+  },
+  "U-45": {
+   "text": "8e7e079b7be0be63",
+   "checks": [
+    "K117"
+   ]
+  },
+  "U-46": {
+   "text": "6f92831bd2e4a450",
+   "checks": [
+    "K118"
+   ]
+  },
+  "U-47": {
+   "text": "56215c5c84fde693",
+   "checks": []
+  },
+  "U-48": {
+   "text": "f4fa06ff07b8fdab",
+   "checks": [
+    "K119"
+   ]
+  },
+  "U-49": {
+   "text": "edfdeb808b4df9ab",
+   "checks": [
+    "K120",
+    "K121"
+   ]
+  },
+  "U-50": {
+   "text": "257a71c7d43fa185",
+   "checks": [
+    "K122"
+   ]
+  },
+  "U-51": {
+   "text": "0ce74091a23884c3",
+   "checks": [
+    "K122"
+   ]
+  },
+  "U-52": {
+   "text": "a9f67be5506fda50",
+   "checks": [
+    "K122w"
+   ]
+  },
+  "U-53": {
+   "text": "563ff1a8ff354de0",
+   "checks": []
+  },
+  "U-54": {
+   "text": "8beb67389c3fd84e",
+   "checks": []
+  },
+  "U-55": {
+   "text": "b10ad5c72557bbd4",
+   "checks": []
+  },
+  "U-56": {
+   "text": "d621e7788e1b8454",
+   "checks": []
+  },
+  "U-57": {
+   "text": "a0d4399c0919520a",
+   "checks": [
+    "K123"
+   ]
+  },
+  "U-58": {
+   "text": "ff3e6924d774c39e",
+   "checks": [
+    "K124"
+   ]
+  },
+  "U-59": {
+   "text": "a3439afbddf2a368",
+   "checks": [
+    "K125",
+    "K128",
+    "K128w",
+    "K129"
+   ]
+  },
+  "U-60": {
+   "text": "68cd180a43a88396",
+   "checks": [
+    "K126"
+   ]
+  },
+  "U-61": {
+   "text": "069ed1f13a1e7257",
+   "checks": []
+  },
+  "U-62": {
+   "text": "e54e745661088055",
+   "checks": [
+    "K127",
+    "K130"
+   ]
+  },
+  "U-63": {
+   "text": "2a5d7b812c9909a9",
+   "checks": [
+    "K131"
+   ]
+  },
+  "U-64": {
+   "text": "4499ace863c4040c",
+   "checks": [
+    "K132"
+   ]
+  },
+  "U-65": {
+   "text": "9de4b9c9a536c798",
+   "checks": [
+    "K133"
+   ]
+  },
+  "U-66": {
+   "text": "9f8bcae025b5a9f6",
+   "checks": [
+    "K133"
+   ]
+  },
+  "U-67": {
+   "text": "3791fa55d06a6671",
+   "checks": [
+    "K134"
+   ]
+  },
+  "U-68": {
+   "text": "67476284ece437ac",
+   "checks": [
+    "K135"
+   ]
+  },
+  "U-69": {
+   "text": "3b1bb3091d830547",
+   "checks": [
+    "K136"
+   ]
+  },
+  "U-70": {
+   "text": "f47b9db4a7a42d6b",
+   "checks": [
+    "K137"
+   ]
+  },
+  "U-71": {
+   "text": "d96855f0e80a5be5",
+   "checks": [
+    "K138"
+   ]
+  },
+  "U-72": {
+   "text": "8f0004df70eac727",
+   "checks": []
+  },
+  "U-73": {
+   "text": "2b1c8c08c4e5a5c8",
+   "checks": []
+  },
+  "U-74": {
+   "text": "66cc6a6af02cf1d2",
+   "checks": []
+  },
+  "U-75": {
+   "text": "a1e82190277e3f81",
+   "checks": []
+  },
+  "U-76": {
+   "text": "ff366ceccefe39ca",
+   "checks": []
+  },
+  "U-77": {
+   "text": "2823d8526ae52386",
+   "checks": []
+  },
+  "U-78": {
+   "text": "1aaa3e7b4f2a854e",
+   "checks": []
+  },
+  "U-79": {
+   "text": "0c676b08a5b4f861",
+   "checks": []
+  },
+  "U-80": {
+   "text": "ab056c1248cd6041",
+   "checks": []
+  },
+  "U-81": {
+   "text": "2e6fc3ec61438052",
+   "checks": []
+  },
+  "U-82": {
+   "text": "92268767fb13b3d5",
+   "checks": []
+  },
+  "U-83": {
+   "text": "19eae6920d7787c0",
+   "checks": [
+    "A26",
+    "K139"
+   ]
+  },
+  "U-84": {
+   "text": "4356617e4d13b489",
+   "checks": [
+    "K124"
+   ]
+  },
+  "U-85": {
+   "text": "a3fc415d06128a50",
+   "checks": [
+    "K140"
+   ]
+  },
+  "U-86": {
+   "text": "b06ea9435915da1e",
+   "checks": []
+  },
+  "U-87": {
+   "text": "056312804751021f",
+   "checks": []
+  },
+  "U-88": {
+   "text": "802702d956eb8503",
+   "checks": [
+    "K141w"
+   ]
+  },
+  "U-89": {
+   "text": "073423822e8b2bd3",
+   "checks": []
+  },
+  "U-90": {
+   "text": "1fb722a71cbc68c0",
+   "checks": []
+  },
+  "U-91": {
+   "text": "d9d283cbb67b5921",
+   "checks": []
+  },
+  "U-92": {
+   "text": "2da4e9e44485eeb8",
+   "checks": []
+  },
+  "U-93": {
+   "text": "0598d028012094d0",
+   "checks": [
+    "D18"
+   ]
+  },
+  "U-94": {
+   "text": "a3d68ef48e2b15f2",
+   "checks": []
+  },
+  "U-95": {
+   "text": "3d9257baacc7d3bb",
+   "checks": []
+  },
+  "U-96": {
+   "text": "d52bc0c70a8bcf9b",
+   "checks": []
+  },
+  "U-97": {
+   "text": "ebe150e5be72a69f",
+   "checks": []
+  },
+  "U-98": {
+   "text": "401f69978515f90a",
+   "checks": []
+  },
+  "U-99": {
+   "text": "2d69353b9afc9b8d",
+   "checks": []
+  },
+  "U-100": {
+   "text": "dc0e017b00d0f66a",
+   "checks": []
+  },
+  "U-101": {
+   "text": "27e5e4692860d0a6",
+   "checks": []
+  },
+  "U-102": {
+   "text": "d35206eeaf9b7ed0",
+   "checks": []
+  },
+  "U-103": {
+   "text": "3d18219977f50e9f",
+   "checks": []
+  },
+  "U-104": {
+   "text": "279823caa6cf0c62",
+   "checks": []
+  },
+  "U-105": {
+   "text": "835d441b3b1231ee",
+   "checks": []
+  },
+  "U-106": {
+   "text": "3587e4ff79f2478f",
+   "checks": []
+  },
+  "U-107": {
+   "text": "377c9bc1a96b86cd",
+   "checks": []
+  },
+  "U-108": {
+   "text": "e740bb21e8f73e4f",
+   "checks": [
+    "K142"
+   ]
+  },
+  "U-109": {
+   "text": "7f96d50998248891",
+   "checks": [
+    "K143"
+   ]
+  },
+  "U-110": {
+   "text": "3c635b496accbcbb",
+   "checks": []
+  },
+  "U-111": {
+   "text": "5b94dfd37ad675aa",
+   "checks": []
+  },
+  "U-112": {
+   "text": "f190b250c01165c7",
+   "checks": []
+  },
+  "U-113": {
+   "text": "1b50766bf54f467a",
+   "checks": []
+  },
+  "U-114": {
+   "text": "55b6aeb0ce301001",
+   "checks": []
+  },
+  "U-115": {
+   "text": "476b009af9ff52c8",
+   "checks": []
+  },
+  "U-116": {
+   "text": "55a51c7030ba02c8",
+   "checks": []
+  },
+  "U-117": {
+   "text": "5aafd351acd947ef",
+   "checks": []
+  },
+  "U-118": {
+   "text": "5503696c4389bd52",
+   "checks": []
+  },
+  "U-119": {
+   "text": "66f29a51d4686ac3",
+   "checks": [
+    "K144"
+   ]
+  },
+  "U-120": {
+   "text": "b2941a6c91873913",
+   "checks": []
+  },
+  "U-121": {
+   "text": "3bd4b1aea74bd08e",
+   "checks": []
+  },
+  "U-122": {
+   "text": "6dd42be7d6b09074",
+   "checks": []
+  },
+  "U-123": {
+   "text": "3b1aa8f35c8521ac",
+   "checks": []
+  },
+  "U-124": {
+   "text": "9f0e0ab4f514bd32",
+   "checks": []
+  },
+  "U-125": {
+   "text": "52230b29b872e283",
+   "checks": []
+  },
+  "U-126": {
+   "text": "7c51d9c0e6ebff80",
+   "checks": [
+    "K145"
+   ]
+  },
+  "U-127": {
+   "text": "99501ec892a4205f",
+   "checks": [
+    "K164"
+   ]
+  },
+  "U-128": {
+   "text": "a4d124ab8f5b4f36",
+   "checks": [
+    "A34"
+   ]
+  },
+  "U-129": {
+   "text": "679faefca5bca108",
+   "checks": []
+  },
+  "U-130": {
+   "text": "42543d1c1d951978",
+   "checks": []
+  },
+  "U-131": {
+   "text": "350220d74fa16f44",
+   "checks": []
+  },
+  "U-132": {
+   "text": "94bc20b1ce8e92fb",
+   "checks": [
+    "K166"
+   ]
+  },
+  "U-133": {
+   "text": "87eea4c9196028a6",
+   "checks": []
+  },
+  "U-134": {
+   "text": "69c7b27c36e7ea4e",
+   "checks": []
+  },
+  "U-135": {
+   "text": "5c829db10e2296e6",
+   "checks": []
+  },
+  "U-136": {
+   "text": "55d7987d7b06fd4b",
+   "checks": [
+    "K187"
+   ]
+  },
+  "U-137": {
+   "text": "384697833cd6d7e2",
+   "checks": []
+  },
+  "U-138": {
+   "text": "360724919581a74e",
+   "checks": []
+  },
+  "U-139": {
+   "text": "b02cda933a90da5c",
+   "checks": [
+    "K188"
+   ]
+  },
+  "U-140": {
+   "text": "c218c542ba509632",
+   "checks": [
+    "K189",
+    "K225"
+   ]
+  },
+  "U-141": {
+   "text": "dcfcb4d476e3c8ec",
+   "checks": [
+    "K190"
+   ]
+  },
+  "U-142": {
+   "text": "dbfecb7e16aa1e96",
+   "checks": [
+    "K191"
+   ]
+  },
+  "U-143": {
+   "text": "e650f061865a26d4",
+   "checks": [
+    "K192"
+   ]
+  },
+  "U-144": {
+   "text": "6c28c23992bf8c12",
+   "checks": []
+  },
+  "U-145": {
+   "text": "79c8b5b07e342dee",
+   "checks": [
+    "K193"
+   ]
+  },
+  "U-146": {
+   "text": "c63c1c966d7333ef",
+   "checks": [
+    "A44",
+    "K194"
+   ]
+  },
+  "U-147": {
+   "text": "9afd39e2fb69f206",
+   "checks": [
+    "K195"
+   ]
+  },
+  "U-148": {
+   "text": "81b89ed30696765c",
+   "checks": [
+    "K196"
+   ]
+  },
+  "U-149": {
+   "text": "eab97d6f609248ae",
+   "checks": [
+    "K197"
+   ]
+  },
+  "U-150": {
+   "text": "3d552c8bcd8c8056",
+   "checks": [
+    "A47",
+    "K198"
+   ]
+  },
+  "U-151": {
+   "text": "83967a87983e6e82",
+   "checks": [
+    "K199"
+   ]
+  },
+  "U-152": {
+   "text": "6fca6725e66fb2de",
+   "checks": [
+    "A35",
+    "K200"
+   ]
+  },
+  "U-153": {
+   "text": "f82e55a178485c92",
+   "checks": [
+    "A36",
+    "K201"
+   ]
+  },
+  "U-154": {
+   "text": "a5640fdc3508bfac",
+   "checks": [
+    "A37",
+    "K202"
+   ]
+  },
+  "U-155": {
+   "text": "450bc5e4eb965e1d",
+   "checks": [
+    "A38"
+   ]
+  },
+  "U-156": {
+   "text": "95a448e07f137606",
+   "checks": [
+    "A39"
+   ]
+  },
+  "U-157": {
+   "text": "9cd7e48c146df9a8",
+   "checks": [
+    "A40",
+    "K203"
+   ]
+  },
+  "U-158": {
+   "text": "ed956e1e7e97ab53",
+   "checks": [
+    "K204w",
+    "K205"
+   ]
+  },
+  "U-159": {
+   "text": "440cf2f1ec7494ff",
+   "checks": [
+    "A41",
+    "K206"
+   ]
+  },
+  "U-160": {
+   "text": "7ebfe4962dd02176",
+   "checks": [
+    "A47",
+    "G01"
+   ]
+  },
+  "U-161": {
+   "text": "92e92f3f2649a96f",
+   "checks": [
+    "A42",
+    "K207"
+   ]
+  },
+  "U-162": {
+   "text": "c580ecdbdae399aa",
+   "checks": [
+    "A43"
+   ]
+  },
+  "U-163": {
+   "text": "f40a0b616ccd9eb3",
+   "checks": [
+    "A44"
+   ]
+  },
+  "U-164": {
+   "text": "2504d14e0b7db4da",
+   "checks": [
+    "A45",
+    "K208"
+   ]
+  },
+  "U-165": {
+   "text": "0339de453e271d14",
+   "checks": [
+    "A47",
+    "K209"
+   ]
+  },
+  "U-166": {
+   "text": "7e7496917eb9c673",
+   "checks": [
+    "A45"
+   ]
+  },
+  "U-167": {
+   "text": "824197377d36567c",
+   "checks": [
+    "A47"
+   ]
+  },
+  "U-168": {
+   "text": "19e3f2caa5090594",
+   "checks": [
+    "A46"
+   ]
+  },
+  "U-169": {
+   "text": "5882d584a858fdbf",
+   "checks": [
+    "A47"
+   ]
+  },
+  "U-170": {
+   "text": "890a202015108b82",
+   "checks": [
+    "A50",
+    "K208"
+   ]
+  },
+  "U-171": {
+   "text": "18f905b26c5628d3",
+   "checks": [
+    "K210"
+   ]
+  },
+  "U-172": {
+   "text": "b440adf43eab186f",
+   "checks": [
+    "A47"
+   ]
+  },
+  "U-173": {
+   "text": "7766c47c675b1e99",
+   "checks": [
+    "K211"
+   ]
+  },
+  "U-174": {
+   "text": "6c6396fd31911959",
+   "checks": [
+    "A47"
+   ]
+  },
+  "U-175": {
+   "text": "8fa71b65a6640d6f",
+   "checks": [
+    "A48w",
+    "K221w"
+   ]
+  },
+  "U-176": {
+   "text": "e581b9b548816ba8",
+   "checks": [
+    "A49",
+    "K212"
+   ]
+  },
+  "U-177": {
+   "text": "58ddf5210ea9c234",
+   "checks": [
+    "A49",
+    "K213"
+   ]
+  },
+  "U-178": {
+   "text": "8f169a15f0c029e6",
+   "checks": []
+  },
+  "U-179": {
+   "text": "ea254a32f909480f",
+   "checks": []
+  },
+  "U-180": {
+   "text": "a561c29522b2caf3",
+   "checks": [
+    "K214"
+   ]
+  },
+  "U-181": {
+   "text": "e5e729329403ca95",
+   "checks": [
+    "G08",
+    "K215"
+   ]
+  },
+  "U-182": {
+   "text": "0d6b076f1ce3e2c7",
+   "checks": [
+    "G11",
+    "K216"
+   ]
+  },
+  "U-183": {
+   "text": "3d98b82ccb944842",
+   "checks": [
+    "A47",
+    "K218"
+   ]
+  },
+  "U-184": {
+   "text": "fce69cc1d0298776",
+   "checks": []
+  },
+  "U-185": {
+   "text": "2bf1b711586b94ae",
+   "checks": []
+  },
+  "U-186": {
+   "text": "d560a199a89f874b",
+   "checks": [
+    "K217"
+   ]
+  },
+  "U-187": {
+   "text": "487cc0ac9a20767e",
+   "checks": [
+    "A37",
+    "G11"
+   ]
+  },
+  "U-188": {
+   "text": "62746b2585230753",
+   "checks": [
+    "G11"
+   ]
+  },
+  "U-189": {
+   "text": "95a338b8a25edbdc",
+   "checks": [
+    "G02"
+   ]
+  },
+  "U-190": {
+   "text": "01fc06369b277731",
+   "checks": [
+    "A47",
+    "G10",
+    "K219"
+   ]
+  },
+  "U-191": {
+   "text": "5773889ec912f67d",
+   "checks": [
+    "G04"
+   ]
+  },
+  "U-192": {
+   "text": "d657b86cee73d6d7",
+   "checks": [
+    "G05"
+   ]
+  },
+  "U-193": {
+   "text": "34099ad8de7093b9",
+   "checks": [
+    "G06"
+   ]
+  },
+  "U-194": {
+   "text": "d64a9022618581cc",
+   "checks": [
+    "A47",
+    "G07",
+    "K220"
+   ]
+  },
+  "U-195": {
+   "text": "4bcc52b1c3dc9d18",
+   "checks": [
+    "G03"
+   ]
+  },
+  "U-196": {
+   "text": "09aabe6eefc54d2b",
+   "checks": [
+    "G09"
+   ]
+  },
+  "U-197": {
+   "text": "eef403a8c8ff5ab5",
+   "checks": [
+    "K222w"
+   ]
+  },
+  "U-198": {
+   "text": "5d15b3b30eaeef8e",
+   "checks": [
+    "K223"
+   ]
+  },
+  "U-199": {
+   "text": "2e394fde7fcd9ba4",
+   "checks": [
+    "D09w",
+    "K224"
+   ]
+  },
+  "U-200": {
+   "text": "14dbebb2157529d8",
+   "checks": [
+    "D05"
+   ]
+  },
+  "U-201": {
+   "text": "fe6138ccf622bd77",
+   "checks": [
+    "K225"
+   ]
+  },
+  "U-202": {
+   "text": "604e2ee621d341df",
+   "checks": [
+    "K226"
+   ]
+  },
+  "U-203": {
+   "text": "6c7b2fbf03061e4c",
+   "checks": [
+    "D03",
+    "D04",
+    "D10w",
+    "D11",
+    "K227",
+    "K228w"
+   ]
+  },
+  "U-204": {
+   "text": "28705163fd67fa2a",
+   "checks": [
+    "D12",
+    "D13",
+    "K229w"
+   ]
+  },
+  "U-205": {
+   "text": "ed654b90d5eca1f0",
+   "checks": [
+    "D01"
+   ]
+  },
+  "U-206": {
+   "text": "aed07f3485942f6c",
+   "checks": [
+    "D02",
+    "D06",
+    "D07",
+    "D08"
+   ]
+  },
+  "U-207": {
+   "text": "c8cd1a373ca73cf6",
+   "checks": [
+    "K230"
+   ]
+  },
+  "U-208": {
+   "text": "028cfd04cf020bb7",
+   "checks": [
+    "K231"
+   ]
+  },
+  "U-209": {
+   "text": "390bd6c3078ee0b2",
+   "checks": [
+    "A51",
+    "K232"
+   ]
+  },
+  "U-210": {
+   "text": "61715cd6dd97fc0c",
+   "checks": [
+    "K233"
+   ]
+  },
+  "U-211": {
+   "text": "b2aae8062a093c84",
+   "checks": [
+    "K234"
+   ]
+  },
+  "U-212": {
+   "text": "a836af329b8f4699",
+   "checks": [
+    "K235"
+   ]
+  },
+  "U-213": {
+   "text": "73a0f8f93be9bf14",
+   "checks": [
+    "K236",
+    "K237w"
+   ]
+  },
+  "U-214": {
+   "text": "e92464d18a047f30",
+   "checks": [
+    "D14",
+    "D15",
+    "D16",
+    "D17"
+   ]
+  },
+  "U-215": {
+   "text": "f5204db6ad317772",
+   "checks": [
+    "K238"
+   ]
+  },
+  "U-216": {
+   "text": "937f34e6e9a98ae2",
+   "checks": [
+    "K239"
+   ]
+  },
+  "U-217": {
+   "text": "b481d397d1e44b0d",
+   "checks": [
+    "K240"
+   ]
+  },
+  "U-218": {
+   "text": "bdefc7144cc182a1",
+   "checks": [
+    "K241"
+   ]
+  },
+  "U-219": {
+   "text": "7c4a80bbd786d5dc",
+   "checks": [
+    "K242"
+   ]
+  },
+  "U-220": {
+   "text": "fbc45520d687fdca",
+   "checks": [
+    "K243"
+   ]
+  },
+  "U-221": {
+   "text": "41522e2ecaa05ab2",
+   "checks": [
+    "K244"
+   ]
+  },
+  "U-222": {
+   "text": "2673fa53dbfd6747",
+   "checks": [
+    "K245"
+   ]
+  },
+  "U-223": {
+   "text": "9f614c2d8ca5825e",
+   "checks": [
+    "G12"
+   ]
+  },
+  "U-224": {
+   "text": "55898d7a03be0efe",
+   "checks": [
+    "K246"
+   ]
+  },
+  "U-225": {
+   "text": "b0da0ae112c6413a",
+   "checks": [
+    "K247"
+   ]
+  },
+  "U-226": {
+   "text": "71a2904b8440e183",
+   "checks": [
+    "K248"
+   ]
+  },
+  "U-227": {
+   "text": "09533c168a881ae0",
+   "checks": [
+    "K249w"
+   ]
+  },
+  "U-228": {
+   "text": "e84efe08dbeeba60",
+   "checks": [
+    "D18",
+    "D19",
+    "D20w"
+   ]
+  }
+ },
+ "partial_auto": [
+  "L03-05",
+  "L04-02",
+  "L05-01",
+  "L05-02",
+  "L05-07",
+  "L06-03",
+  "L07-04",
+  "L07-08",
+  "L09-02",
+  "L09-05",
+  "L14-02",
+  "L15-02",
+  "L17-01",
+  "L17-03",
+  "L18-01",
+  "L18-02",
+  "L18-06",
+  "L19-01",
+  "L19-02",
+  "L19-03",
+  "L19-04",
+  "L20-02",
+  "L21-03",
+  "L21-05",
+  "L22-01",
+  "L22-03",
+  "L22-05",
+  "L23-01",
+  "L23-04",
+  "L23-05",
+  "L25-06",
+  "L27-02",
+  "L29-03",
+  "L32-02",
+  "L34-01",
+  "L35-03",
+  "L37-04",
+  "L37-06",
+  "L38-02",
+  "L38-04",
+  "L38-07",
+  "L41-04",
+  "L42-05",
+  "L43-03",
+  "L45-03",
+  "L46-04",
+  "L46-05",
+  "L47-01",
+  "L48-03",
+  "L49-01",
+  "L49-04",
+  "L50-04",
+  "L53-04",
+  "L54-03",
+  "L57-01",
+  "L58-01",
+  "L60-02",
+  "L63-02",
+  "L63-03",
+  "L64-02",
+  "L74-01",
+  "L76-04",
+  "L84-06",
+  "U-139",
+  "U-140",
+  "U-141",
+  "U-142",
+  "U-143",
+  "U-145",
+  "U-146",
+  "U-147",
+  "U-148",
+  "U-149",
+  "U-150",
+  "U-151",
+  "U-152",
+  "U-153",
+  "U-154",
+  "U-155",
+  "U-156",
+  "U-157",
+  "U-158",
+  "U-159",
+  "U-160",
+  "U-161",
+  "U-162",
+  "U-163",
+  "U-164",
+  "U-165",
+  "U-166",
+  "U-167",
+  "U-168",
+  "U-169",
+  "U-170",
+  "U-171",
+  "U-172",
+  "U-173",
+  "U-174",
+  "U-175",
+  "U-176",
+  "U-177",
+  "U-180",
+  "U-181",
+  "U-182",
+  "U-183",
+  "U-186",
+  "U-187",
+  "U-188",
+  "U-189",
+  "U-190",
+  "U-191",
+  "U-192",
+  "U-193",
+  "U-194",
+  "U-195",
+  "U-196",
+  "U-197",
+  "U-198",
+  "U-199",
+  "U-200",
+  "U-201",
+  "U-202",
+  "U-203",
+  "U-204",
+  "U-205",
+  "U-206",
+  "U-207",
+  "U-30",
+  "U-34",
+  "U-35",
+  "U-38",
+  "U-42",
+  "U-45",
+  "U-46",
+  "U-49",
+  "U-50",
+  "U-51",
+  "U-52",
+  "U-63",
+  "U-64",
+  "U-65",
+  "U-66",
+  "U-67",
+  "U-68",
+  "U-69",
+  "U-70",
+  "U-71"
+ ],
+ "required_steps": {
+  "brief": [
+   "0",
+   "1",
+   "2",
+   "3.0",
+   "3.0a",
+   "3.0b",
+   "3.0c",
+   "3.0d",
+   "3.0e",
+   "3.0f",
+   "3.1",
+   "3.2",
+   "3.3",
+   "3.4",
+   "3.5",
+   "3.6",
+   "3.7",
+   "3.8",
+   "3.9",
+   "3.10",
+   "3.11",
+   "3.12",
+   "3.13",
+   "3.14",
+   "3.15",
+   "3.16",
+   "3.17",
+   "3.18",
+   "3.19",
+   "3.20",
+   "3.21",
+   "3.22",
+   "4",
+   "5",
+   "5.1",
+   "5.2",
+   "5.3",
+   "5.4",
+   "5.5",
+   "5.6",
+   "5.7",
+   "5.8",
+   "5.9",
+   "5.10",
+   "5.11",
+   "5.12",
+   "5.13",
+   "5.14",
+   "5.15",
+   "6"
+  ],
+  "map": [
+   "1",
+   "2",
+   "3.1",
+   "3.2",
+   "3.3",
+   "3.4",
+   "3.5",
+   "3.6",
+   "3.7",
+   "3.8",
+   "3.9",
+   "3.10",
+   "3.11",
+   "3.12",
+   "3.13",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "audit": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5",
+   "A6",
+   "A7",
+   "A9",
+   "A10",
+   "A11",
+   "A8"
+  ]
+ },
+ "note": "Baseline of the lecture rule lines L01-L85, checked against the lecture transcripts and approved by the user on 2026-10-14. Changes only with a transcript check and the user's approval.",
+ "history": [
+  {
+   "date": "2026-10-18",
+   "action": "migrate",
+   "reason": "lock version 2 (one-way): the user chose option (b) on 2026-10-18; lecture wording unchanged, enforcement column moved out of the wording fingerprint",
+   "changes": [
+    "version-1 lecture fingerprint a7641c27fa779d5a verified"
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-126"
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "L04-02 gained script check(s) ['K148w']",
+    "L17-01 gained script check(s) ['K147']",
+    "L18-01 gained script check(s) ['K146w']",
+    "L19-02 gained script check(s) ['K152w']",
+    "L19-04 gained script check(s) ['K114']",
+    "L22-01 gained script check(s) ['K149']",
+    "L22-05 gained script check(s) ['K150w']",
+    "L23-01 gained script check(s) ['K151']",
+    "L23-04 gained script check(s) ['K160w']",
+    "L23-05 gained script check(s) ['K161w']",
+    "L32-02 gained script check(s) ['K162w']",
+    "L37-06 gained script check(s) ['K150w']",
+    "L38-02 gained script check(s) ['K152w']",
+    "L46-05 gained script check(s) ['K158w']",
+    "L47-01 gained script check(s) ['K159w']",
+    "L50-04 gained script check(s) ['K154']",
+    "L57-01 gained script check(s) ['K155']",
+    "L63-03 gained script check(s) ['K163']",
+    "PARTIAL_AUTO gained ['L04-02', 'L17-01', 'L18-01', 'L19-02', 'L19-04', 'L22-01', 'L22-05', 'L23-01', 'L23-04', 'L23-05', 'L32-02', 'L37-06', 'L38-02', 'L46-05', 'L47-01', 'L50-04', 'L57-01', 'L63-03']"
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "L05-01 gained script check(s) ['A27w']",
+    "L05-02 gained script check(s) ['A28w']",
+    "L05-07 gained script check(s) ['A29w']",
+    "L06-03 gained script check(s) ['A27w']",
+    "L07-08 gained script check(s) ['A30w']",
+    "L09-05 gained script check(s) ['A31']",
+    "L18-06 gained script check(s) ['A32w']",
+    "L29-03 gained script check(s) ['A28w']",
+    "L38-04 gained script check(s) ['A33w']",
+    "PARTIAL_AUTO gained ['L05-01', 'L05-02', 'L05-07', 'L06-03', 'L07-08', 'L09-05', 'L18-06', 'L29-03', 'L38-04']"
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-127"
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-128"
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "L03-05 gained script check(s) ['A03']",
+    "L07-04 gained script check(s) ['K103']",
+    "L14-02 gained script check(s) ['K133']",
+    "L21-03 gained script check(s) ['K133']",
+    "L25-06 gained script check(s) ['K144']",
+    "L84-06 gained script check(s) ['K165']",
+    "PARTIAL_AUTO gained ['L03-05', 'L07-04', 'L14-02', 'L21-03', 'L25-06', 'L84-06']"
+   ]
+  },
+  {
+   "date": "2026-10-18",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-129"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-130"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-131"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "3 new rules: U-132, U-133, U-134",
+    "brief workflow gained steps ['3.0e']",
+    "audit workflow gained steps ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8']"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "2 new rules: U-135, U-136",
+    "L09-02 gained script check(s) ['K185']",
+    "L17-03 gained script check(s) ['K169']",
+    "L18-02 gained script check(s) ['K177']",
+    "L19-03 gained script check(s) ['K167']",
+    "L20-02 gained script check(s) ['K176w']",
+    "L21-05 gained script check(s) ['K171']",
+    "L27-02 gained script check(s) ['K184']",
+    "L35-03 gained script check(s) ['K175']",
+    "L37-04 gained script check(s) ['K183w']",
+    "L38-07 gained script check(s) ['K178']",
+    "L41-04 gained script check(s) ['K180']",
+    "L42-05 gained script check(s) ['K179']",
+    "L43-03 gained script check(s) ['K182']",
+    "L45-03 gained script check(s) ['K171']",
+    "L46-04 gained script check(s) ['K171']",
+    "L48-03 gained script check(s) ['K180']",
+    "L49-01 gained script check(s) ['K170w']",
+    "L49-04 gained script check(s) ['K168']",
+    "L54-03 gained script check(s) ['K173']",
+    "L58-01 gained script check(s) ['K172']",
+    "L60-02 gained script check(s) ['K181']",
+    "L63-02 gained script check(s) ['K174']",
+    "L64-02 gained script check(s) ['K186w']",
+    "L76-04 gained script check(s) ['K169']",
+    "PARTIAL_AUTO gained ['L09-02', 'L17-03', 'L18-02', 'L19-03', 'L20-02', 'L21-05', 'L27-02', 'L35-03', 'L37-04', 'L38-07', 'L41-04', 'L42-05', 'L43-03', 'L45-03', 'L46-04', 'L48-03', 'L49-01', 'L49-04', 'L54-03', 'L58-01', 'L60-02', 'L63-02', 'L64-02', 'L76-04']"
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "action": "approve",
+   "reason": "2026-10-21 user approved, quote: 'badal do lekin ek baat yaad rakhna competitors ke saari woh chize jiski wajahse woh rank kar raha hamein woh dekhna hai uska content aur main yeh skill sirf unke trekking company ke liye nahi banai hai' - U-64, U-65, U-70 made niche-neutral (facts box from the class's Root attributes; place measure instead of altitude only); examples in U-93, U-102, U-104, U-105, U-110, U-117, U-118, U-120, U-121, U-122 made universal, meaning unchanged",
+   "changes": [
+    "RULE TEXT CHANGED: U-64 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-65 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-70 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-93 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-102 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-104 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-105 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-110 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-117 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-118 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-120 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-121 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-122 differs from its approved wording or scope"
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-137"
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "59 new rules: U-138, U-139, U-140, U-141, U-142, U-143, U-144, U-145, U-146, U-147, U-148, U-149 …",
+    "audit workflow gained steps ['A9', 'A10']"
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "U-139 gained script check(s) ['K188']",
+    "U-140 gained script check(s) ['K189']",
+    "U-141 gained script check(s) ['K190']",
+    "U-142 gained script check(s) ['K191']",
+    "U-143 gained script check(s) ['K192']",
+    "U-145 gained script check(s) ['K193']",
+    "U-146 gained script check(s) ['A44', 'K194']",
+    "U-147 gained script check(s) ['K195']",
+    "U-148 gained script check(s) ['K196']",
+    "U-149 gained script check(s) ['K197']",
+    "U-150 gained script check(s) ['A47', 'K198']",
+    "U-151 gained script check(s) ['K199']",
+    "U-152 gained script check(s) ['A35', 'K200']",
+    "U-153 gained script check(s) ['A36', 'K201']",
+    "U-154 gained script check(s) ['A37', 'K202']",
+    "U-155 gained script check(s) ['A38']",
+    "U-156 gained script check(s) ['A39']",
+    "U-157 gained script check(s) ['A40', 'K203']",
+    "U-158 gained script check(s) ['K204w', 'K205']",
+    "U-159 gained script check(s) ['A41', 'K206']",
+    "U-160 gained script check(s) ['A47', 'G01']",
+    "U-161 gained script check(s) ['A42', 'K207']",
+    "U-162 gained script check(s) ['A43']",
+    "U-163 gained script check(s) ['A44']",
+    "U-164 gained script check(s) ['A45', 'K208']",
+    "U-165 gained script check(s) ['A47', 'K209']",
+    "U-166 gained script check(s) ['A45']",
+    "U-167 gained script check(s) ['A47']",
+    "U-168 gained script check(s) ['A46']",
+    "U-169 gained script check(s) ['A47']",
+    "U-170 gained script check(s) ['A50', 'K208']",
+    "U-171 gained script check(s) ['K210']",
+    "U-172 gained script check(s) ['A47']",
+    "U-173 gained script check(s) ['K211']",
+    "U-174 gained script check(s) ['A47']",
+    "U-175 gained script check(s) ['A48w', 'K221w']",
+    "U-176 gained script check(s) ['A49', 'K212']",
+    "U-177 gained script check(s) ['A49', 'K213']",
+    "U-180 gained script check(s) ['K214']",
+    "U-181 gained script check(s) ['G08', 'K215']",
+    "U-182 gained script check(s) ['G11', 'K216']",
+    "U-183 gained script check(s) ['A47', 'K218']",
+    "U-186 gained script check(s) ['K217']",
+    "U-187 gained script check(s) ['A37', 'G11']",
+    "U-188 gained script check(s) ['G11']",
+    "U-189 gained script check(s) ['G02']",
+    "U-190 gained script check(s) ['A47', 'G10', 'K219']",
+    "U-191 gained script check(s) ['G04']",
+    "U-192 gained script check(s) ['G05']",
+    "U-193 gained script check(s) ['G06']",
+    "U-194 gained script check(s) ['A47', 'G07', 'K220']",
+    "U-195 gained script check(s) ['G03']",
+    "U-196 gained script check(s) ['G09']",
+    "PARTIAL_AUTO gained ['U-139', 'U-140', 'U-141', 'U-142', 'U-143', 'U-145', 'U-146', 'U-147', 'U-148', 'U-149', 'U-150', 'U-151', 'U-152', 'U-153', 'U-154', 'U-155', 'U-156', 'U-157', 'U-158', 'U-159', 'U-160', 'U-161', 'U-162', 'U-163', 'U-164', 'U-165', 'U-166', 'U-167', 'U-168', 'U-169', 'U-170', 'U-171', 'U-172', 'U-173', 'U-174', 'U-175', 'U-176', 'U-177', 'U-180', 'U-181', 'U-182', 'U-183', 'U-186', 'U-187', 'U-188', 'U-189', 'U-190', 'U-191', 'U-192', 'U-193', 'U-194', 'U-195', 'U-196']"
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-197",
+    "PARTIAL_AUTO gained ['U-197']"
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "action": "approve",
+   "reason": "User on 2026-10-29 pasted the AI Citation Strategy plan (skill changes: 'U-138 mein layer test aur dono pehle niyam', 'U-140 mazboot') and said: 'ab tumahre pass data hai chalo isko koray skill mein update karo'. U-138 and U-140 text extended only; no lecture rule changed.",
+   "changes": [
+    "RULE TEXT CHANGED: U-138 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-140 differs from its approved wording or scope",
+    "9 new rules: U-198, U-199, U-200, U-201, U-202, U-203, U-204, U-205, U-206",
+    "U-140 gained script check(s) ['K225']",
+    "PARTIAL_AUTO gained ['U-198', 'U-199', 'U-200', 'U-201', 'U-202', 'U-203', 'U-204', 'U-205', 'U-206']"
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "action": "approve",
+   "reason": "Same approval as above (user, 2026-10-29: 'chalo isko koray skill mein update karo'): U-200, added today, reworded before release only to make its example niche-neutral and its precedence pointer standard.",
+   "changes": [
+    "RULE TEXT CHANGED: U-200 differs from its approved wording or scope"
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "action": "approve",
+   "reason": "User, 2026-10-29: 'universal niche karke usko lock kardo … koray skill ko niche specific nahi bana nah hai … woh pattern samjho bolna hai' — U-207 citation audit added (locked fields); U-203 loses its niche content suggestions (key-figures list, style tiers).",
+   "changes": [
+    "RULE TEXT CHANGED: U-203 differs from its approved wording or scope",
+    "1 new rules: U-207",
+    "PARTIAL_AUTO gained ['U-207']"
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "U-204 gained script check(s) ['D13']"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "action": "approve",
+   "reason": "2026-10-30 user approved in chat: competitors at most 4 (U-58, U-67); AI Overview cited URLs read at the cited section only - which heading, where on the page, and with which words it was written (U-58)",
+   "changes": [
+    "RULE TEXT CHANGED: U-58 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-67 differs from its approved wording or scope"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "brief workflow gained steps ['5.1', '5.2', '5.3', '5.4', '5.5', '5.6', '5.7', '5.8', '5.9', '5.10', '5.11', '5.12', '5.13', '5.14', '5.15']"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "action": "approve",
+   "reason": "2026-10-30 user approved in chat ('1 se 6 ek dam sahi hai'): ChatGPT, Gemini and Perplexity cited pages read at the cited section only - words, EAV, heading, format, place, reason (U-197)",
+   "changes": [
+    "RULE TEXT CHANGED: U-197 differs from its approved wording or scope",
+    "2 new rules: U-208, U-209"
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "action": "approve",
+   "reason": "User 2026-11-02: 'judges use ho bas ek baar ... errors k sath sath fix bhi kar sakta hai?' then 'change karo' - U-136 becomes one judge round in two halves with judge fixes; U-210 to U-214 added (IDs, competitor read depth, verbatim AI answers, own rule review, article gate D14-D17). No lecture or expert rule text changed.",
+   "changes": [
+    "RULE TEXT CHANGED: U-136 differs from its approved wording or scope",
+    "5 new rules: U-210, U-211, U-212, U-213, U-214"
+   ]
+  },
+  {
+   "date": "2026-11-08",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "1 new rules: U-215",
+    "brief workflow gained steps ['3.0f']"
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "12 new rules: U-216, U-217, U-218, U-219, U-220, U-221, U-222, U-223, U-224, U-225, U-226, U-227",
+    "audit workflow gained steps ['A11']"
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "action": "update",
+   "reason": "additions only",
+   "changes": [
+    "brief workflow gained steps ['3.0a']"
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "action": "approve",
+   "reason": "User 2026-11-13: 'SERPAPI chale jismein USA mein 5 competiors ranking competitors dekhe ... competitors 5 jo hai unka content read kare' - U-58 and U-215 limit raised from 4 to 5 competitors",
+   "changes": [
+    "RULE TEXT CHANGED: U-58 differs from its approved wording or scope",
+    "RULE TEXT CHANGED: U-215 differs from its approved wording or scope"
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "action": "approve",
+   "reason": "User 2026-11-13: 'competitors 5 jo hai unka content read kare' - U-67 centerpiece set names at most 5 competitors read in full, matching U-58",
+   "changes": [
+    "RULE TEXT CHANGED: U-67 differs from its approved wording or scope"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "action": "approve",
+   "reason": "User 2026-11-27: 'okay fix karo koray plugin aur semantic content writer plugin dono ko' after the proposal to reword U-93 (no announcement bridge; hint word inside a fact, L56/L76) and add U-228 human voice with D18/D19/D20w",
+   "changes": [
+    "RULE TEXT CHANGED: U-93 differs from its approved wording or scope",
+    "1 new rules: U-228",
+    "U-93 gained script check(s) ['D08', 'D18']"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "action": "approve",
+   "reason": "User 2026-11-27: 'okay fix karo koray plugin aur semantic content writer plugin dono ko'. Same approved change: U-93 reworded (no announcement bridge, hint inside a fact) with check D18; D08 stays with U-206 so the Koray and expert layers keep separate checks; new U-228 human voice (D18, D19, D20w)",
+   "changes": [
+    "ENFORCEMENT WEAKENED: U-93 lost its script check(s) ['D08']"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "action": "approve",
+   "reason": "User 2026-12-03: 'bridge jo hai agle heading ka announcement nahi karna bas word use karna fact k taur par samjhe jo water wale mein koray ne kiya hai ... koray ke lecture ko change kar sake' and 'USKO AB SOLVE KARO'. L19-04, L56-01, L76-04, L60-02 reworded after the transcripts (L19 03:46, L56 06:04, L76 06:51) and the 29 water articles (69 of 73 H2s with H3s have no list); ISSUE-93.",
+   "changes": [
+    "LECTURE RULES CHANGED: 446 lines, hash 98b2181b208f — the approved baseline is 446 lines, hash e0d0c2e90225. Restore koray_rules.txt; a lecture rule changes only when it is checked against the lecture transcripts (or the user's own notes) and the user approves a new baseline"
+   ]
+  }
+ ]
+}

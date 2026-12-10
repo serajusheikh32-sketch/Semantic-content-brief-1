@@ -1,0 +1,230 @@
+# 83-Lecture 83 - Topical Map Creation with Topical Borders (17 Min.)_compressed
+
+[00:01] Hello everyone, this is the 83rd lecture of the Semantic SEO course. In this lecture we will
+[00:05] create one more topical map and this topical map will be about the electric cars. We have
+[00:09] chosen the topic of electric cars because it means we will need to create certain type
+[00:13] of topical borders which means that we don't focus on every type of car. We just want
+[00:17] to create a topical map and also a source for only the specific type of cars. One more
+[00:22] time the source context here is a little bit blurry. I leave this choice to you. You can
+[00:27] be an athlete or you can be a manufacturer even. Or you can be just a
+[00:31] SaaS technology that compares the cars to each other. You can be even actually
+[00:35] driving test center, whatever you want. You can even be an engineering
+[00:40] association here. According to that you will need to change the topical borders
+[00:44] slightly or the prioritization. And since we focus on the electric cars we
+[00:48] directly start with the electric cars but also we go for the vehicles too
+[00:51] which means that we will be focusing on the buses, tractors or different
+[00:55] types of vehicles too. We directly focus on the sub-lacite, hyponemes and also the
+[01:01] mononemes of the specific model or the class because we go for the components
+[01:05] and the parts and we also mentioned the electric, environmental effect, electric
+[01:10] cars and also renewable energies because in the auto section we will be
+[01:14] focusing on this topic too. Now we go for the hybrid cars which will be a
+[01:17] kind of connection to the fuel cost or the fuel cars or the fossil fuel
+[01:23] cars at the same time because in the future sections you will realize
+[01:26] that we will be processing certain types of attributes of the electric cars
+[01:31] and these things will be existing for also fuel cars too. And to be able to go
+[01:36] that section we will be getting most popular and the prominent entities that
+[01:41] actually manufactures the cars and from them too we will be getting the most
+[01:45] popular ones. If you see the three das in these rows it means that actually
+[01:49] we are it means that we will be actually processing more entities from
+[01:54] that specific class but for now actually we will be focusing on the most
+[01:58] prominent ones as much as possible. If you see a single line like the fiscal
+[02:02] ocean for instance or some small sections it means that actually that
+[02:06] entity is not prioritized for that specific context yet and they can be
+[02:10] actually expanded further or later at the same time. And we go for all the
+[02:16] main car producers with the all the main let's say entities with the high
+[02:21] level of surge demand. And while doing that you should understand one more
+[02:25] thing you will need to actually complete all these subsections to be
+[02:29] able to see a proper impression increase. If you are able to increase
+[02:33] your impressions first it means a surge engine actually started to trust you
+[02:36] for further rankings. So that's why before actually I focus on and before
+[02:42] I focus on actually the click increase or the average let's say CTR increase I
+[02:46] try to focus on the query count increase and impression increase and
+[02:50] that's why actually getting all these specific entities from the same class
+[02:54] with a proper taxonomy is really important. At the same time while taking
+[02:58] this lecture I can tell that my cat is actually biting my feet sometimes.
+[03:02] That's why from time to time you can see me while smiling or looking at the
+[03:06] around story for that. And you will need to understand the basics of the
+[03:10] information retrieval here too because when it comes to the product
+[03:13] indexing it requires to understand small numeric value differences or small
+[03:19] punctuation differences might actually changes change the context in a really
+[03:23] big time. And if you see that I am writing the love in the parenthesis it
+[03:28] is for the Volvo curse because I love Volvo it is something personal it's not
+[03:32] about the entirely the semantics is just semantics for me sorry for that. And
+[03:38] once we actually complete this part we go for the electric ones buses
+[03:42] truckers scooters motorbikes and electric bikes and we start to compare all
+[03:46] these things to each other in terms of certain types of benefits functions and
+[03:51] from that we also go for the electric car battery types which is lenses for
+[03:55] the glasses because batteries are the better battery type and together with
+[04:00] the engine together with the motor not the engine these are really
+[04:03] important semantically close and the relevant sub entities and the
+[04:08] attributes directly for the electric card comparisons or electric car choices
+[04:12] even if we choose our macro context in terms of athletes or review product
+[04:17] reviews less I know even if you choose our macro context in terms of
+[04:20] comparisons of the cars or manufacturing these cars or just a new
+[04:24] source etc these things always will be at the center and they smile like we
+[04:29] can directly tell that these are the main attributes that we will need to be
+[04:32] focusing on all always so electric car battery times will be also focusing on
+[04:38] the concept of lithium and lithium-ion batteries this why they are important
+[04:43] and electric car battery replacement cost it will be a subsection there too
+[04:47] they will be also going for electric electric charging and electric car at
+[04:51] home or charging stations or charge map and also electric cars battery
+[04:57] connectors and there are many other sub entities here I have taken only the
+[05:01] main ones but there are more because the other ones don't require to open a new
+[05:04] webpage and inside of topical maps I only put the knots that require a new
+[05:09] segment on the web source now we go for even electric car insurance but it will
+[05:14] be expanded further that's why it's a single note and an electric car fuel
+[05:17] cost calculator has been united with the fuel car cost calculator or also
+[05:23] queries like how much does it cost to charge an electric car which is directly
+[05:27] kept closer to the charging electric car at home at the same time and we go for
+[05:32] the electric car advantages and definitely we wanted to go for also the
+[05:35] risks and we want to compare that then we also go back and buy it on these
+[05:39] advantages and risks we also add battery life battery maintenance and
+[05:43] some further sections to our topical map as well and electric cars for kids
+[05:48] teenagers or for women these are the context that we can also process but
+[05:52] we can't go for electric car for men and it is because of the query semantics
+[05:58] because it's a canonical query when we search for the electric car the men
+[06:02] context is directly there even if the search engines don't tell that or they
+[06:06] play they can play the political correctness all day long but at the
+[06:10] background these canonical queries exist and when you look at the top part
+[06:15] you will realize that every car batteries battery life and battery types
+[06:18] these are actually differentiated from each other which means that they will
+[06:21] be different pages because there are enough level of query variations and the
+[06:25] search demand and search behaviors to change them then we go for most expensive
+[06:28] luxury cars smallest electric cars and then we go also for the cheapest one and
+[06:32] also the biggest ones but we don't tell biggest we tell actually heavy it's like
+[06:37] over 6000 LBS and from there we go to the topic of horsepower because weight of
+[06:42] the car will be connected to that as well but you should understand one thing
+[06:46] here if you go for direct electric car horsepower we will need to define the
+[06:50] concept of horsepower and it will be connected the longest range or range of
+[06:53] electric cars and charging station locations will be connected the ranges
+[06:57] one more time and electric car conversion kits will be connected there too
+[07:01] now we are actually going to the electric car tires chassis or different
+[07:06] types of sub parts and we will expand them a little bit further we also at
+[07:09] the concept of deriving an electric car an electric car simulator here electric
+[07:14] car engineer DC to AC converter thermal management system transmission on
+[07:18] board charger power electronics or control systems of a car electric car
+[07:22] prices but before the prices you should understand that these things that we
+[07:27] have chosen here these are like the sub parts of the cars and it will be
+[07:31] affecting the deriving experience and it will also be affecting the price that's
+[07:35] why they are like at the middle and when it comes to the prices we go for
+[07:38] Europe India Australia China type of contacts because these are easier for us
+[07:42] to open these sections and you should understand that we will need to
+[07:46] multiply these also for the brands like specific type of model prices in Europe
+[07:51] Australia it might require to open new pages but according to the source
+[08:03] context that the decision will need to be given now we go for the what are the
+[08:08] battery types and this is this is most of the outer section of topical map
+[08:13] because we don't talk about directed the electric car batteries we talk about
+[08:17] overall battery types zinc air carbon zinc or silver oxide batteries or
+[08:21] alkaline lead acid flow batteries now we go for the history of cars so you
+[08:27] should understand that in the outer section actually we focused on our main
+[08:32] hyper nimner which is the cars directly it also means that we will need to focus
+[08:36] on the electric on a different level in our outer section of topical map as
+[08:42] well history of cars will require us to focus on the who invented the automobile
+[08:47] or who is car bands or Etienne Lenoir Alexander Winton or different types of
+[08:52] people who are connected to the cars and as a certain types of let's say the
+[08:56] brands now we go for the history of electricity and from there we also go
+[09:00] for the Henry M Leland or William greener or different types of
+[09:04] scientists now we go also for the parts of car types of cars and these
+[09:08] are highly similar to the electric car parts or electric car types and it will
+[09:13] be easier for us to actually process let's say regular cars or traditional
+[09:17] old maybe not old but fuel cars at the same time and from there we will be
+[09:22] creating these history connections for all the brands because if you are on
+[09:26] authority for the brand it means that you will be able to an authority for
+[09:30] also the individual products and the models too from there we go for history
+[09:35] of Audi Renault Toyota Volvo Kieni San Opel then we also ask for what is
+[09:38] German labor front which will be connected to Lewis Marcel and Fernand
+[09:41] Renault on a different level and then we go for the who and owns Mercedes
+[09:46] Benz or color freighter Benz and we asked many other questions like with car
+[09:50] Opel for his first one Opel and Ludwig Opel then we also ask questions for
+[09:56] Toyota to you now we also process the best Nissan vehicles and the cars or
+[10:02] Toyota vehicles and the cars this is the best review section but as you see
+[10:06] we focus on the cars not directly the best Ford electric cars because when
+[10:11] you search for that it will be like a listicle because the most of the
+[10:20] options they're not that much when it comes to electric cars they are coming
+[10:24] like as hybrid and then recharged or fully electric it is coming also late in
+[10:29] the later option to based on the query semantics it won't be the centered
+[10:32] context there that's why I need to divide them and then we go for the
+[10:37] engines and this is important when you look at the animals you will actually
+[10:40] see hair when you look at the birds you will see feather you can't tell that
+[10:45] birds have hair because it's not true only the mammals actually have the hair
+[10:50] and based on that electric cars actually have motors and when it comes to the
+[10:55] cars they have the engine so based on this you can understand that engine or
+[10:59] motor these are lenses like the glasses for the glasses that's why we
+[11:03] directly actually focus on the different types of car engines and we write
+[11:06] every type of engine here as much as or as long as they have a certain type of
+[11:11] let's say search demand like V8 V12 boxer engine starting engine electric
+[11:17] motor work and this is important because we directly tell that electric
+[11:21] motor and here I add a question mark because when you have electricity it's
+[11:25] a bit hard to tell that it is directly a motor then from here we see liquid
+[11:31] petroleum gas or LPG engine work or gas turbine work etc the question of how does
+[11:37] it work it's it doesn't reflect entirely the macro context it just gives a
+[11:42] contextual hint for us and from there we even search for let's say certain type
+[11:48] of cycle engines and we also search certain types of stroke engines and we
+[11:54] also add the rocket engine with the name of reaction engine but we change
+[11:59] its pace or let's say location a little bit further because we we will need to
+[12:04] connect in a different way and we also process the steam engine engine to it
+[12:08] will be connected to history of cars at the same time so X configuration Y
+[12:12] configuration engines also are processed and compressed natural gas or CNG engine
+[12:19] has been added there too whenever we add a specific type of engine to the
+[12:23] top we also expand our outer section of topical map even further with
+[12:27] certain types of definitions or definitive concepts now we also go for
+[12:31] the electric car motors and in this area we see that we have some certain types
+[12:37] of motors that we can directly compare to the engines with certain types of sub
+[12:42] attributes and this sub attributes or derived attributes might be the
+[12:46] cylinder or it might be the what or it might be the cost or it might be the
+[12:51] range effect or many things that we will need to be processing and here we
+[12:55] actually process a linear induction or in the indexion motor or linear synchronous
+[13:00] indexion motor or homo polar or homo polar motor and claw pole motor and
+[13:06] etc then we also go for the electrostatic motor and whenever we have
+[13:11] this specific concept of electrostatic in a similar or connected concept like
+[13:15] mark mark mark net subtractive or piezoelectric motor we actually classify
+[13:23] them under that we also add what does electrostatic mean directed to do our
+[13:28] outer section further and ironless motor half-effect motor sonic ultrasonic
+[13:33] micromotor nanomotor or electro thermal motor or thermo electric or
+[13:37] thermionic motor we add all these things to our topical map as well if
+[13:43] you're able to be an authority for the brands and history of the car parts
+[13:47] of the car and motor and the engine at the same time it will be very much
+[13:51] easier for ranking for individual product reviews at the same time to the
+[13:55] historical data you will be getting from this part especially in the context of
+[13:59] performance of the car it will be helping for overall rankings you should
+[14:03] also understand one thing whenever we add something to the end of the topical
+[14:07] map we go to the top and we continue to change these sections as well and
+[14:10] if you look at here for instance when we ask the questions like car suspension
+[14:14] or which requires us to process the sub parts of the or the same
+[14:20] and from there we even go for the brake systems or oil filter air filter or AC
+[14:25] compressor or power steering rack or many other sections one more time
+[14:29] according to the source contact the definitions associations will be changing
+[14:32] let's say you are just a car repairment center or you can be different
+[14:38] types of you or you can have different types of source contacts here and
+[14:43] according to the outer sections or topical borders or pirate stations one
+[14:46] more time they will be changing slightly and we also process the parking sensors
+[14:51] or self-parking feature hills start assist or many other things like ball
+[14:56] joints and we also go for the lesser electronic brake force distribution and
+[15:02] some other things like in inferior comfort rated things like car GPS blind
+[15:07] spot monitoring or types of car seats luggage carrier and one more time let's
+[15:13] say you are an affiliate you will need to focus on price more which means
+[15:16] that all these sub parts the prioritized attribute will be the price and you will
+[15:20] need to fill your website with the actual currencies or the money-related
+[15:25] things as much as possible then we also ask the let's say what is lithium it
+[15:29] will be used especially for the batteries and we ask the lithium
+[15:32] question two times not because we repeat the same topic because we will
+[15:36] need to be focusing on a different thing in the first one we can define the
+[15:40] element in the second one we can actually go for the uses of the lithium
+[15:43] in medicine and also let's say in industrial markets at the same time it
+[15:46] will be defined later then even the stock market let's say for electronic
+[15:51] cars or electric car statistics or even the highway highway or highway capable
+[15:57] meaning of the highway capable or electronic vehicle range extender electric
+[16:02] car clubs electric car association we go for them and right now we are just
+[16:07] fixing the overall let's say look of the specific topical map and as you see
+[16:13] from motors to the engines from brake systems to do elements history of these
+[16:18] brands or even their founders and history of electric or scientists and
+[16:22] also every brand every model and hybrid cars or their let's say range
+[16:29] calculations or charging metal is or even connectors and all these things also
+[16:34] will need to be added to the individual product reviews or definitions at the
+[16:38] same time and from there we will be collecting all this historical data but
+[16:44] that shows actual high level of essay click satisfaction and then from there the
+[16:57] search engine will realize to perform the ranking if you hear my cat Sherlock
+[17:03] I'm sorry for that but we already nearly came to the end I can tell so
+[17:16] thanks for the listening just complete a topical map and then let us know so in
+[17:21] the next one you will see how to create a content brief from scratch and let's
+[17:26] go

@@ -1,0 +1,71 @@
+# 33-Lecture 33 - Limits and Optimization of Momentum (5 Min.)
+
+[00:01] Hello! In this lecture we will continue to talk about the publication date a little further.
+[00:07] So as you see, we actually have published good amount of articles at sudden or at together.
+[00:13] And there is a reason for doing this actually.
+[00:16] So there are two things that you can do, or even we can tell actually three things.
+[00:20] You can publish like 300 articles suddenly, and because of the AI search or AI generation or generative AI,
+[00:27] I don't suggest you to do it anymore, because we were publishing like half a thousand articles every day.
+[00:32] It worked at the beginning, but then actually search engines started to remove our websites.
+[00:38] Microsoft being, since they have less resources, they are even less tolerant to these things.
+[00:43] So that's why I need to find a sweet spot that I can show that look, we are humans.
+[00:49] And also look, the website is different from the previous state.
+[00:53] I explained most of these things inside my importance of quality thresholds article,
+[00:58] because mostly I reject the concept of keyword difficulty.
+[01:02] I believe in the actually the quality thresholds.
+[01:05] And when you look at these area, we published the first 20 article suddenly.
+[01:10] The purpose here is telling the search engine that look today, this website,
+[01:16] it is different than the previous state, and we created a big difference.
+[01:20] And you need to check this website one more time to understand what's going on on that specific website.
+[01:26] Imagine that you really have a quality website and you are already ranking,
+[01:30] but let's say in your homepage, suddenly 100 new URLs appear.
+[01:35] And all these articles from let's say a different topic, or maybe they are not quality enough,
+[01:41] which means that the search engine will need to regulate the source in terms of expertise,
+[01:46] overall topicality, and also the trustworthiness.
+[01:49] By publishing these 20 articles suddenly, we actually started to increase our crawl rate.
+[01:54] And since all the articles were extremely quality, the search engine realized that
+[02:00] and they started to come to articles and the pages that we put in our homepage more and more frequently.
+[02:06] After the first launch, as you see, we actually follow a kinds of three days distance like this,
+[02:12] then we go further higher distances as well.
+[02:16] Then we couldn't continue further due to the investment issues,
+[02:19] but if we will continue, it will be very much better.
+[02:23] I wish we could, and if you have any investment, we can.
+[02:26] And when you look at the publication date section or the frequency, always remember these three things.
+[02:32] You can publish everything once, but the search engine will create a red flag there.
+[02:37] You can publish the first 20 together, then you can go further,
+[02:40] or you can publish everything one by one.
+[02:43] If you go with the one by one option, sometimes you will need to publish two articles a day,
+[02:47] sometimes five articles in ten days, and you will need to distribute these things in a patternless way.
+[02:53] And whenever you do that, be sure that you are actually going for the most important topics
+[02:59] as much as possible, and you will need to go back and fix your internal links,
+[03:05] which is a little bit hard, because if this specific article here, if it is linking this one,
+[03:12] it means that since we didn't publish this one yet, we will need to go back
+[03:15] and we will need to fix the internal link as much as possible.
+[03:18] One more thing is the initial rankings.
+[03:21] I explained the initial ranking and the rare ranking before.
+[03:24] So the thing is that since the rankings of this article is connected
+[03:30] and depends on the rankings of this specific article,
+[03:32] the ranking boost that will be able to come from this area,
+[03:36] it can come after a certain amount of time, if you go one by one.
+[03:40] It also has certain benefits, by the way, because whenever you have more historical data,
+[03:45] let's say we published this article 30 days later,
+[03:48] which means that this article is already 30 days old,
+[03:51] and we have certain impressions, clicks, and the search behaviors,
+[03:54] and we already appeared in the query search sessions,
+[03:57] which means that since scroll rate already will be increased,
+[04:01] these specific articles will be actually performing better initially
+[04:06] compared to the all-in-ones option.
+[04:09] The reason that I have chosen the number 220,
+[04:12] it was a good number according to the total URL count that we have.
+[04:17] If you have 1 million URLs in this website, let's say,
+[04:20] 220 won't change something.
+[04:22] So that's why I'm telling, understand the theories first,
+[04:25] then you can create these type of practices.
+[04:28] But my suggestion to you is go with the 21st.
+[04:31] If you have budget and a big team, you can even go with the 60,
+[04:35] but after that, try to go a little bit more humanly
+[04:38] or human-like numbers as much as possible,
+[04:41] and when you look at these articles, you will realize that
+[04:44] it's not possible to write it with LGBT or something anyway.
+[04:48] So this is the publication frequency story for this specific case study.
+[04:54] We will see more. See you in the future.

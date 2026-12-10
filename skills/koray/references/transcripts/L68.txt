@@ -1,0 +1,84 @@
+# 68-Lecture 68 - First Word Sequence (9 Min.)
+
+[00:00] Hello, this is the 68th lecture of the Semantic SEO course and in this lecture we'll try to understand
+[00:06] page-wide characteristics as much as possible. First thing is that you should understand the
+[00:11] distributional semantics and the statistical linguistics while examining your article to
+[00:16] understand its overall character because qualitative and quantitative algorithms to understand the
+[00:22] relevance and responsiveness of an article work together and checking the quantities is easier
+[00:27] than the quality or the qualitative arguments because we just count words or the occurrences
+[00:34] or the appearances which is very much easier for us and to be able to do that you can actually use
+[00:39] these specific multi-search and multi-jump extension. If I write here the voter benefit
+[00:45] or also the percentage and let's say research, study and maybe statistic and some others as well
+[00:54] we can maybe use the university word as well and if I press directly the enter we will see that any
+[01:02] existing appearance or sample of these specific words. The thing that you should understand is
+[01:07] that these things will be appearing page-wide. In every section of this page, nearly in every
+[01:14] paragraph, we will see the word voter benefit, university study, research or something like that
+[01:20] which means that this is the overall character of entire article all the time. As you see it always
+[01:27] appearing in this area. One more thing is that as I said this project might be redirected to another
+[01:33] website soon. That's why I'm especially showing these examples from this website. We have many more
+[01:39] samples to be honest. I might have even more than 3 000 content breaks, definitely more. But the
+[01:44] thing here is that that's why you see that these type of these type of some banners started
+[01:50] to appear in the website which means that you can see these type of banners can start to actually
+[01:55] leak the page rank and the author of the website to the another source or the brand and it might
+[01:59] affect the overall rank of the website in the future as well. When we look at the page side
+[02:05] characteristic of this source you will realize that we mostly use numerical values and
+[02:10] percentages. We always actually use some certain types of studies, researchers and one more time
+[02:16] again different types of let's say examples like a study conducted at the Peking University
+[02:23] entitled effects of the dehydration and the reiteration follow 12 men who abstained from
+[02:28] drinking water for 36 hours. If I go to the next research when I find it according to the
+[02:34] study published in the European journal of the nutrition certain mineral waters rich in
+[02:39] magnesium and sodium and as you remember we already checked magnesium together with the
+[02:43] enzymatic or enzym relation things and together with the mineral water before and we had a kinds
+[02:49] of relation there and frequency and the consistency during the constipation especially in infants and
+[02:55] etc. So my main point here is that if you understand phrase based indexing and the
+[03:01] phrase co-occurrence for understanding the context below you will realize that certain types of
+[03:08] words they appear page side but some of them appear only in the certain section of the page.
+[03:14] If I look at the word constipation for instance you will realize that it will be appearing especially
+[03:20] a certain section of the webpage and if I choose the water for instance this specific co-occurrence
+[03:26] it will be appearing only inside the constipation section. If I look at the next section you won't
+[03:31] see any yellow mark here because we don't have constipation that much. From time to time we
+[03:38] have it in the context of digestion and we mentioned that actually constipation
+[03:42] is related to digestion and we talk about the order of these specific headings while we are
+[03:47] creating the brief or while examining the content brief as well. But as you see if I go to the
+[03:53] digestion in this section and if I show it if you look at the co-occurrences in this case
+[03:58] and if I go that section directly it's a little bit too much scrolling and if I come to this
+[04:05] area you will realize that digestion actually appears more than directly the constipation
+[04:10] in this section and if I go other areas the nearly both of them don't appear anymore
+[04:16] and if I use the word let's say immunity or the immune system or something like that I have
+[04:21] some certain type of other co-occurrences directly for the immunity related or immune system related
+[04:27] sections as well. So my main point here is that while we are focusing on specific co-occurrences
+[04:34] as much as possible and while using always uniquely designed images but we will be talking
+[04:39] about image design later and while we are using it we always create a kinds of contextual dance
+[04:47] for certain type of sections. If I use the word stone or the kidney you will again realize that
+[04:52] it appears in certain type of areas. If I choose for instance one of the contextual words in this
+[04:58] area let's say uric acid or cysteine. If I choose it for instance we see that the word acid appears
+[05:06] multiple times but if I use with the uric it appears in only inside the kidney stone which means
+[05:12] that water, kidney stone and the uric acid are united together in this area. If I research for
+[05:19] this uric let's say water and I can even search for stone instead of kidney stone actually
+[05:27] and here we have uric acid stones symptoms and the treatment and water is also here treatment
+[05:33] is drinking plant of water which means it is one of the benefits. As you know inside the generative AI
+[05:37] we have chain of reasoning which means we are able to connect these things to each other while
+[05:42] inferring further information. Natural language inferring it is one of the important sections as
+[05:48] well as much as processing understanding and generation of natural language inferring is
+[05:53] important too. In this area while focusing on this type of occurrences we are creating a different
+[05:59] type of contextual domain for only that subsection. If I actually represent what we do in this area
+[06:06] with a paint diagram let's say we have a macro context and this macro context will be appearing
+[06:13] in all the sections of the website webpage directly. Then we have certain type of subsections
+[06:20] and always we see that even if macro context terms appear page side side some certain type of
+[06:27] words let's say this is stone it appears here but it doesn't appear directly in this area. Here
+[06:34] we have immune system but when we look at the water benefit or drinking or during morning etc
+[06:42] they appear actually in all of the sections. Basically we play with the statistical linguistics
+[06:48] and distributional semantics by distributing these things for creating new co-occurrences.
+[06:55] Distributional semantics or let's say quantitative algorithms of the search engines they are easier
+[07:02] to work or trigger and to be able to give the initial ranking scores. When it comes to
+[07:07] initial rankings it is important to give richer and more dense co-occurrence matrices to reflect
+[07:13] our context in a better way. If you're able to do this in a really good way your initial
+[07:17] rankings will be better according to ranking algorithms. If you have a good initial ranking
+[07:22] all the other ranking iterations they will always be giving you a better ranking score as well.
+[07:27] That's why initial rankings they are probably the most important thing in the ranking algorithms
+[07:32] because you have a higher initial ranking it will always be affecting you in the future
+[07:37] steps in the future algorithms as well and that's why we are trying to give this type of
+[07:42] example nouns. When we tell mineral crystals we give calcium ricosa strobite or histine here.
+[07:51] In this specific example to be able to give a better let's say relevance and the combination
+[07:58] of these terms and it will be reflected for relevance calculation in this area as well.
+[08:04] Thank you. In the next lectures we will try to understand sentence structures a bit further.

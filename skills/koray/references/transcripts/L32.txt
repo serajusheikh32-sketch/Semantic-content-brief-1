@@ -1,0 +1,38 @@
+# 32-Lecture 32 - Signalling the Macro-Context with IR Zones (3 Min.)
+
+[00:01] Hello, this is the 32nd lecture of the Semantic SEO course. And in this lecture we will look
+[00:06] at the image URLs in the image L tags that we have actually chosen. In this section you
+[00:10] will realize that the image URLs that we are using and the image L tags, most of the time
+[00:16] actually they repeat each other, but inside the image URLs we don't use any of the stop
+[00:21] words or unnecessary words like functional words like off or and or in for instance. We usually
+[00:30] use the most important terms inside this phrase template or the phrase seconds. For instance,
+[00:36] microplastics in drinking water, it becomes just water microplastics. We also change the
+[00:41] order of the words. We basically take the last word to the beginning and then we directly
+[00:46] use the microplastics. If you are able to do this thing repeatedly, it will be really
+[00:50] helpful for you to actually reflect your main context as much as possible. Because
+[00:54] of phrases that can be generated from this and this or from this, it will be different.
+[00:59] And whenever you are actually overlapping these candidate phrases or candidate context
+[01:04] terms, you will be actually consolidating your main topic and the macro context better.
+[01:09] When you look at in this area, there are also some certain types of functional words
+[01:14] that we don't skip. For instance, the word to. We don't skip it because it appears
+[01:19] inside the queries and it is a context term that we will need to stay on. When you
+[01:23] look at this area, you will see that we actually go a little bit, let's say,
+[01:28] shorter and we actually use our main webpage URL words just from different
+[01:34] breakdowns directly together. The headline images on your articles, they are really
+[01:39] important. They have to be indexed. You can check whether an image actually has
+[01:43] been indexed or not by using SRC search operator and we will do it also together
+[01:50] in the future lectures. So basically, headline image uniqueness, quality and also
+[01:55] topicality will be helping the article for further ranking. And when you look at
+[02:00] to do image alt tags or the other concepts that we use in this area,
+[02:05] basically, it is between the specific H1 that we actually nearly have chosen. In
+[02:11] this area, you will realize that, for instance, we have image alt tag directly
+[02:15] in this area and this is the direct section and they are actually
+[02:20] overlapping which because this was the most important topic and I didn't want to
+[02:24] dilute the context at all. So I directly focused on this specific phrase. Whenever
+[02:28] you add extra phrases, since the combinations of phrases that can be
+[02:32] generated, they will be changing, there will be an expansion and here I have
+[02:36] chosen the consolidation as much as possible. When you look at here, for
+[02:40] instance, we mainly focus on the most important concept and we give a kinds of,
+[02:44] let's say, filtration or let's say, clearance or further clarity. And in
+[02:50] this area, you see the publication date and the publication frequency and we
+[02:55] will talk about that as well in the next lecture. Thank you.

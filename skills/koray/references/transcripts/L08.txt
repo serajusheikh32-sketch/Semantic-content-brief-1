@@ -1,0 +1,69 @@
+# 08-Lecture 8 - Context Signals in Title Tags and Decsriptions (5 Min.)
+
+[00:01] Hello, in this lecture we'll talk about the descriptions. So, method exceptions, they are
+[00:06] not a ranking factor. In my case studies, a few times I have used duplicate
+[00:11] descriptions, I have used empty descriptions or missing descriptions, I
+[00:15] didn't see any harm. But when it comes to using them in a useful way for
+[00:20] reflecting your overall topicality, you should understand one thing. The
+[00:24] descriptions are summaries of your article according to the search engines.
+[00:29] In my descriptions, most of the time I repeat my title with slightly different versions and I
+[00:34] continue to expand them further. Nothing here is random. First of all, here we
+[00:40] talk about best language courses. And courses is a kind of similar or
+[00:46] alternate of schools. Then we add attributes, price, duration, then we add
+[00:51] languages, which is instances of this specific class, German, English, French,
+[00:56] which are the most probable candidates. Then we add another attribute here, which is free
+[01:02] section, because price is usually the most important service attribute. Then here we add
+[01:09] advantages of these things, which is connected to price one more time. Then we
+[01:13] add visa. Why the visa is at the end? Because method exceptions for us, we include
+[01:20] context terms and topical entries. And at the same time, we directly give the
+[01:25] summary of our article. If I write best language courses here just after my
+[01:30] title, which means that there will be a heading for this and it will be coming
+[01:33] first. If I process the free courses here, which means that it will be coming
+[01:38] after these specific languages. Whatever I put my document, I reflect them in an
+[01:43] order also inside my descriptions too. The best thing that you can do to
+[01:48] communicate with a search engine with a complex adaptive system is create a
+[01:52] template, a pattern and make the search engine recognize that pattern and do it
+[01:56] consistently. Eventually search engine will realize your URL structure too. And
+[02:01] visa is at the end because I also have language visa article somewhere here.
+[02:08] Maybe you see it already. But the thing here is that if I have a language visa
+[02:12] related article, which means that I can't put visa to the beginning because it
+[02:18] will be a micro context here. And macro context is mainly language schools and
+[02:22] courses. Micro context will be actual visa. And from here, we will be putting
+[02:27] actually internal link visa will be at the end here. And when it comes to
+[02:30] language visa, the courses or language schools, they will be the macro
+[02:34] context. So they will be interchangeably, they will be linking each
+[02:38] other. We always have a macro context and specific micro contexts. And usually
+[02:42] we reflect or distribute these things in the main content in the
+[02:46] supplementary content as well. In the next lecture, actually, we will talk
+[02:51] about the main content and supplementary content and ads a little bit
+[02:55] further. If I but before that, let's check a few more the exceptions, the
+[03:00] exception examples here. For example, when we talk about life in Germany, we
+[03:04] use the word expenses. And in this case, which is a synonym of the cost.
+[03:08] And then we also go with the average life expectancy, which is a pass which
+[03:13] is a member to the condition set. And we have cost of rent, which we go
+[03:18] deeper for the cost than accommodation, which is a synonym for rent than
+[03:23] clothing market or the market expenses work opportunities is at the
+[03:27] bottom, because we also have working visa and job opportunities here. And
+[03:32] we also as you see, we have one more breakdown here as the work and the
+[03:36] job opportunities because when you look at the job opportunities, we are
+[03:40] actually competing against certain type of other websites. And that's
+[03:44] why in the future, we might need to expand it in a different way. That's
+[03:48] why I have put actually a new segment here, because the success or failure
+[03:53] of this specific node, it won't be affecting these or this section that
+[03:58] much. And in the future, in case we have a kinds of budget, I plan
+[04:02] that this section will go even further. And in this part here, you
+[04:06] see that work opportunities and we will talk about your actual
+[04:09] immigration working visa and job postings or job opportunities as well.
+[04:13] Transportation education are here too, which will be reflecting again, our
+[04:17] micro context, whatever your process in our total title tag, it comes
+[04:21] first, then we expand it, then we put our micro context here. And
+[04:26] sometimes I use check marks or it's to affect the look a little bit
+[04:31] further, but they actually get more space. But again, you can use
+[04:35] this type of things, it doesn't have to always be a sentence. Sometimes
+[04:38] I even don't use the exceptions, as I say, especially if the articles
+[04:41] really long, I am doing it because I want to change in the show the
+[04:45] most relevant part from my webpage. If I use a description, sometimes it
+[04:49] doesn't happen. But if I distribute it in this way, it's actually way
+[04:53] much easier to use it in a proper way. In the next lecture, we
+[04:58] will talk about macro, micro context and main and the supplementary
+[05:02] content a little bit more. Thank you.

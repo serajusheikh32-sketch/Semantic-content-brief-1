@@ -1,0 +1,46 @@
+# 13-Lecture 13 - Basic Algorithmic Authorship Instructions (4 Min.)
+
+[00:02] Hello, this is the 13th lecture in the Semantic SEO course and we will talk about some of the
+[00:07] code language that I am actually using. The thing is, I have actually more than 200
+[00:13] algorithmic authorship rules and I usually these use rules inside my content briefs.
+[00:19] And the thing that we basically do is creating our own language model with the human authors.
+[00:25] But to be able to use these language models with the human authors, you will need certain
+[00:29] types of instructions, trainings and also standardization. So to be able to use these
+[00:37] rules, I will suggest you to make a little bit exercise and once we actually start to show
+[00:41] the content briefs and once we start to create a content brief from zero, you will get all these
+[00:47] things in a better way too. And if you look at the codes that I am using, for instance, the FS,
+[00:53] it means featured cinepad, which means you will need to use less than 40 words or 320 character
+[00:59] limit. Actually, it is around 360 character and the word count can be up to actually 50.
+[01:07] But usually I like to keep things optimum. That's why I try to train my authors to answer
+[01:13] things directly under these thresholds in terms of word count and in terms of the character limit.
+[01:19] PAA, it actually means people also ask, but it doesn't mean that that specific question
+[01:27] actually comes from the people also ask part. It is actually for triggering it. Basically,
+[01:33] we try to change the questions that appear in the search engine result page with the answers
+[01:37] that we are writing and the suggestion here or in the instruction or the rule here that tells
+[01:41] that you should give a definitive answer in a single sentence. Basically, you have to be certain
+[01:48] and you have to be direct. There shouldn't be any kinds of needs or the space for the possibility.
+[01:53] The answer should be certain and direct. When it comes to the anchor text, which means that from
+[01:59] that word, we will be linking to a certain type of related article or hashtag or sorry,
+[02:05] hash identifier, which is a subsection of the URL with the jump links. Listing means that we will
+[02:10] use different types of listings. There are instruction lists, there are keyword lists or
+[02:18] comparison lists. Basically, it means that we will be using an HTML list in the ordered
+[02:23] or unordered form. The definitive answer means that we will be giving a long form
+[02:28] mentioning answer. A long form mentioning answer means that we will need to be using all the
+[02:34] qualifiers, signifiers of the entity. While mentioning all the concepts, connections,
+[02:40] we will be explaining everything actually by giving all the definitions as much as possible.
+[02:47] When you look at these specific quotation marks here, it means that actually include this term
+[02:54] by protecting context. Let's say you use chat gbt and there actually we can tell that
+[02:59] include these, these, these words closer to each other while answering this question.
+[03:06] So basically we were doing this over the actually like four or five years with the humans. We were
+[03:12] always telling humans that include this word together, this word with this context, with this
+[03:16] word seconds. And I won't go in so deep because these are just fundamental lectures. But basically
+[03:23] seconds modeling is something that you can use. If you are fine tuning your own language models,
+[03:30] if you are creating your own large language models by using some open source models,
+[03:35] you should always understand that you can actually affect the context by including different
+[03:40] types of words with different types of word seconds. And in the article brief creation
+[03:46] section, we will see it in a better way. We usually have, as I say, over 200 rules,
+[03:52] but these six are just the fundamental basic ones that I start with. And the content briefs,
+[03:57] you will actually see even more, but always understand that you will need to include that
+[04:03] specific term with that specific context by protecting the context by connecting everything
+[04:08] to the heating and heating back to the actually your title tag and title tag will be connected
+[04:13] to your topical map, which is connected to your source context. Thank you.

@@ -1,0 +1,67 @@
+# 44-Lecture 44 - Microsemantics (7 Min.)
+
+[00:01] Hello, this is the 44th lecture of the Semantic SEO course. In this lecture, we will talk about
+[00:05] the micro-semantics together with the supplementary content and the answered formats or the paragraph
+[00:12] formats. As you know, on this section, we always use the paragraph and here we have a paragraph,
+[00:18] here we have another paragraph and another paragraph structured. We could answer all
+[00:23] these questions in different formats, but we should always use the correct format of
+[00:29] the answered on the most relevant webpage so that we can directly signal the search
+[00:35] engines that in our website, the most relevant webpage for this specific query is the one
+[00:43] that has the most comprehensive answer in the correct format. This is a little bit about
+[00:50] passage indexing and the candidate answered passage scoring. If we have five webpages that
+[00:58] answer the specific question or the variations of that specific question and let's assume that
+[01:04] we ask the question of what are the benefits of drinking a gallon of water every day and the
+[01:11] variation sometimes might be like a bottle of or five bottle of or nine cups of. As long as we
+[01:18] have these type of questions, one of them will be actually a representative question, the other ones
+[01:23] will be the variations or the represented ones. In this case, let's assume that we answer
+[01:30] this question or its variations five times in different webpages, but sometimes we answer it
+[01:36] from here, sometimes in this part and sometimes here and let's say sometimes here and sometimes
+[01:42] just in this area. Basically, when the search engine looks at your website, the first thing
+[01:46] that they will try to understand is when this specific question appears in the macro context and
+[01:52] in the main content. If this is the main content area, they will try to understand how many times
+[01:59] it appears in the supplementary content or in the main content and how many times that specific query
+[02:06] context appears in directly in the macro context specification section. If you look at my contextual
+[02:14] search as your case study, you will see the concepts like context sharpening and context
+[02:19] deepening and specifying and we are trying to do that even with the format of the answer.
+[02:24] So basically, if you look at in these areas, only these two closer related pages actually
+[02:31] can be the ones who use the first right format. And then we look at here, as we say, only one of
+[02:38] them actually can target these query networks. So in this case, this one will need to be slightly
+[02:44] different than this one, because here we give the answer a little bit later than here. And in one of
+[02:51] the rules in, let's say, Korai's framework is do not delay the answer and cut the fluff out.
+[02:58] So in this case, actually, we will be using the specifically correct format, whether it is a table,
+[03:03] whether it is a list, whether it is just a main comparison paragraph or whether it is a kinds of
+[03:11] exact definition of answer, the correct format will need to be used in this area. If we have
+[03:17] a search demand for closer related variations of this specific query network, or if we have a
+[03:23] closer related context for other related entities through this one, we can give a slightly
+[03:29] different answer, or we can give a variation of this answer in this area too. Now still,
+[03:36] it won't have the direct correct format. You can even see these type of things inside
+[03:43] calculation websites, insurance websites, or any kinds of finance websites too. If I ask you what
+[03:49] are the types of mortgages, let's say, you will need to give different types of answers according
+[03:57] to the title of the web page. If I directly talk about the mortgages, you can even give
+[04:03] 10 different types. But if I am using actually a web page for explaining the statistics, in this
+[04:10] case, you don't need to give all the types. You can just give the main types because the main
+[04:14] context there, micro context there is not the mortgage types, it's the mortgage statistics.
+[04:20] According to that, you will need to filter certain aspects in your answers. For instance,
+[04:26] all these can be actually the paragraphs. When it comes to these two, these can be a list table
+[04:32] or different types of other paragraph formats that we try to increase our relevance further.
+[04:38] This can be a mix for all of them, but we don't have to give all of the answers in this area too.
+[04:46] Another thing is that the purpose of this approach is giving the correct and the most
+[04:50] comprehensive, accurate, and the richest answers in the correct web page. Because once we have a
+[04:56] query like this, let's assume this is the query, the thing that the search engine will try to do is
+[05:02] calculating a distance, a relevance from all these pages to this specific query. And whichever has the
+[05:09] highest relevance, they will assume that that answer will need to be ranked in this area.
+[05:15] If you are getting featured snippet-like answers from the correct web page, that
+[05:21] carries this query context, in the macro context it is good. But imagine that the macro context here
+[05:27] is entirely different and you are giving the best answer in this area, which means that you won't
+[05:33] be able to rank properly. That's why here we use paragraph, but when we look at or when we go
+[05:39] through this specific content brief, you will see that we will be using different type of
+[05:45] paragraph format or more details or properly structured content. So in our content brief,
+[05:54] usually we have two types of content actually. One of them is of course the structured language
+[06:01] content, the other one is prose type language content. In the Google patterns you can directly
+[06:06] see actually two types of score, structured language score and the prose type language score.
+[06:12] Usually if you are able to get higher scores for both of them from the correct web page,
+[06:17] you will be able to rank higher. But as I say, I won't dive into the theories that much. Basically
+[06:23] that's why I have used paragraphs in these areas. So in the future lecture, we will look at the
+[06:29] other content briefs and then we will start to check the articles and we will compare articles
+[06:35] to the content briefs together to see how we actually put these things into the ranking web
+[06:41] pages and the websites. Thank you.

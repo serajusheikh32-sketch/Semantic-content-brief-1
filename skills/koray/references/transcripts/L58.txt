@@ -1,0 +1,68 @@
+# 58-Lecture 58 - Using Multiple Content Format in a Single Web Document (6 Min.)
+
+[00:01] Hello, this is the 58th lecture of the Semantic SEO course. In this lecture, we will examine
+[00:05] the contextual vector that we have created in this area a bit further and we will also
+[00:10] continue to check some of the anchor text together. So, once we actually calculate our specific
+[00:15] macro context, then we continue to follow the same order as it happened before too. We
+[00:20] ask a what question directly. If we don't directly create a specific type of methodological
+[00:28] plural question with this specific interrogative term what, then we don't need to use actual
+[00:34] predicates or the instructions or the verbs in the first words of the specific incremental
+[00:41] order reading list. In other words, if we ask a question with the what and if there
+[00:45] is a plural term inside the question and if that question actually doesn't require us
+[00:52] to explain something methodological in this case or if it doesn't ask for a certain
+[00:57] type of effect or the cause or the result. In this case actually we go with the nouns.
+[01:02] The reason that we also go with this specific type of nouns is that increasing the weight
+[01:07] of all these specific terms like hot water or body detoxification, blood circulation, weight
+[01:13] loss or drinking hot water or one more time drinking hot water or some other sections
+[01:20] as well. So, when you look at the specific competitor, one of the specific competitors
+[01:27] in this area, you will realize that some of these concepts directly appear in their
+[01:31] heating vector which means that if I go first with the predicates, I will be actually decreasing
+[01:36] the weight of these specific terms inside or during the relevance calculation. To be
+[01:42] able to increase it further, we try to use these specific concepts a little bit earlier
+[01:47] in our headings too and according to that we configure entire article as well. When
+[01:52] we look at our macro context, this is the most important and the first section and
+[01:56] when we deepen it further, then we ask the misunderstandings about the hot water before
+[02:01] going further to the risks. This is also inside our queries. It doesn't appear in this area
+[02:06] because it's a really long word and it's not directly the antonym of the benefits and
+[02:13] it is a kind of synonym at the signifier for the health risks or the side effects or the
+[02:19] possible harms. And when it comes to the misunderstanding here, first we actually continue
+[02:24] to give the benefits and mention some of the risks and also fix some of the, let's say,
+[02:30] wrong answers. Then we go for the risks directly and here we start actually another section
+[02:38] and we ask a certain type of, let's say, a certain type of risk-related question because
+[02:44] the miscarriage is related to the pregnancy and this specific question that we want to
+[02:50] rank higher. How much water should I drink during a day? Which is the question that we
+[02:55] are trying to actually target mainly and we try to use other similar questions to that.
+[03:01] So one of the similar question variation to that is including also during pregnancy. The
+[03:08] most relevant thing to do that is miscarriage. That's why we are adding this question here.
+[03:13] It also directly appears inside the queries and it is also relevant to the misunderstanding. So we
+[03:18] are creating a question here which is connected to some sections in our topical map that we want
+[03:23] to actually create for each. And at the same time, it is relevant to another query network or sub
+[03:30] query network that we already represented in our contextual vector as well. And it directly
+[03:37] appears under actually the health risks. When we go to here, we ask the ideal temperature
+[03:43] to drink water which is slightly different than the previous area. So this is the contextual border
+[03:51] between the macro and the micro context inside our article. Then we ask what is the temperature
+[03:58] of hot drinking water? Which is a methodological definitional question because when we tell the
+[04:03] drinking hot water, you should understand that it changes from person to person. After what
+[04:09] percentage or after what degree Celsius or Fahrenheit it's hot. To me, it might not be hot.
+[04:15] To you, it might be hot. And the same thing also happens with the cold water too. So how we will
+[04:19] define it? In this case, we try to give a relative scale for every demography because based on the
+[04:26] specific scientific researchers or based on preferences, it might be changing. And that's
+[04:31] why we will need to define it. And this definition will be actually qualifying the
+[04:36] answer that we give in this area one more time. Then we actually start to create our
+[04:43] micro context area with the supplementary content. In this area, we ask the question,
+[04:47] what can you mix with hot water to make it more beneficial? So in this case here, as you see,
+[04:54] we didn't write a specific number. We wanted to include a certain type of number. And we just
+[04:59] said actually X, which means that according to the last state of the article, while we are
+[05:03] creating all these content briefs, according to that the numeric value here, it can change.
+[05:09] And at the same time here, we mentioned the verse garlic, lemon, and the honey, which reflects the
+[05:14] lemon water at the same time. Whenever we use a specific phrase seconds, and the topical terms
+[05:20] or topical entries side to wide, we are creating actually more relevance side to wide to the
+[05:26] specific topic. And here we talk about the benefits of the lemon water as you see word
+[05:30] beneficial one more time it is appearing together with the benefits. If you're able to be an authority
+[05:37] or let's say if you're able to provide the best possible answers for the benefits of lemon water,
+[05:41] honey water, garlic water, and also the hot water and also the hot lemon water or cold
+[05:46] lemon water, then actually you can rank for the benefits of drinking water. And if you rank for
+[05:51] that specifically most important attribute, then we will be able to rank for the rest. And if
+[05:56] you're able to outrank the helpline and others for certain amount of time, we will be able to
+[06:00] increase our rankings during the rankings and the further updates as well. It's the purpose here.
+[06:06] We will continue from the supplemental content in the next lecture. Thank you.

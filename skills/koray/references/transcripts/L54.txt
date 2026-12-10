@@ -1,0 +1,57 @@
+# 54-Lecture 54 - Using Boolean Questions in Queries (5 Min.)
+
+[00:01] Hello, this is the 54th lecture of the Semantic SEO course. In this lecture we will try to understand
+[00:06] another content brief with the same principles. And in this time we will also talk about slightly
+[00:12] the query to notes. And if we look at the structure that we are taking from the queries, this time,
+[00:19] one more time, we will actually see that the health line is here. Then again, medical
+[00:22] news today is here too. This is the website that we are trying to outrank overall. And
+[00:27] is the webpage that we are trying to outrank for this specific contextual domain. And when
+[00:33] we look at the contextual vector that we have created one more time, actually we have an
+[00:38] explicit question query, which means that we will be focusing on the specific question.
+[00:43] And once we ask a bullion question like, is drinking cold water bad for you? Then we
+[00:48] actually also add certain types of context terms like risks and the benefits. In this
+[00:56] case, the risks and the benefits, they will be multiplied while this specific micro context
+[01:01] has been processed. The terms like risks and the terms like benefits, they will be actually
+[01:07] processed together with the drinking cold water. So we have seen drinking water, benefits
+[01:13] of drinking water, drinking too much water. And right now we are focusing on drinking cold
+[01:19] water. So this is the most important noun directly inside our micro context. And these
+[01:26] risks and the benefits, they are actually multiplied and used together with this specific
+[01:32] context. And the explicit question query is for especially increasing our overall relevance.
+[01:39] There is one thing that won't change in information retrieval and it is directly increasing
+[01:46] the coverage or increasing the similarity between document vocabulary and the query
+[01:52] vocabulary. Whenever one of these things appear in one of these areas, it will be increasing
+[01:57] our overall relevance. But of course, things are not just like putting these things out
+[02:02] of these areas is actually it requires understanding all these contextual search principles as well.
+[02:10] So one more time, we will be using the specific sections in this area. For instance,
+[02:14] we have words like ice water, which is also relevant to our source context, because we
+[02:19] are not an ice water brand here, but it is Arctic water brand at the same time. And when
+[02:25] we look at to do this part, to do our contextual vector, we ask the Boolean question, we add
+[02:31] the context terms, and we know that it will be multiplied together with the specific main
+[02:37] entity that we are using and the predicate here. And then here we ask the risks one
+[02:42] more time. Risks and disadvantages. We tell this time we are using a conjunctive word here
+[02:49] to be able to target both of the sections, and which body parts can be affected by the cold
+[02:54] water? And why do my teeth hurt when I drink cold water? And in this case, you will realize that
+[03:00] there is h3 and h4 here. The same reason here is actually creating different types of
+[03:06] subsections inside our article one more time. And while doing that, the teeth is part of the body.
+[03:13] That's why it is coming after that, actually. Then we ask the benefits. And as you see, it is
+[03:19] reflected here too. First the risks, then the benefits. First the risks, then the benefits.
+[03:24] Then we ask a Boolean question, another Boolean question. If you have a Boolean question in your
+[03:29] macro context, using actually its similar variations inside your contextual hierarchy,
+[03:34] it will be helping you further. And then who should drink cold water? And should pets
+[03:40] drink cold water? How much cold water should you drink in a day? Which is again similar to
+[03:47] the question that we have seen before. As you remember, even from the root of the Semant
+[03:53] Content Network, we were linking a highly similar question like this. And it is directly
+[03:58] here too. How much water should I drink a day? One more time we are using a highly similar
+[04:03] question with a slight variation. This was what happened in the previous section too.
+[04:09] And at the bottom, we are using an antonym, hot water. In this case, we are telling the vore,
+[04:15] but we are using the hot water in this area. And here we are using a comparison. And from there,
+[04:21] we are linking somewhere else. In the future, we will see these comparative articles and the
+[04:26] versus and or, or like terms inside the queries, and how they actually help search engines to
+[04:35] create different indices. But this time, as you realize here too, we created a contextual
+[04:42] vector based on the queries that we have seen in this area. Again, there are two columns,
+[04:46] one is for being classified together and outranking it overall. And I look at this
+[04:52] part especially, we try to keep it short as much as possible. Because usually in the Boolean
+[04:59] questions, our purpose is just answering the question with a high level of certainty.
+[05:05] And from there, we will try to connect it to some other parts. In the next lecture,
+[05:10] we will look at the article methodology and anchor tags that we have used for this specific
+[05:15] article. Thank you.

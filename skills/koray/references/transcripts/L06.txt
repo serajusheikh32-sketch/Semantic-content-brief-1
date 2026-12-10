@@ -1,0 +1,62 @@
+# 06-Lecture 6 - Processed and Raw Topical Maps (Macro - Micro Contexts) (6 Min.)
+
+[00:01] Hello, this is the sixth lecture of the Semantic SEO course and we will talk about the title tag.
+[00:06] The title tags are the processed version of the raw topical map. Basically in the raw topical
+[00:11] map we just write entity and attribute or entity attribute pairs like Germany religion,
+[00:15] German acclimate, German politics or Germany cinema. But when it comes to the title tag
+[00:20] we start to verbalize them. And to be able to verbalize these raw nodes you will need
+[00:27] to understand one thing. You have to have always one macro context of your web page.
+[00:36] Every web page should have only one focus, one main focus. Do not go for other things.
+[00:43] For create only one web page but only one. For that specific context, that specific entity
+[00:50] and attribute pair. Do not try to dilute it that much. And after you're reflecting
+[00:55] your actual macro context on that web page, always you should understand that.
+[01:00] That specific web page also will have a micro context section. Inside the micro context you
+[01:05] will need to talk about slightly from different things. And these different things will need
+[01:10] to be able to connect to your source context and your central entity and your central search
+[01:17] intent at the same time. And that's why I believe chat GBT is useful because semantics
+[01:22] they require really good amount of linguistic capabilities and really good amount of critical
+[01:29] thinking in a creative way. But when it comes to chat GBT, since it is already a large language
+[01:33] model, according to your configurations and instructions and commands or the prompts, it
+[01:38] is able to give you a kind of understanding. So it might be easier for you to think in
+[01:42] that way, especially at the beginning. And when it comes to the here, the title tags,
+[01:48] we have different types of title tag writing methodologies. One of them is using a conjunctive
+[01:54] word like and. And usually if you use the word and inside the title tags, it means that
+[02:00] we are actually using a conditional synonym phrase costs and conditions of living in Germany.
+[02:07] As I say, always we actually change the meaning of the words inside the search language.
+[02:12] So the cost and the conditions, these things are different in dictionary, but here they
+[02:16] mean the same thing. As you see, my topical map actually tells that life in Germany, but
+[02:21] I be made it living in Germany, but life appears inside our URL. And we will talk about this
+[02:27] section inside information tree construction. Another section example here, religion and
+[02:32] beliefs structure, the religion and belief, we use these things actually here as substitute
+[02:37] terms to each other. And we talk about climate and fauna, politics and political, politics,
+[02:45] political, Germany, German, and geographic or topographic, let's say, and crime rate
+[02:52] and safe cities. Here, for instance, we slightly expand our context just a little bit, because
+[03:00] in our topical map, we won't be writing every city in Germany, but to be able to include
+[03:05] all these entities with a specific type of context, we add this here because crime rate
+[03:11] is relevant to the word safe. Now we add cities, which is relevant to Germany, and
+[03:15] we can actually rank all the states in Germany there. Then for the most important ones, actually,
+[03:21] we can connect it back to the visa section for living or for taking education or whatever
+[03:25] your visa type is. So if you need to include certain types of entities in your semantic
+[03:31] content network, you can use these type of opportunities as well. And here we have
+[03:36] a different model. For instance, here we have entity attribute pairs. This is the entity
+[03:43] set. If you use a plural word with a noun, like singers, it already reflects a set. There
+[03:50] are many different types of individual instances under this group. And here we have their
+[03:55] attributes like their works and awards. Same happened here too, like writers, their works
+[04:03] and German literature. This is a mixed version because here we write entity, this is attribute,
+[04:10] and this is a conjugative word. Then we write another highly relevant specific unnamed entity,
+[04:17] literature and writers. They are connected to each other. And when it comes to this
+[04:22] part, it's a little bit different. Here we have a class, German celebrities. Then
+[04:28] we have individual samples, poets, authors, actors, and musicians. So in this section
+[04:34] actually we can tell this is hypernym and these are the hyponyms. If you check the lexical
+[04:39] relations section, I believe you will be able to understand it in a better way. One more
+[04:44] thing that you should understand in your title tags is that search engines can actually
+[04:48] directly aggregate all the terms inside your title tags. They can check what words appear
+[04:55] most inside the titles to understand your overall topicality. That's why when it comes
+[05:00] to the course section, we repeat some certain types of words. And these are sometimes just
+[05:06] visa, application, fee, documents, or let's say requirements, entry, tourist, or apply,
+[05:15] which is a different limitization of the application, or getting and some other types
+[05:21] of contextual terms, we try to include these areas. And usually topical entries, they reflect
+[05:28] the overall topicality. The contextual terms, they usually reflect in what way we actually
+[05:34] process that specific entity inside our documents. In the next lecture, we will talk about this
+[05:40] part, the information tree, but we will repeat or expand a few sections from here
+[05:45] so it will be more clear. See you in the next lecture.

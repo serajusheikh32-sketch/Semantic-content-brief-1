@@ -1,0 +1,50 @@
+# 39-Lecture 39 - Contextual Structure Analysis and Flow (6 Min.)
+
+[00:01] Hello, this is the 39th lecture of the Semantic SEO course and in this lecture we will talk about this column, the article methodology.
+[00:08] So usually I use the names that can be understood by the authors in an easy way.
+[00:13] That's why I tell them that we are writing an article for these headings and this is the methodology that we will be following.
+[00:19] But usually the name of this section is actually the contextual structure.
+[00:24] Basically with every prompt that we are giving to the authors, we determine a contextual flow and a contextual direction.
+[00:34] And at the same time we use certain types of context terms, we use preceding questions, we state the format of the content, tonality of the content,
+[00:45] the entities that will be connected to the other entities in a certain way.
+[00:49] And we even actually determine the sentence structures or certain types of, let's say, phrase taxonomies or the phrase seccances.
+[01:00] So you can tell me that this is pretty similar what you are trying to do with the chat gbt.
+[01:05] The thing is that I was doing the same with the human authors over five years.
+[01:11] And that's why I am able to create actually like 500 piece of content or 1000 piece of content with the trained authors.
+[01:19] Because we always use certain types of sentence structures, certain types of methodologies for certain types of headings, questions or the queries.
+[01:28] In my semantic content network case study, there were two websites and they were both pilot projects.
+[01:35] I started them in the same day, I ended them in the same day.
+[01:38] Even one of them actually touched to the one million clicks per month.
+[01:42] And they didn't, one of them was brand new and for both of them I didn't use things at all.
+[01:47] And then you'll know that how many other case studies we published in older languages and industries.
+[01:53] My main point here is that I always use these methodologies.
+[01:57] So right now, probably you are thinking of how about we are actually using all these words, all these methodologies in chat gbt or something like that.
+[02:07] So entire section here that I am using is around actually 500 words.
+[02:12] Now the thing is that chat gbt, they won't be getting these type of prompts and they will be actually distracting the word seconds and the perplexity and the birth stress, it won't be good enough too.
+[02:22] And since it will always be using actually certain types of definitions for certain types of the context transitions, it will be easier for algorithms to catch it.
+[02:33] But if you can just insert certain types of word seconds and the context by yourself, just actually managing machine with the micro semantics, then you can actually achieve.
+[02:45] Anyway, if you continue with the manual methodology here, basically with certain types of rules, we are actually just making human authors and the experts write in a certain way.
+[02:57] And that's why we were able to generate so much content so quickly and for a cheaper cost.
+[03:03] Of course, this project is a little bit exceptional because here instead of as you remember vastness, depth and momentum, they couldn't go vast and our momentum was good for just a certain amount of time.
+[03:16] And that's why we needed to go really, really deep and deeper.
+[03:20] And for these type of situations, we usually use real experts.
+[03:24] So when you look at the article methodology that I am using in this area, the first thing that I am actually giving is definition of drinking water definitions.
+[03:33] If I published one of my books, the first book that I will be publishing, it will be explaining this why definitions are so important.
+[03:42] And the definition or definitions, they're actually coming from the correct manual in Google and he's a computer scientist.
+[03:52] Basically, he is the founder of the Google dictionary.
+[03:54] And basically, he clearly states that in his patterns, if you change a single verse definition in the perception of Google, it means that all the semantic distances and all the answers, all the generated questions, all the relevancy cores, they all will be changing.
+[04:10] And this is what is happening during the core algorithm updates.
+[04:14] They are calculating all the definitions, angles, contacts for certain types of word groups and they actually launch it one more time.
+[04:21] And that's why usually I try to focus on semantics for the last years.
+[04:26] So I know that this is a long introduction for the article methodology.
+[04:29] I am doing it because this is the most important part.
+[04:32] And in the future, we will be writing like 5,000 or 6,000 of words just for the prompts or we can even create AI systems just for creation of the prompts.
+[04:42] But as I say, in comparative ranking, the real winner always will be coming from the person who understands these things in a deep way.
+[04:51] If you are able to optimize things for the micro semantics, you will always have higher relevance and responsiveness.
+[04:58] And in this case, I can tell these three columns are for macro semantics.
+[05:03] We create our macro semantics with the contextual hierarchy and also a vector.
+[05:09] And then we create contextual bridges.
+[05:11] But all these things are macro semantics.
+[05:13] Whatever happens in this area, these are micro semantics, especially teeny tiny details, word proximities, word co-occurrences or word seconds and the discourse integration or the semantic role labels.
+[05:28] All these things will be determining who is ranking and who is not.
+[05:32] See you in the next lecture.

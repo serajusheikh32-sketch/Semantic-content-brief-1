@@ -1,0 +1,39 @@
+# 53-Lecture 53 - Matching and Signalling Anchor Text Terms (4 Min.)
+
+[00:01] Hello, this is the 53rd lecture of the Semantic SEO course. In this lecture we will examine the
+[00:05] supplementary content and the micro context that we have here. As you all will remember this was the
+[00:10] transition point by using the lexicosemantics from human body to animal bodies. In this area we
+[00:17] actually started to use the cell names because this is the entire route for the supplementary content
+[00:22] and then we unite and they group everything under this group or question. Bullion question comes
+[00:28] after this specific more unique question as well and we also determine or we try to signify that
+[00:36] losing weight and as an effect and the result of the drinking water it is a benefit and in this
+[00:42] case we use the word benefit directly here too. Most of the time inside my internal links I use
+[00:48] a specific anchor text also inside my headings. This is not the situation all the time. Sometimes
+[00:55] I signal them for instance weight loss or loss or loss etc. This is a result and the benefit of
+[01:04] drinking water. Now in this case the drinking water is not directly a type of water. In this
+[01:11] case actually we use the anchor text but the entity is here this is predicate. So this is
+[01:17] not the type of water but this is directly the predicate in this area because we are using the
+[01:23] process then we are giving a result and this result is actually a sub part of the bigger group
+[01:31] which is the benefits and then we link to the bigger group which is the benefits in the form
+[01:37] of predicate. We are directly doing it actually in this area too because it helps us to state it
+[01:43] even further like the body functions and the body functions already appears directly inside our
+[01:49] the root of the semantic content network as well. So there is something that we call answer terms.
+[01:56] The answer terms are the terms that appear for answering certain types of questions and let's
+[02:00] say we have just three web pages that mention the word actually body functions in our website.
+[02:09] Whenever we use the term body functions there are actually two or three things that we are
+[02:13] using. One is defining it and another thing is connecting it to the let's say water and the third
+[02:20] thing that actually we are doing is connecting it to the benefit or a result or let's say the harm
+[02:29] the risk or any other related thing to the drinking water and whenever we do this actually
+[02:36] the first time that we mentioned the specific functions of the body it was inside our root
+[02:41] and inside the general summary. For the rest usually it appears in the middle or at the end
+[02:46] because whenever we use it we directly signal it at the bottom part as well. While creating
+[02:53] your content briefs you will need to create these type of answer terms and you will need to always
+[02:59] signal this specific section that you want to connect it to back. So in this part I will show
+[03:05] a few concepts that or a few columns that I actually hidden before. In this case you will
+[03:11] see that unique information gain score and preceding questions are here and here I have the annotation
+[03:17] text. Annotation text is the text that appears around the anchor text. For now I am hiding them
+[03:23] and to be honest there are two and two more column types like this but it's rare that I am
+[03:27] using all of them because it requires too much training after a point but most of the time
+[03:33] these things will be good enough. These are just fundamentals inside the chorus framework
+[03:39] and with that said we will see a few more briefs together
+[03:43] to process then we will look at the articles together. Thank you!

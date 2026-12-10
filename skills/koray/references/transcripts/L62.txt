@@ -1,0 +1,66 @@
+# 62-Lecture 62 - Reading Query Networks (6 Min.)
+
+[00:01] Hello, this is the 62nd lecture of the Semantic SEO course. In this lecture we will focus on
+[00:06] one of the attributes for the voter which is pH. We focus on the pH attribute of the voter
+[00:12] because it is one of the root attributes because technically anything on this planet or universe
+[00:16] they all have the pH value. But when it comes to understanding the voter type and benefits
+[00:21] of voter or the quality of the voter, pH is one of the root attributes that help us to
+[00:27] derive more or further attributes and also change the definition of other attributes at
+[00:33] the same time. One more time, as you see here we have Healthline which is a website that
+[00:37] we are trying to get classified together. And here we have the specific webpage that
+[00:41] we are targeting in the context of pH of the voter which is a contextual domain. And
+[00:46] when we look at this specific section I need to tell one more thing. If you want to choose
+[00:51] a target webpage for creating your own contextual vectors, structure, connections and hierarchy,
+[00:57] be careful that the webpage that you have chosen as an example doesn't rank just because
+[01:02] of the page rank. If you choose a webpage that ranks highly due to the exegenious factors,
+[01:08] it means that actually you are taking the example or less the wrong example. But if
+[01:14] you have chosen a webpage that ranks due to their overall proven topical authority through
+[01:19] the years and historical data and extraordinary information on these pages, it will be very
+[01:26] much more beneficial. In the context of the seconds modeling as we have mentioned before,
+[01:31] one more time we try to focus on a specific type of contextual vector together with different
+[01:38] types of seconds models which means that pH of Arctic water, pH of luxury water, pH meter for
+[01:45] water or pH of alkaline water, acidic water or water quality and water brands and price
+[01:53] effect of pH, health effects of pH in the context of water and high pH, low pH, medium pH, pH measurement.
+[02:02] We will be focusing on all of these things. Even inside the queries you will realize that we
+[02:08] directly have a certain type of water type then we focus on the pH of that. And we also have
+[02:14] certain measurement words like high or the low. Even if you don't see the low directly,
+[02:18] if you see the high always you will be using lexical semantics or lexical semantics
+[02:22] there directly to connect it to the specific section as well. And in this area if you look
+[02:29] at to the bottom parts you will realize that the words like acidic or basic type of concepts
+[02:35] will be used. Certain types of brands will be appearing or different types of the water
+[02:41] sources or drinking water sources like geysers, they will be appearing in this area. If you
+[02:46] see the crystal geyser which means that it is a water source and since it is a water source,
+[02:52] it is an entity class which means you will need to get other examples even if they don't
+[02:56] exist in this area directly. And fissure water, pH level or pure water, pH level or other
+[03:03] types of aspects appear in this area. In the context of image designing or unique image
+[03:09] designing this specific content brief was also a really good opportunity for us to demonstrate
+[03:15] some certain principles and the methodologies and we will be having it as well. So basically
+[03:21] the what to know about the pH of drinking water. This is the first specific macro context
+[03:27] that we have chosen because even if this specific question format explicitly even if
+[03:32] it doesn't appear in this area, effects of the pH or measurement of the pH and definition
+[03:39] of the pH and different types of the water based on the sources of water or let's say
+[03:45] filtration methodology of the water they all appear in the queries. In this case since
+[03:49] we can't focus on only one of these things like sources or brands or also benefits of
+[03:56] the risks, we ask a general question and once we ask this general question we start to start
+[04:03] our specific contextual vector from the definition. As you see here we have a specific phrase
+[04:08] here just the pH then the pH level even the water doesn't appear in this area but
+[04:14] as I say these are represented queries once with the seconds modeling you actually interpret
+[04:20] these queries you will realize that after the pH the most probable word seconds will
+[04:26] be including actually the water directly there as well. This way we ask the specific question
+[04:32] what is pH. Macro context has both of them but the second section which is our main
+[04:38] content and main content beginning part it directly asks the pH then it asks importance
+[04:45] of pH for drinking water which means that we are connecting pH to the drinking water
+[04:50] after defining it in a really good way because we realize that once we search for this
+[04:54] specific contextual vector we realize beyond water even it's expansion or invention or
+[05:01] further other context they directly appear in the specific search even if they don't
+[05:06] appear they signal the possible other contextual information as well. That's why calculation,
+[05:13] measurement, history or definition or invention they will be also appearing in this part and
+[05:20] one more time is realized we don't link directly from these specific parts and again one more
+[05:26] important thing here is you realize that we use or we see the color red which means
+[05:31] that most of these things are added to the our topical map while creating this specific
+[05:36] content brief but these briefs are not created yet entirely or completely that's why they are
+[05:42] marked as actually red. So in the next lecture we will examine our contextual vector and
+[05:52] hierarchy and structure together with our anchor text and we will be creating again one more
+[05:57] time these main and supplementary content distinction together with the contextual borders
+[06:02] that we have chosen and from there by talking about a little bit further the second modeling
+[06:06] we will be starting to examine the articles. Thank you.

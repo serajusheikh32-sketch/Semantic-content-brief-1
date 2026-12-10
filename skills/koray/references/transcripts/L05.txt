@@ -1,0 +1,81 @@
+# 05-Lecture 5 - Central Entity, Central Search Intent, and Site-wide Ngrams (5 Min.)
+
+[00:01] Hello! In this lecture we will just repeat the anatomy of the topical maps one more time.
+[00:06] We have actually five concepts here and one of them is central entity, which will be appearing in all of the articles and site-wide.
+[00:14] The other one is central search intent. Again, it will be appearing in all of the website.
+[00:18] And these two will be creating site-wide n-grams and site-wide phrases.
+[00:24] These consistent phrases and the consistent topicality will be actually helping search engines to understand what is the main topic of this specific website.
+[00:31] In the future lectures we will see other methods to reflect the main topic of the website for higher rankings as well.
+[00:38] We also learned that not everything in a topical map has to be really quality. There is something that I call as the quality notes.
+[00:45] These quality notes, they should appear in your homepage and they will be providing actual search engines.
+[00:50] A better, a better impression because when they see the really quality articles in a closer way to your homepage,
+[00:58] they will try to go deeper for further crawling and usually we give these quality articles at the beginning
+[01:04] and usually they are from your core section of topical map.
+[01:07] Outer section of topical map, it is mainly for actually more historical data and more topical relevance.
+[01:12] And it is actually, it doesn't come from your source context but it's coming from your actual central entity
+[01:18] and a part of the central search intent. The core section of the topical map directly for monetization,
+[01:23] it directly actually comes from your source context and also the central search entity unification.
+[01:30] Here we also have a few, let's say a simple example. In the future we see more.
+[01:35] If your source context is selling diet programs, the central entity is wellness.
+[01:39] The central search intent will be personal development, lifestyle and improvement.
+[01:43] You will need to actually augment the context as much as you can do.
+[01:47] If you talk about YouTube SEO, for instance, in your website, YouTube SEO will be connected to the other types of SEOs
+[01:53] and other types of video portals, video creation, video editing and YouTube channel management and ranking on YouTube.
+[01:59] But if you talk about actually making money online, in this case actually it will be about business management, entrepreneurship, online entrepreneurship.
+[02:07] Making money online plus YouTube channel ownership will be part of this process too but you won't go that much deep this time.
+[02:15] And you will need to mention YouTube together with other types of alternate entities from the same type.
+[02:20] It might be Amazon, it might be Vimeo, it might be something else like TikTok,
+[02:25] or it might be influence remarketing which can be connected to other things.
+[02:29] And if you look at the connections here too, you will realize that the outer section of the topical map,
+[02:35] actually, yes, it is for the attributes of the central entity.
+[02:40] But here we have religion, climate, politics, geography, crime rate.
+[02:43] But how we can connect these things to the visa?
+[02:45] For instance, here we have language schools, which is a little bit in the middle ground.
+[02:51] Language schools will be connected to actual language learning visa or language visa.
+[02:56] And when it comes to the language, it will be connected to actually German culture.
+[03:02] And German culture will be connected to the actual culture visa one more time.
+[03:06] Then we also have the politics climate or the religion or singers and literature.
+[03:11] And singers, literature and the religion, these are already under the culture.
+[03:15] At the same time, architecture is there too.
+[03:18] When it comes to the job seeking or job working, immigration or living in Germany,
+[03:23] these things will be connected to German economy, blue cards,
+[03:27] and at the same time crime rate and life in Germany.
+[03:31] The most important section of the outer topical map
+[03:35] will be coming from the most important attribute.
+[03:38] I call this actual attribute and the context hierarchy.
+[03:41] And you will need to put the most important attribute to the top
+[03:44] so that you can actually create a higher relevance.
+[03:47] And here I will need to mention the sub-site retrieval and topic distillation,
+[03:51] but I will keep it practical.
+[03:53] So since we will be seeing some other examples too,
+[03:56] you will get the idea better from different projects as well.
+[04:00] So all these outer section will be connected to the core
+[04:04] and these things also will be connected to each other
+[04:07] because according to the visa type,
+[04:09] our visa purpose and the things that we should be knowing,
+[04:12] they will be changing as well.
+[04:14] Drinks and cuisine will be about traveling.
+[04:16] The flag again will be about politics, culture, and history at the same time.
+[04:20] History will be connected to culture one more time.
+[04:23] And another important thing here is the population,
+[04:25] which will be connected to the culture and also demographics.
+[04:29] And language.
+[04:31] For instance, when we look at the language,
+[04:33] we will talk about official languages of Germany,
+[04:35] which is under politics.
+[04:36] And we'll talk about the spoken languages in Germany,
+[04:39] which is about culture.
+[04:41] Then we will talk about actual demographics in the Germany,
+[04:44] which will be connected to history and flag.
+[04:46] Then all these things together will be connected
+[04:48] to actually these specific parts as well,
+[04:50] together with the language courses,
+[04:52] language schools, and language school visa as well.
+[04:55] According to the most important visa type,
+[04:57] you will need to change the order of these things
+[04:59] so that you can increase and consolidate
+[05:01] or shape overall semantic content network
+[05:04] to create a better relevance for certain type of targeted sections.
+[05:07] In the next lecture, we will talk about title tags
+[05:10] and what kinds of metals we have used there.
+[05:12] Thank you.

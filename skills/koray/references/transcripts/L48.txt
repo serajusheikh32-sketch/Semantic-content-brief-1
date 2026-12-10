@@ -1,0 +1,59 @@
+# 48-Lecture 48 - Knowledge-base Construction within Definitions (5 Min.)
+
+[00:01] Hello, this is the 48th lecture of the Semantic SEO course. In this lecture, we will look at
+[00:05] the contextual structure that we have created and we will try to understand how these things
+[00:11] are actually aligning together from this column to this column or to this one or to this one.
+[00:17] So when we look at this area, you will realize that there are some commonalities or similarities
+[00:22] like definition of drinking water and here definition of the water intoxication, which
+[00:28] means that actually the first word that we will be using in this article will be actually
+[00:32] water intoxication. And we will start with a kind of definitional sentence there. Then
+[00:37] we will be having this main symptom, main reason and the main effect. If you look at
+[00:42] here too, it will be similar. Main benefit, main benefit at physically, psychologically
+[00:47] and we go deeper for a certain context, non-nutritional value, as I know, technically zero, is function
+[00:54] for the body and how many percent of the human body is water. And we look at here too,
+[01:00] after symptom reason effect, then we go to the water intake calculation method. I believe
+[01:06] you remember that it is directly inside these anchor tags and it's directly inside our heating
+[01:11] vectors. Then how a person can miscalculate the daily water intake. So is it possible
+[01:17] and what are the common mistakes for doing that? So basically, we actually focus on
+[01:21] daily water intake and after what percentage or after what amount, it is too much water
+[01:28] because the definition of water intoxication, it is coming from the water amount that you
+[01:33] are consuming a day. So these connections are important because if you are able to heat
+[01:38] to the water intake and the water intake calculation in a proper way, you will be able
+[01:43] to drink higher for benefits of drinking water. And at the same time, how much water should
+[01:48] you drink a day section as well, which is this section and helpline ranking there at
+[01:54] the moment. So that's why we are trying to take the surrounding context around that
+[01:59] specific query especially. And as I already told, our macro context and our H1 is highly
+[02:06] similar to the query in this area too. And main events that can cause water intoxication.
+[02:13] And in this area, you'd see that these events, sports events and military training.
+[02:18] So basically, we are creating a kinds of connection from the supplementary content to the macro
+[02:23] context introduction. Mention the main treatment methodology. It is at the end and it is at
+[02:28] the end. As you realize, we start with the definition of the macro context and the main
+[02:33] entity. Then we go to the main sections, which means the main attributes or the main
+[02:38] samples of these attributes we are giving. Then we go to our in-link or internal link
+[02:44] justification, especially with the relevance bridges. Then anything that you see here,
+[02:50] it is ordered in our contextual vector already. In the previous lectures, we actually talk
+[02:55] about the supplementary content, but also we talk about the order in order of the terms
+[03:04] or the context terms and the context signifiers in our H1 and how we actually distribute these
+[03:10] things also inside our contextual structure too. So the order of these things and order of these
+[03:16] areas is not a kinds of coincidence. They are aligning together with each other. Nothing is
+[03:21] random. And as I said before, the general summary, extractive summary and obstructive summary that
+[03:26] we are creating, it is for creating a webpage site contextual consolidation and it is for
+[03:32] actually connecting even the last heading to the beginning area. One of the biggest mistakes that
+[03:38] SEOs actually do is that they are writing their titles directly for the queries that they are
+[03:43] trying to actually rank for, but they don't stick with it for entire webpage. Even if they do it,
+[03:49] they do it so much. And the term saturation, it's a concept that maybe we will explain later,
+[03:57] but after a point, it doesn't matter how many times that word appears there. There is a term
+[04:01] saturation and length normalization concept in information retrieval. But basically, if you
+[04:07] use the correct grammar structure, if you always give a unique and valuable information and if you
+[04:12] don't repeat things just for repeating purposes, if you don't write gibberish basically, all these
+[04:17] things will be used also for relevance calculation and the richness of the content in terms of
+[04:21] information or information density, which is another concept from one of my case studies.
+[04:28] But main context here or the main take in this area is that the contextual vector,
+[04:34] entire contextual vector, and especially the sub-context sections like H2s, this area and also
+[04:43] this area, these three sections, they will always will need to be reflected in this part. And the
+[04:50] order of these sub-contexts, they will need to be reflected directly inside the introduction part
+[04:56] as it should be. If you are able to align everything in a proper way in our macro context,
+[05:01] in our general summary and also in contextual vector and also inside the paragraphs lists and
+[05:07] tables, then entire document actually will be highly optimized. And in a way, for all these
+[05:14] queries, it will be getting the most possible or the highest possible relevance score. Thank you.
+[05:18] In the next lecture, we will come to the examiner article methodology further.

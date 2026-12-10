@@ -1,0 +1,65 @@
+# 34-Lecture 34 - Central Entity and Source Context (Quality Nodes) (6 Min.)
+
+[00:01] Hello, this is the 34th lecture of the Semantic SEO course. In this lecture we will focus on the content
+[00:06] briefs that we have created, which is the first step of creating a semantic content network.
+[00:11] So, as you look at here, you will realize that the concepts that we have used before,
+[00:15] like the central entity, then the central search intent, and the source context, they are actually
+[00:19] distributed in this project as well. And our central entity here is actually the voter,
+[00:24] and the source context is actually a luxury voter, which is again a type of voter.
+[00:30] But the main issue here is that Svalbard isn't just a luxury voter brand, it is also an
+[00:35] arctic voter brand. An arctic voter is relatively more expensive than the other types of voter,
+[00:41] which is one of the attributes and the meaning conditions that exists inside the luxury voter
+[00:48] again. And when we unite the concepts like arctic voter and the luxury voter with each other,
+[00:54] we will get actually the quality of the voter together with the justification for the price,
+[01:01] which is again connected to the luxury voter. And our purpose here, the central search intent
+[01:08] that will be seen in entire website with the site-wide engrams and the phrases,
+[01:13] topical entries and the context entries, it will be actually drinking water. And we directly
+[01:19] reflect this concept, the drinking water directly in our root document, and it will be reflected in
+[01:25] the root of the root document, which is also root of the Samhantik Contact Network. So whatever you
+[01:32] do, you can even actually use these things in chat GBT or these type of systems in the future,
+[01:39] because right now we are using these type of systems with like single sentence prompts,
+[01:44] but in the future in the context of search engine optimization,
+[01:48] maybe we will be even using 2000 words of prompts, just creating a single document with the best
+[01:55] possible way. We will write, we will be writing like rules for sentence structures, then we will
+[02:01] write some certain types of other context terms with a certain types of prominence scores,
+[02:06] then we will teach the machine to how to structure entire document and all these things
+[02:11] will be average the 2000 word. And once everyone does it in that way, then the prompts even will
+[02:17] go longer, imagine the articles, then the fact checking will be coming. And of course, most of
+[02:21] these things will be done over certain types of APIs. Maybe in this course, you already have seen
+[02:27] that actually I published my Saigon speech because the Saigon speech that I have given,
+[02:32] it is the future of the SEO and 100% it will be happening. So let's move on to the root of the
+[02:39] entire Samhantik Contact Network here. If you look at in this area, you will realize that
+[02:44] the first thing that we always be looking at is actually the queries. So when you look at here,
+[02:49] you should realize that there are three different columns here in the previous project, there was
+[02:53] only one. And usually if the topic is YM, YL, and if I am creating quality notes, and I will explain
+[03:00] what it is later. But basically, if I am trying to exceed the quality thresholds, I usually use
+[03:06] three columns. The first column come comes from the first ranking page. And the second one
+[03:12] doesn't have to come from the second ranking page. It should be slightly different. This one is an
+[03:17] educational website. That's why I have it directly here. And the other one in this area is the
+[03:22] health line. I am choosing health line because it's the first source that I am trying to outrank
+[03:27] with all these articles. If I'm able to outrank it, I will be able to classify with all these
+[03:32] author the websites, then I will be proving my authority and I will be getting my author at
+[03:36] the state to go for other topics. So in this case, this is for ranking for this specific context. And
+[03:43] this is for actually being classified with others. And what is the third one? The third one is
+[03:49] actually focusing on the phrase taxonomy. Basically, I am getting this specific phrase
+[03:54] than all the other variations are, or the combinations are the specific different types
+[04:00] of phrase seconds of the same context. This is slightly related to the dense retrieval.
+[04:06] But basically, you will need to understand when exactly we are talking about a different context.
+[04:13] So first, we will give most of the weight for question generation and contextual vector
+[04:19] creation to this point. Then we will be adding many other context terms from this area so that
+[04:25] we can actually outrank this one. And at the same time, we will use this one especially for
+[04:30] the internal links, because we have different types of water. For instance, we processed the
+[04:34] lemon water already, but we didn't go to the coconut water, we have a few things for alkaline
+[04:39] water in the context of pH level especially. But we don't always need to create actual different
+[04:44] types of web pages. And lemon water is very much more connected to the health which is implied
+[04:51] inside this benefit which is implied or completed further with the words like physical, psychological
+[04:58] and other types of attribute signals. So in this case, coconut water will be more relevant to the
+[05:04] recipes, but lemon water will be relevant to the weight loss or fat burning and other types of
+[05:09] contexts. You will need to feel these denses as much as possible because not every word inside a
+[05:16] query has the same weight. And if some of these words do not have any weight, which means
+[05:21] that they will be under this root context or they will be under some other types of contexts.
+[05:28] For instance, we also processed the hot water in a similar way. The next step you will need to do
+[05:32] is actually multiplying or creating different types of combinations from all these things
+[05:38] directly to this area for internal link creations. And of course, macro contexts will slightly
+[05:44] difference. Sorry for driving all these arrows, but I need to first explain the logic in these
+[05:49] queries. Then we will look at the context vectors easily in the next lecture.

@@ -1,0 +1,88 @@
+# 49-Lecture 49 - Balancing Contextual Coverage (6 Min.)
+
+[00:01] Hello, this is the 49th lecture of the Semantic SEO course. And in this lecture, we will look
+[00:06] at how we actually balance the contextual coverage and how we actually flow the context according
+[00:12] to the queries. So as I said before, there is a reason that we actually put the symptoms
+[00:17] here, not directly to this area or to this area. So in this case, actually, after the
+[00:23] definition, we directly mention the symptom. But when you look at here, actually, symptom
+[00:27] is a little bit at the bottom part. So the purpose here is that actually giving the most
+[00:33] important symptom, the main symptom directly inside our introduction part and targeting
+[00:37] this area. But most of the heating from this part to the this part, most of the heating
+[00:42] actually is about the or similar to the other section. And that's why we use this
+[00:47] specific synonym phrase to be able to relevant to both part a little bit. And once you
+[00:53] give the main symptom, then we go to the reasons, the effects and also some certain
+[00:58] types of results. So in this part, actually, effects are also here. And at the same
+[01:04] time, we go again to the calculation and the definition of the water intake or
+[01:08] excessive amount of water intake as well. And we talk about the health dangers and the
+[01:12] health effects one more time. Then we go back to the symptoms and we expand it even
+[01:17] further. The purpose here is actually being relevant to this specific context or this
+[01:23] specific context vector as much as possible. But before doing that, we also
+[01:28] want to especially rank for this specific question template or the question
+[01:33] query. They're also called explicit question queries. We want to rank for
+[01:38] that especially. And that's why we use the representatives of that question. We
+[01:43] try to use h3 and h4 here because we don't want to go so deep for these
+[01:48] questions. And directly, we want to give the weight, especially to this list
+[01:52] definition and listing to be able to get a proper featured snippet from this area
+[01:57] or from this specific heating list. And while decreasing the contextual weight of
+[02:03] these two extra questions, we are trying to increase the relevance of these
+[02:07] specific questions since they are similar or the variations of the
+[02:11] question in our h1. Then we ask directly this question and from there we give
+[02:17] all these specific explanations. The reason that the article methodologies in
+[02:22] this area are not that much detailed is because of that, because we don't want
+[02:27] to actually add too much weight to them. So basically, when you look at our
+[02:32] specific webpage, let's say here we actually have a webpage like this. And
+[02:37] basically, here we ask a macro context question. Then we use these variations
+[02:42] and then we actually go to the symptoms like this, which is our
+[02:46] actual main section. Then we go to the supplementary areas with
+[02:51] internal links. And again, we focus on the treatments at the bottom to stay in
+[02:55] the same context one more time. So the coverage that we give in this part and
+[03:00] the order of these contextual domains, they are actually determining our overall
+[03:05] relevance through this query network. And while doing that, if you look at here
+[03:10] it's just gender age. Here we tell just give a paragraph, harms and effects
+[03:14] should be described briefly. And in this part, we just use a boolean question
+[03:19] and start our answer by telling yes or no. Then here, one more rule, preceding
+[03:25] question for the second paragraph and the answer, which means that when you ask
+[03:29] the question of, are there dangerous effects of drinking excessive water? And
+[03:33] you will need to tell yes, there are dangerous effects of
+[03:38] the drinking excess water. These are XYZ. Then we ask the same question, can
+[03:43] it be fatal? Yes, it is dangerous, but is it also fatal? So the fatal section
+[03:48] or the deathly section, it is important too, because that is also used here. And
+[03:54] in some of the research papers and the patterns, I can tell that using a little
+[03:57] bit more positive language, especially in the health content, it is helpful for
+[04:01] the rankings. So instead of telling that if you drink excessive amount of
+[04:05] water, you will be dead. You can try to tell that actually there is a
+[04:08] fatal danger of the situation, etc. So if you are able to use a little bit
+[04:14] more definitive, declarative and positive language in the scientific
+[04:17] articles, it will be helpful for further rankings. And after this specific
+[04:23] preceding question, creating a second paragraph, then we go with a simple
+[04:26] list definition and listing, which means that we will be using just this list
+[04:30] with a simple definition for this specific phrase seconds. And then we
+[04:35] are coming to the most important part. One more time, we start with a
+[04:38] definition for all these things. Then when it can be seen, it should be
+[04:43] answered, how frequently it can be seen, and how to perceive it for
+[04:47] ourselves, or for our loved ones, and how to decrease the effect of the
+[04:52] specific symptom. So basically severity of the symptom, rarity of the
+[04:57] symptom, commonality of the symptom, or the possible other
+[05:01] interpretations of the symptom, frequency of the symptom. We try to
+[05:04] use all the knowledge domain terms while explaining its definition and
+[05:08] connection to the macro context, we define color of urine, then we
+[05:12] explain it in the context of drinking too much water. And then we
+[05:16] also give the health conditions is rarity, commonality, severity or
+[05:20] frequency at the same time. Once we cover all these specific parts in
+[05:25] a proper way, you will realize that every H2 that we are using, and
+[05:30] every H3 or H4 that are coming after that, this is like a sub
+[05:35] article already. And when you look at here, we have another summary.
+[05:39] So this section is summarizing entire this area already. And this
+[05:44] section, or let's say this part is already giving a summarization
+[05:49] of this, these specific sub parts already. And when you look at
+[05:53] here, this section gives a summary of only the sub sub roots
+[05:57] of the sub sections inside the article as well. So we have a
+[06:01] kinds of order here. And this is why actually search engines
+[06:04] needed to create a passage ranking, because there are really
+[06:07] quality passages, but they are coming from massive web pages.
+[06:11] And if you don't have a massive web page, when at the same time,
+[06:14] if you're able to protect the context in a proper way, you
+[06:17] will always be ranking higher, whether it is coming from the
+[06:21] Google Bart or the new Microsoft Bing search at the chat
+[06:24] system, you will always be getting more clicks and the
+[06:27] visibility. Thank you.

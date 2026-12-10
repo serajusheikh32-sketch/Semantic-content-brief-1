@@ -1,0 +1,33 @@
+# 40-Lecture 40 - Contextual Structure with Algorithmic Rules (6 Min.)
+
+[00:01] Hello, this is the 14th lecture in the Semantic SEO course. And in this lecture we will talk about the article methodology.
+[00:08] And in the last lecture we explained the logic behind the article methodology, what it does, and why it is important, and for the future generative AI, how we can actually leverage further.
+[00:18] And as I said, the real winners will be coming from this column mainly. But at the same time, it's coming from this area because this is harder to configure.
+[00:26] If this section is wrong, if this section is wrong, or if this section is wrong, even if this section is correct, it doesn't mean that much after that point.
+[00:34] So when you look at the methodology in this area, as I said, we stand for the definition of the drinking water.
+[00:41] First thing here is that you will need to define your most important predicate and your most important central entity with more details, more perspectives, and the highest level of scientific approach.
+[00:55] Compared to your competitors. If you are able to define your most important section in the knowledge base, better than your competitors, you will always have higher highest or the higher relevance.
+[01:08] The point here is, basically, if a search engine sees the word drinking water or drinking water together in a search term, and if they get the definition from your source, they will be actually interpreting the query.
+[01:22] And they will be reflecting or augmenting the query further based on your input.
+[01:28] The same thing also happens inside the product search. If you are able to actually create better attribute definitions for certain types of products, let's say we are talking about electric scooters and you will see batteries, battery range, or speed, etc.
+[01:47] If you are able to define these attributes in the best way, the search engine will be getting these product attributes and their definitions from your source, which means that if another competitor doesn't use these words according to the true definitions,
+[02:02] and in this case, the true definition will be coming from the topical alternative source, in this case, they will be losing their relevance. That's fine.
+[02:09] We always try to give the best possible definition. So this section is really important.
+[02:15] Then we give always the main benefit. And we here tell that scientific terms. If you don't know a topic, and as a semantic SEO, you don't need to know every topic and there is no way of knowing all of them.
+[02:28] So if you trust your PhD expert level of author, just tell scientific terms. If you believe that your author is not that much talented or knowledgeable on that domain, on that knowledge domain,
+[02:41] then try to actually make a quick research or the search and tell the person that include these terms. And according to your research, also try to use your own SEO knowledge to understand which term will be actually more important.
+[02:56] But basically, we need the main benefit. So the main benefit will be coming from the definition of the voter one more time. That's why all of these things are important.
+[03:07] If we put the definition of the water, the first or drinking water to the first place, it means that the paragraph will start with that, then we will go to the main benefit, then the main benefit physically, then the psychologically.
+[03:20] So first, we give the most representative answer. Now we go with the supportive supporting evidences. Then we give a nutritional value of water and technically, it's zero.
+[03:33] But it has a nutritional function, like helping body to function or helping body to process any other nutrients that we have. But basically here, it doesn't have to exist.
+[03:45] You can also tell that water doesn't have a nutritional value and its real benefit or the real value comes from blah, blah, blah, blah.
+[03:53] And then we give the function for the body which is connected to this section and how many person of the human body is water. Then we will need to give this answer.
+[04:03] The thing here is that imagine that you give all these things, then you give this, then imagine that the semantic issue started to ask the author that give also the female water percentage for the female body, water percentage for the male body, children or the seniors.
+[04:23] Then you will be diluting the context. You always need to be summative and a little bit less comprehensive in the introduction part.
+[04:34] Our purpose here is giving main context which comes from the first definition. Then we focus on certain type of an attribute. We define this activity or the process.
+[04:45] Then we give its main benefit. Then we continue to focus on the benefit with more details. Then we focus on the nutritional value, then the function for the body, then the percentage or the optimum percentage of water in the human body.
+[04:58] But we don't go further for lexical relations here. Since this is the 14th lecture, I won't tell what lexical relations are.
+[05:06] We don't go for hyponemes here like female or the male because main context, macro context here is not the water percentage, it's the benefit. That's why we go deeper in this area.
+[05:18] One more thing is, if you look at the order of these context terms in our macro context section, physical, psychological, nutritional, physical, psychological, nutritional, whatever we put here with the proper order, we follow the same order here too.
+[05:34] Everything is planned, nothing is random in semantic content networks. Everything will need to follow the order. If you look at my Saigon speech in a slide, I'm going to tell create with order, unite with momentum.
+[05:49] We will continue from the article methodology in the future lectures. Thank you.

@@ -1,0 +1,65 @@
+# 24-Lecture 24 - Relevance Configuration and Responsive Construction (Koray's Framework) (6 Min.)
+
+[00:01] Hello, welcome to the 24th lecture of the Semantic SEO course. In this lecture, we will talk about
+[00:07] how to structure the answers in a better way. To be able to help the authors, sometimes you
+[00:12] can use this type of actually screen shots from the search engine result pages. Since
+[00:19] the semantics are language agnostic, we are able to use actual other languages to understand
+[00:24] the overall judgment of the search engines for a topic. For instance, here we have a specific
+[00:28] type of heating. The only thing that you should be doing is actually colorizing this specific
+[00:33] heating. It means look below. Once you see the same heating here and the same color,
+[00:39] it means that actually you will need to examine the answer and let's parse this answer together
+[00:44] as the search engine actually can do. Here we see that actually we have a consensus
+[00:50] call out. The search engine Google calls these things as the word call out. But basically
+[00:54] since it represents a consensus, I try to use the word consensus call out. Then the
+[01:01] question tells that how long does language education take in Germany? So this is a representative
+[01:07] question and also it is an implicit question. First of all, which language it is not told?
+[01:14] What part of Germany it is not told? What kinds of a language education it is not told?
+[01:20] And for whom it is not involved as well? And in what century you are asking this for?
+[01:27] It is not included too. Which means that this is actually a representative question
+[01:32] for a main answer. And if you look at here carefully, you will see that we always bolded
+[01:39] the time units like 30 weeks, hours and the hours. We also have one more hours here,
+[01:46] but it is not actually bolded. It says 750 classroom hours. It is not bolded because
+[01:53] it's not that much clear exactly what these mean in total time calculation. And here when
+[02:00] we see the three hours daily and three hours per week, then the total time, then you start
+[02:07] to get the semantic order or the logic in this answer. First we give a total answer
+[02:13] or total time as an answer. Then we give actually per week time. Then we actually
+[02:18] give the daily time. Another thing is that we also give a method like individual practice.
+[02:25] And based on lexical relations, if you have individual practice, you can also have group
+[02:30] practice too. And we have it as well like group of language students. And at the same
+[02:37] time, since we didn't mention which language exactly, our answer starts with German, then
+[02:43] the first sentence ends with the English, which are the most important language candidates
+[02:49] here because query is in English, but the only country in the query is Germany. Then
+[02:55] we also have a language learning organization, which is FSI. We also have semantic annotation
+[03:02] in an approving or aligning way, like approximately and estimates are connected to each other. Then
+[03:09] we also have the verse like, let's say, language or language students. Then we also have the
+[03:17] verse like study class or classroom or group of language students. And we also have predicates
+[03:25] like time or let's say spend and time spending. And we mentioned the German also second time
+[03:32] here. And the word take weeks or take time, let's say word compositional tears in our
+[03:40] answer too. There are many other things here that actually we can mention, for instance,
+[03:45] including a methodology or data time, perfect time and the total time and including the
+[03:50] total classroom hours, including more languages or more language learning organizations or teaching
+[03:58] organizations, more analogies and many other sections. But basically, once you are able to
+[04:04] understand and parse these specific answers like that, you will be able to actually understand
+[04:09] what kinds of an answer you should be, you should be actually designing. For instance,
+[04:15] our contextual structure hints here basically tells that duration of the language education, time
+[04:21] options. And at the same time, it tells it should be answered in a diversifying the language
+[04:28] school according to the city and the city and the language type. Because from city to city,
+[04:34] it might be changing. And as you remember, we also mentioned a part the city names too,
+[04:39] like safesties. And whenever you mentioned the city name there, you are creating actually a
+[04:45] connection to somewhere else because according to the safety or prosperity of the city,
+[04:50] the person might prefer that specific city to learn the language because the person will need
+[04:54] to stay there during that total weeks. And at the same time, we give these type of sentence
+[05:00] structures. Only thing that the author will need to do is actually changing these variables and
+[05:05] filling these specific sections. So sometimes we also put these type of URLs to give a kinds of
+[05:12] opportunity to authors make a kinds of research. So if you look at the other content briefs,
+[05:18] we continue to do these things for all the briefs all the time long, the screenshots or
+[05:24] different types of let's say, explanations, and usually it continues like that. The thing here is
+[05:31] that whenever we use these things, we actually try to, we actually try to increase the overall
+[05:37] relevance and overall richness of entire semantic content network. If it changes single, a single
+[05:43] anchor text here, it will be affecting actually the anchor tag, the heating or the H1 of this
+[05:50] specific brief. If the H1 changes, the next rest of the contextual vector will be changing, which
+[05:55] will be affecting these anchor text, which will be affecting the title or the H1 of the next
+[06:00] article. Basically, everything here is connected to each other. And that's why it is called
+[06:05] semantic content network. In the future lectures, we will have a few, let's say, a few language
+[06:12] model trainings based on the Google's own AI posts. And then we will dive into some other
+[06:19] projects. And from there, we will be creating these things together. Thank you.

@@ -1,0 +1,373 @@
+Koray skill regression tests
+python 3.12.10
+lecture rule baseline: 446 lines, sha256 e0d0c2e90225749f
+command: python tests/test_koray.py
+
+test_audit_gate_needs_every_ai_note_as_a_finding (__main__.AiAccess.test_audit_gate_needs_every_ai_note_as_a_finding) ... ok
+test_bot_differences_and_speed (__main__.AiAccess.test_bot_differences_and_speed) ... ok
+test_cli_bad_input (__main__.AiAccess.test_cli_bad_input) ... ok
+test_dates (__main__.AiAccess.test_dates) ... ok
+test_raw_html_reading (__main__.AiAccess.test_raw_html_reading) ... ok
+test_robots_tokens (__main__.AiAccess.test_robots_tokens) ... ok
+test_page_facts_and_safe_workbook (__main__.AioAudit.test_page_facts_and_safe_workbook) ... ok
+test_sentence_goes_to_its_page_with_googles_highlight (__main__.AioAudit.test_sentence_goes_to_its_page_with_googles_highlight) ... ok
+test_sentence_no_cited_page_states_is_an_open_slot (__main__.AioAudit.test_sentence_no_cited_page_states_is_an_open_slot) ... ok
+test_unreadable_page_is_reported_not_fatal (__main__.AioAudit.test_unreadable_page_is_reported_not_fatal) ... ok
+test_cited_must_be_recorded (__main__.AioCitation.test_cited_must_be_recorded) ... ok
+test_condition_at_a_place_names_place_and_altitude (__main__.AioCitation.test_condition_at_a_place_names_place_and_altitude) ... ok
+test_every_problem_is_printed_unless_short (__main__.AioCitation.test_every_problem_is_printed_unless_short) ... ok
+test_gate_refuses_missing_cited_and_dropped_open_slot (__main__.AioCitation.test_gate_refuses_missing_cited_and_dropped_open_slot) ... ok
+test_new_rules_change_no_other_check (__main__.AioCitation.test_new_rules_change_no_other_check) ... ok
+test_one_passage_step_with_parts_is_checked_part_by_part (__main__.AioCitation.test_one_passage_step_with_parts_is_checked_part_by_part) ... ok
+test_open_slot_reaches_the_writer_cell_U60 (__main__.AioCitation.test_open_slot_reaches_the_writer_cell_U60) ... ok
+test_range_needs_reason_not_state (__main__.AioCitation.test_range_needs_reason_not_state) ... ok
+test_uncited_is_never_dropped (__main__.AioCitation.test_uncited_is_never_dropped) ... ok
+test_uncited_needs_open_slot_passage (__main__.AioCitation.test_uncited_needs_open_slot_passage) ... ok
+test_K142_needs_the_audit_fields_and_the_pattern (__main__.AioCitedPassages.test_K142_needs_the_audit_fields_and_the_pattern) ... ok
+test_K143_drift_and_fact_source (__main__.AioCitedPassages.test_K143_drift_and_fact_source) ... ok
+test_aio_import_copies_fields_by_sentence (__main__.AioCitedPassages.test_aio_import_copies_fields_by_sentence) ... ok
+test_drift_and_format_and_position (__main__.AioCitedPassages.test_drift_and_format_and_position) ... ok
+test_header_and_readers_comments_are_not_the_page (__main__.AioCitedPassages.test_header_and_readers_comments_are_not_the_page) ... ok
+test_new_rules_are_in_the_registry (__main__.AioCitedPassages.test_new_rules_are_in_the_registry) ... ok
+test_old_single_cited_form_still_works (__main__.AioCitedPassages.test_old_single_cited_form_still_works) ... ok
+test_patent_without_assignee_fails_C08 (__main__.AioCitedPassages.test_patent_without_assignee_fails_C08) ... ok
+test_per_sentence_citations_are_read (__main__.AioCitedPassages.test_per_sentence_citations_are_read) ... ok
+test_ai_access_notes_and_new_steps (__main__.AuditPath.test_ai_access_notes_and_new_steps)
+2026-10-26: A9 (AI access) and A10 (brand SERP) are required; every ai_access note becomes a finding. ... ok
+test_cli_writes_and_removes_the_stamp (__main__.AuditPath.test_cli_writes_and_removes_the_stamp) ... ok
+test_competitor_audit_records_not_done_steps_with_reasons (__main__.AuditPath.test_competitor_audit_records_not_done_steps_with_reasons) ... ok
+test_complete_audit_passes (__main__.AuditPath.test_complete_audit_passes) ... ok
+test_every_seomator_fail_and_crawl_note_is_a_finding (__main__.AuditPath.test_every_seomator_fail_and_crawl_note_is_a_finding) ... ok
+test_finding_source_priority_and_report (__main__.AuditPath.test_finding_source_priority_and_report) ... ok
+test_missing_step_or_file_fails (__main__.AuditPath.test_missing_step_or_file_fails) ... ok
+test_robots_and_sitemap_parsing (__main__.AuditPath.test_robots_and_sitemap_parsing) ... ok
+test_bom_json_is_read (__main__.BadInput.test_bom_json_is_read) ... ok
+test_missing_and_broken_files_give_a_message_not_a_traceback (__main__.BadInput.test_missing_and_broken_files_give_a_message_not_a_traceback) ... ok
+test_not_a_ledger_is_named (__main__.BadInput.test_not_a_ledger_is_named) ... ok
+test_crawl_summary_notes (__main__.BingWebmaster.test_crawl_summary_notes) ... ok
+test_dates_and_site_pick (__main__.BingWebmaster.test_dates_and_site_pick) ... ok
+test_no_key_stops_before_any_call_and_the_key_is_never_printed (__main__.BingWebmaster.test_no_key_stops_before_any_call_and_the_key_is_never_printed) ... ok
+test_skill_and_registry_name_the_script (__main__.BingWebmaster.test_skill_and_registry_name_the_script) ... ok
+test_weekly_rows_add_up_with_weighted_position (__main__.BingWebmaster.test_weekly_rows_add_up_with_weighted_position) ... ok
+test_aio_all_consistent_passes (__main__.Brief.test_aio_all_consistent_passes) ... ok
+test_aio_value_differs_from_fact_register (__main__.Brief.test_aio_value_differs_from_fact_register) ... ok
+test_article_has_no_faq_block (__main__.Brief.test_article_has_no_faq_block) ... ok
+test_cached_lists_cannot_replace_the_ledger (__main__.Brief.test_cached_lists_cannot_replace_the_ledger) ... ok
+test_change_after_approval_needs_new_approval (__main__.Brief.test_change_after_approval_needs_new_approval) ... ok
+test_cluster_parked_in_a_row_that_never_names_it (__main__.Brief.test_cluster_parked_in_a_row_that_never_names_it) ... ok
+test_commercial_heading_as_question (__main__.Brief.test_commercial_heading_as_question) ... ok
+test_faqs_as_h2_breaks_L37_02 (__main__.Brief.test_faqs_as_h2_breaks_L37_02) ... ok
+test_faqs_h3_with_h4_questions_passes (__main__.Brief.test_faqs_h3_with_h4_questions_passes) ... ok
+test_gate_confirmation_is_a_warning_in_draft_and_an_error_in_the_build (__main__.Brief.test_gate_confirmation_is_a_warning_in_draft_and_an_error_in_the_build) ... ok
+test_ledger_of_another_page (__main__.Brief.test_ledger_of_another_page) ... ok
+test_map_ledger_given_to_a_brief (__main__.Brief.test_map_ledger_given_to_a_brief) ... ok
+test_missing_word_limit (__main__.Brief.test_missing_word_limit) ... ok
+test_other_must_be_a_real_page (__main__.Brief.test_other_must_be_a_real_page) ... ok
+test_page_missing_from_supplied_map_links (__main__.Brief.test_page_missing_from_supplied_map_links) ... ok
+test_passage_states_a_different_value (__main__.Brief.test_passage_states_a_different_value) ... ok
+test_url_on_another_domain_is_not_this_sites_page (__main__.Brief.test_url_on_another_domain_is_not_this_sites_page) ... ok
+test_verified_fact_without_source (__main__.Brief.test_verified_fact_without_source) ... ok
+test_verified_is_not_publishable_without_a_decision (__main__.Brief.test_verified_is_not_publishable_without_a_decision) ... ok
+test_builder_writes_the_centerpiece_sheet (__main__.Centerpiece.test_builder_writes_the_centerpiece_sheet) ... ok
+test_centerpiece_changes_no_other_check (__main__.Centerpiece.test_centerpiece_changes_no_other_check) ... ok
+test_clean_centerpiece_passes (__main__.Centerpiece.test_clean_centerpiece_passes) ... ok
+test_common_element_must_be_listed (__main__.Centerpiece.test_common_element_must_be_listed) ... ok
+test_common_element_used_or_dropped (__main__.Centerpiece.test_common_element_used_or_dropped) ... ok
+test_element_needs_an_intent_and_placement_above_fold (__main__.Centerpiece.test_element_needs_an_intent_and_placement_above_fold) ... ok
+test_facts_box_page_includes_it_in_the_centerpiece_U64 (__main__.Centerpiece.test_facts_box_page_includes_it_in_the_centerpiece_U64) ... ok
+test_fewer_than_eight_needs_a_reason (__main__.Centerpiece.test_fewer_than_eight_needs_a_reason) ... ok
+test_intent_must_come_from_the_ledger (__main__.Centerpiece.test_intent_must_come_from_the_ledger) ... ok
+test_missing_centerpiece_fails (__main__.Centerpiece.test_missing_centerpiece_fails) ... ok
+test_monitor_required (__main__.Centerpiece.test_monitor_required) ... ok
+test_eav_and_pattern (__main__.CitationAudit.test_eav_and_pattern) ... ok
+test_fields_are_locked (__main__.CitationAudit.test_fields_are_locked) ... ok
+test_four_engines_end_to_end (__main__.CitationAudit.test_four_engines_end_to_end) ... ok
+test_k230_in_the_brief (__main__.CitationAudit.test_k230_in_the_brief) ... ok
+test_brief_citation_checks (__main__.CitationPlan.test_brief_citation_checks) ... ok
+test_docx_reader (__main__.CitationPlan.test_docx_reader) ... ok
+test_draft_check_cli (__main__.CitationPlan.test_draft_check_cli) ... ok
+test_draft_good_passes (__main__.CitationPlan.test_draft_good_passes) ... ok
+test_draft_planted_errors (__main__.CitationPlan.test_draft_planted_errors) ... ok
+test_fix_check_only_flagged_sentences (__main__.CitationPlan.test_fix_check_only_flagged_sentences)
+D13 (U-204): the Fix step rewrites what a finding names and nothing else. ... ok
+test_human_voice_checks (__main__.CitationPlan.test_human_voice_checks)
+U-93, U-228 (2026-11-27): no section ends on a separate bridge sentence that only points at the next heading ... ok
+test_label_sentence_is_a_valid_list_item (__main__.CitationPlan.test_label_sentence_is_a_valid_list_item)
+U-200: 'Label: full sentence' keeps L84-08; a label with a bare value does not. ... ok
+test_pattern_library (__main__.CitationPlan.test_pattern_library) ... ok
+test_registry_rules_and_layer_test (__main__.CitationPlan.test_registry_rules_and_layer_test) ... ok
+test_rule_tiers (__main__.CitationPlan.test_rule_tiers) ... ok
+test_scorecard_gate (__main__.CitationPlan.test_scorecard_gate) ... ok
+test_withheld_and_rule_rows (__main__.CitationPlan.test_withheld_and_rule_rows) ... ok
+test_answer_must_name_a_real_step_that_is_not_a_boundary (__main__.Coverage.test_answer_must_name_a_real_step_that_is_not_a_boundary) ... ok
+test_attribute_cannot_leave_the_page_silently (__main__.Coverage.test_attribute_cannot_leave_the_page_silently) ... ok
+test_cell_with_several_points_is_not_one_item (__main__.Coverage.test_cell_with_several_points_is_not_one_item) ... ok
+test_competitor_is_an_internal_check_never_evidence (__main__.Coverage.test_competitor_is_an_internal_check_never_evidence) ... ok
+test_internal_check_answers_nothing (__main__.Coverage.test_internal_check_answers_nothing) ... ok
+test_placed_item_must_say_which_step_answers_it (__main__.Coverage.test_placed_item_must_say_which_step_answers_it) ... ok
+test_read_command_survives_the_row_number (__main__.Coverage.test_read_command_survives_the_row_number) ... ok
+test_step_marked_not_done_needs_a_real_reason (__main__.Coverage.test_step_marked_not_done_needs_a_real_reason) ... ok
+test_term_named_only_in_a_prohibition_is_not_placed (__main__.Coverage.test_term_named_only_in_a_prohibition_is_not_placed) ... ok
+test_K238 (__main__.DevToolsCheck.test_K238) ... ok
+test_prep_fence_and_temp_files (__main__.DevToolsCheck.test_prep_fence_and_temp_files) ... ok
+test_save_refuses_a_changed_or_wrong_result (__main__.DevToolsCheck.test_save_refuses_a_changed_or_wrong_result) ... ok
+test_step_is_in_phase_B3_and_locked (__main__.DevToolsCheck.test_step_is_in_phase_B3_and_locked) ... ok
+test_table_reads_the_serp_and_marks_patterns (__main__.DevToolsCheck.test_table_reads_the_serp_and_marks_patterns) ... ok
+test_why_rank_accepts_devtools_source (__main__.DevToolsCheck.test_why_rank_accepts_devtools_source) ... ok
+test_facts_compare_flags_a_difference_and_never_rewrites (__main__.EntityCheck.test_facts_compare_flags_a_difference_and_never_rewrites) ... ok
+test_identifiers_images_and_class_links_are_not_attributes (__main__.EntityCheck.test_identifiers_images_and_class_links_are_not_attributes) ... ok
+test_kg_notes_no_entity_and_a_shared_name (__main__.EntityCheck.test_kg_notes_no_entity_and_a_shared_name) ... ok
+test_skill_and_registry_name_the_script (__main__.EntityCheck.test_skill_and_registry_name_the_script) ... ok
+test_types_root_rare_unique_and_missing_root (__main__.EntityCheck.test_types_root_rare_unique_and_missing_root) ... ok
+test_brief_shows_answer_trace_and_publish_decision (__main__.Excel.test_brief_shows_answer_trace_and_publish_decision) ... ok
+test_text_starting_with_equals_stays_text (__main__.Excel.test_text_starting_with_equals_stays_text) ... ok
+test_audit_gate_expert_checks (__main__.ExpertChecks.test_audit_gate_expert_checks) ... ok
+test_brief_conditional_checks (__main__.ExpertChecks.test_brief_conditional_checks) ... ok
+test_brief_good_passes (__main__.ExpertChecks.test_brief_good_passes) ... ok
+test_brief_planted_errors (__main__.ExpertChecks.test_brief_planted_errors) ... ok
+test_entity_home_and_comparison (__main__.ExpertChecks.test_entity_home_and_comparison) ... ok
+test_k222w_ai_answers (__main__.ExpertChecks.test_k222w_ai_answers)
+U-197 (2026-10-28): a money, YMYL, Root or UPDATE brief carries the three engines' cited answers, or a reason. ... ok
+test_map_good_passes (__main__.ExpertChecks.test_map_good_passes) ... ok
+test_map_planted_errors (__main__.ExpertChecks.test_map_planted_errors) ... ok
+test_registry_names_the_checks_and_keeps_review (__main__.ExpertChecks.test_registry_names_the_checks_and_keeps_review) ... ok
+test_every_expert_rule_is_named_in_a_workflow (__main__.ExpertLayer.test_every_expert_rule_is_named_in_a_workflow) ... ok
+test_every_expert_rule_is_present_and_reviewed (__main__.ExpertLayer.test_every_expert_rule_is_present_and_reviewed) ... ok
+test_every_proposal_is_carried_by_a_rule (__main__.ExpertLayer.test_every_proposal_is_carried_by_a_rule) ... ok
+test_no_lecture_rule_changed (__main__.ExpertLayer.test_no_lecture_rule_changed) ... ok
+test_rejected_tactics_stay_out (__main__.ExpertLayer.test_rejected_tactics_stay_out) ... ok
+test_clean_brief_passes_and_lists_its_judgments (__main__.ExtractionChecks.test_clean_brief_passes_and_lists_its_judgments) ... ok
+test_extraction_escapes_are_judgments (__main__.ExtractionChecks.test_extraction_escapes_are_judgments) ... ok
+test_lists_commercial_headings_and_numbers (__main__.ExtractionChecks.test_lists_commercial_headings_and_numbers) ... ok
+test_planted_errors_in_the_measurable_checks (__main__.ExtractionChecks.test_planted_errors_in_the_measurable_checks) ... ok
+test_registry_moves_rules_and_keeps_them_reviewed (__main__.ExtractionChecks.test_registry_moves_rules_and_keeps_them_reviewed) ... ok
+test_spans_must_be_copied_from_the_brief (__main__.ExtractionChecks.test_spans_must_be_copied_from_the_brief) ... ok
+test_blank_item_column_with_data (__main__.Intake.test_blank_item_column_with_data) ... ok
+test_clean_ledger_passes (__main__.Intake.test_clean_ledger_passes) ... ok
+test_comma_in_text_file_is_not_a_column_break (__main__.Intake.test_comma_in_text_file_is_not_a_column_break) ... ok
+test_confirmed_without_a_source (__main__.Intake.test_confirmed_without_a_source) ... ok
+test_double_space_file_name_still_matches (__main__.Intake.test_double_space_file_name_still_matches) ... ok
+test_duplicate_headers_and_extra_cells_kept (__main__.Intake.test_duplicate_headers_and_extra_cells_kept) ... ok
+test_gpt_source_without_split (__main__.Intake.test_gpt_source_without_split) ... ok
+test_gsc_query_with_clicks_cannot_be_dropped_whatever_the_source_is_called (__main__.Intake.test_gsc_query_with_clicks_cannot_be_dropped_whatever_the_source_is_called) ... ok
+test_one_of_1000_queries_unplaced (__main__.Intake.test_one_of_1000_queries_unplaced) ... ok
+test_physical_row_numbers_survive_blank_lines (__main__.Intake.test_physical_row_numbers_survive_blank_lines) ... ok
+test_required_step_missing (__main__.Intake.test_required_step_missing) ... ok
+test_same_query_two_pages_both_kept (__main__.Intake.test_same_query_two_pages_both_kept) ... ok
+test_same_query_two_pages_unread_columns_flagged (__main__.Intake.test_same_query_two_pages_unread_columns_flagged) ... ok
+test_second_sheet_ignored (__main__.Intake.test_second_sheet_ignored) ... ok
+test_setup_rejected_in_brief (__main__.Intake.test_setup_rejected_in_brief) ... ok
+test_sixth_competitor_missing (__main__.Intake.test_sixth_competitor_missing) ... ok
+test_two_gpt_files_do_not_overwrite_each_other (__main__.Intake.test_two_gpt_files_do_not_overwrite_each_other) ... ok
+test_uploaded_file_never_registered (__main__.Intake.test_uploaded_file_never_registered) ... ok
+test_off_topic_query_source_is_flagged (__main__.IntakeSanity.test_off_topic_query_source_is_flagged) ... ok
+test_score_column_turned_into_dates (__main__.IntakeSanity.test_score_column_turned_into_dates) ... ok
+test_a_faulty_gold_item_is_voided_only_with_a_reason_and_recorded (__main__.Judges.test_a_faulty_gold_item_is_voided_only_with_a_reason_and_recorded) ... ok
+test_a_half_under_the_gold_is_judged_again_alone (__main__.Judges.test_a_half_under_the_gold_is_judged_again_alone) ... ok
+test_agree_gold_quotes_are_word_for_word_in_their_text (__main__.Judges.test_agree_gold_quotes_are_word_for_word_in_their_text) ... ok
+test_each_text_is_sent_once_and_every_item_points_at_it (__main__.Judges.test_each_text_is_sent_once_and_every_item_points_at_it) ... ok
+test_fix_is_applied_and_k187_accepts_the_fixed_brief (__main__.Judges.test_fix_is_applied_and_k187_accepts_the_fixed_brief) ... ok
+test_gold_set_is_balanced_and_real_rules (__main__.Judges.test_gold_set_is_balanced_and_real_rules) ... ok
+test_judge_sees_the_whole_row_and_the_field_a_claim_names (__main__.Judges.test_judge_sees_the_whole_row_and_the_field_a_claim_names) ... ok
+test_protected_fix_and_no_fix_go_to_the_user (__main__.Judges.test_protected_fix_and_no_fix_go_to_the_user) ... ok
+test_sample_keeps_every_pairing_and_every_unrelated_quote (__main__.Judges.test_sample_keeps_every_pairing_and_every_unrelated_quote) ... ok
+test_two_halves_no_item_twice_gold_hidden_in_each (__main__.Judges.test_two_halves_no_item_twice_gold_hidden_in_each) ... ok
+test_hard_text_scores_above_plain_text (__main__.LanguageLevel.test_hard_text_scores_above_plain_text) ... ok
+test_kept_terms_are_not_hard_and_target_lists_plain_words (__main__.LanguageLevel.test_kept_terms_are_not_hard_and_target_lists_plain_words) ... ok
+test_K165_comparison_table_columns (__main__.LectureBriefChecks.test_K165_comparison_table_columns) ... ok
+test_good_brief_passes (__main__.LectureBriefChecks.test_good_brief_passes) ... ok
+test_planted_errors_are_caught (__main__.LectureBriefChecks.test_planted_errors_are_caught) ... ok
+test_registry_names_the_checks_and_keeps_review (__main__.LectureBriefChecks.test_registry_names_the_checks_and_keeps_review) ... ok
+test_good_map_passes (__main__.LectureMapChecks.test_good_map_passes) ... ok
+test_planted_errors_are_caught (__main__.LectureMapChecks.test_planted_errors_are_caught) ... ok
+test_registry (__main__.LectureMapChecks.test_registry) ... ok
+test_complete_aio_is_written_in_the_audit_format_with_per_block_links (__main__.LiveData.test_complete_aio_is_written_in_the_audit_format_with_per_block_links) ... ok
+test_dropped_list_items_make_an_incomplete_file_the_ledger_and_audit_refuse (__main__.LiveData.test_dropped_list_items_make_an_incomplete_file_the_ledger_and_audit_refuse) ... ok
+test_gsc_property_pick_and_window (__main__.LiveData.test_gsc_property_pick_and_window) ... ok
+test_key_is_never_printed (__main__.LiveData.test_key_is_never_printed) ... ok
+test_links_tied_to_no_block_also_mean_incomplete (__main__.LiveData.test_links_tied_to_no_block_also_mean_incomplete)
+2026-10-18 vaccination capture: 2 blocks, no lead-in ending in ':', but 4 of 7 cited links belonged to no block. ... ok
+test_no_key_or_unknown_provider_stops_with_a_message_and_writes_nothing (__main__.LiveData.test_no_key_or_unknown_provider_stops_with_a_message_and_writes_nothing) ... ok
+test_pagespeed_median_run_and_fixes (__main__.LiveData.test_pagespeed_median_run_and_fixes) ... ok
+test_rule_and_docs (__main__.LiveData.test_rule_and_docs) ... ok
+test_h3_placement_must_be_a_real_topic (__main__.Map.test_h3_placement_must_be_a_real_topic) ... ok
+test_map_change_after_approval (__main__.Map.test_map_change_after_approval) ... ok
+test_url_keyed_ownership_and_links_read_like_lists (__main__.Map.test_url_keyed_ownership_and_links_read_like_lists) ... ok
+test_clean_brief_passes (__main__.PageCoherence.test_clean_brief_passes) ... ok
+test_declared_use_with_reason_passes (__main__.PageCoherence.test_declared_use_with_reason_passes) ... ok
+test_home_row_must_exist (__main__.PageCoherence.test_home_row_must_exist) ... ok
+test_marker_in_boundary_step_is_not_a_leak (__main__.PageCoherence.test_marker_in_boundary_step_is_not_a_leak) ... ok
+test_marker_outside_home_row_fails (__main__.PageCoherence.test_marker_outside_home_row_fails) ... ok
+test_missing_claims_fails (__main__.PageCoherence.test_missing_claims_fails) ... ok
+test_missing_thesis_fails (__main__.PageCoherence.test_missing_thesis_fails) ... ok
+test_same_question_rows_warn_but_siblings_do_not (__main__.PageCoherence.test_same_question_rows_warn_but_siblings_do_not) ... ok
+test_claim_method (__main__.Plugin14Checks.test_claim_method) ... ok
+test_facts_live_units_and_entity (__main__.Plugin14Checks.test_facts_live_units_and_entity)
+1.4.1: a reading counts only for the fact's entity and the same unit (185 noisy 'differs' on a real run). ... ok
+test_link_and_facts_files (__main__.Plugin14Checks.test_link_and_facts_files) ... ok
+test_rules_and_checks_registered (__main__.Plugin14Checks.test_rules_and_checks_registered) ... ok
+test_section_value_and_unknowns_and_page_type (__main__.Plugin14Checks.test_section_value_and_unknowns_and_page_type) ... ok
+test_visual_read_and_screenshots (__main__.Plugin14Checks.test_visual_read_and_screenshots) ... ok
+test_ymyl_monitor_mockup (__main__.Plugin14Checks.test_ymyl_monitor_mockup) ... ok
+test_d14_to_d17_natural_reading (__main__.ProcessChecks.test_d14_to_d17_natural_reading) ... ok
+test_ids_register_and_k233 (__main__.ProcessChecks.test_ids_register_and_k233) ... ok
+test_k234_agent_version_2_fields (__main__.ProcessChecks.test_k234_agent_version_2_fields)
+2026-11-27: a version-2 read also says for whom the page is written, whether the reader goes back to Google ... ok
+test_k234_depth_and_agent (__main__.ProcessChecks.test_k234_depth_and_agent) ... ok
+test_k235_verbatim_capture (__main__.ProcessChecks.test_k235_verbatim_capture) ... ok
+test_k236_reuse_and_sibling_copy_k237w_unrelated (__main__.ProcessChecks.test_k236_reuse_and_sibling_copy_k237w_unrelated) ... ok
+test_K144_changing_fact_needs_a_date_and_prints_it (__main__.RankingResearchRules.test_K144_changing_fact_needs_a_date_and_prints_it) ... ok
+test_K144_ignores_held_and_stable_facts (__main__.RankingResearchRules.test_K144_ignores_held_and_stable_facts) ... ok
+test_full_reading_rules_and_corrections (__main__.RankingResearchRules.test_full_reading_rules_and_corrections)
+U-122 to U-124 (papers, patents, Google docs read in full) are review rules, traced, and the corrections are written. ... ok
+test_new_rules_are_in_the_registry (__main__.RankingResearchRules.test_new_rules_are_in_the_registry) ... ok
+test_changed_lecture_line_is_caught (__main__.Registry.test_changed_lecture_line_is_caught) ... ok
+test_empty_registry_is_rejected (__main__.Registry.test_empty_registry_is_rejected) ... ok
+test_one_way_lock (__main__.Registry.test_one_way_lock)
+Lock v2 (2026-10-18, the user's option b): a rule may gain a script check, but no rule, wording, check, ... ok
+test_partial_auto_rules_stay_on_the_review_list (__main__.Registry.test_partial_auto_rules_stay_on_the_review_list) ... ok
+test_registry_is_intact (__main__.Registry.test_registry_is_intact) ... ok
+test_rule_lock_update_refuses_a_weakening (__main__.Registry.test_rule_lock_update_refuses_a_weakening) ... ok
+test_list_form_does_not_crash (__main__.ReviewQuotes.test_list_form_does_not_crash)
+2026-10-18: the real map kept PASS as a list; the quote checks crashed on it (AttributeError). ... ok
+test_map_quotes_A34 (__main__.ReviewQuotes.test_map_quotes_A34) ... ok
+test_place_only_is_refused (__main__.ReviewQuotes.test_place_only_is_refused) ... ok
+test_quote_in_another_row_or_invented_fails (__main__.ReviewQuotes.test_quote_in_another_row_or_invented_fails) ... ok
+test_quote_in_the_named_row_passes (__main__.ReviewQuotes.test_quote_in_the_named_row_passes) ... ok
+test_rule_is_locked_and_traced (__main__.ReviewQuotes.test_rule_is_locked_and_traced) ... ok
+test_short_quote_and_stock_na_fail (__main__.ReviewQuotes.test_short_quote_and_stock_na_fail) ... ok
+test_review_is_required_and_findings_must_be_resolved (__main__.ReviewerAgent.test_review_is_required_and_findings_must_be_resolved) ... ok
+test_K166 (__main__.SearchData.test_K166) ... ok
+test_existing_rankers_weight_position_by_impressions (__main__.SearchData.test_existing_rankers_weight_position_by_impressions) ... ok
+test_script_writes_csv_and_json_and_needs_a_source (__main__.SearchData.test_script_writes_csv_and_json_and_needs_a_source) ... ok
+test_serp_positions_read_only_this_topic (__main__.SearchData.test_serp_positions_read_only_this_topic) ... ok
+test_step_is_required_and_locked (__main__.SearchData.test_step_is_required_and_locked) ... ok
+test_topic_filter_needs_all_own_words_or_a_phrase (__main__.SearchData.test_topic_filter_needs_all_own_words_or_a_phrase) ... ok
+test_owner_row_keeps_its_limit (__main__.SectionRead.test_owner_row_keeps_its_limit) ... ok
+test_section_goes_to_its_row_and_raises_the_limit (__main__.SectionRead.test_section_goes_to_its_row_and_raises_the_limit) ... ok
+test_sections_split_and_counted (__main__.SectionRead.test_sections_split_and_counted) ... ok
+test_unsplit_blob_is_not_used (__main__.SectionRead.test_unsplit_blob_is_not_used) ... ok
+test_low_limit_warns_until_reason (__main__.SectionReadCheck.test_low_limit_warns_until_reason) ... ok
+test_missing_section_read_warns (__main__.SectionReadCheck.test_missing_section_read_warns) ... ok
+test_bad_input_gives_a_message (__main__.SiteAudit.test_bad_input_gives_a_message) ... ok
+test_cloudflare_email_link_is_kept_but_not_counted (__main__.SiteAudit.test_cloudflare_email_link_is_kept_but_not_counted) ... ok
+test_compare_lists_the_biggest_gap_first (__main__.SiteAudit.test_compare_lists_the_biggest_gap_first) ... ok
+test_missing_seomator_names_the_install_steps (__main__.SiteAudit.test_missing_seomator_names_the_install_steps) ... ok
+test_skill_and_registry_name_the_script (__main__.SiteAudit.test_skill_and_registry_name_the_script) ... ok
+test_summary_orders_weakest_first_and_fails_by_weight (__main__.SiteAudit.test_summary_orders_weakest_first_and_fails_by_weight) ... ok
+test_all_decided_passes (__main__.SourceLedger.test_all_decided_passes) ... ok
+test_changed_source_text_is_detected (__main__.SourceLedger.test_changed_source_text_is_detected) ... ok
+test_page_furniture_dropped_and_paragraphs_joined (__main__.SourceLedger.test_page_furniture_dropped_and_paragraphs_joined) ... ok
+test_unknown_rule_short_skip_and_new_fail (__main__.SourceLedger.test_unknown_rule_short_skip_and_new_fail) ... ok
+test_unread_paragraph_fails (__main__.SourceLedger.test_unread_paragraph_fails) ... ok
+test_missing_gpt_component_fails (__main__.SourceTrace.test_missing_gpt_component_fails) ... ok
+test_new_patent_without_rule_fails (__main__.SourceTrace.test_new_patent_without_rule_fails) ... ok
+test_real_map_is_complete (__main__.SourceTrace.test_real_map_is_complete) ... ok
+test_untraced_u_rule_fails (__main__.SourceTrace.test_untraced_u_rule_fails) ... ok
+test_gate_needs_competitor_read_and_centerpiece_steps (__main__.StepIds.test_gate_needs_competitor_read_and_centerpiece_steps) ... ok
+test_can_question_rule_names_its_exception (__main__.TranscriptRegistry.test_can_question_rule_names_its_exception) ... ok
+test_every_lecture_1_to_85_has_rules (__main__.TranscriptRegistry.test_every_lecture_1_to_85_has_rules) ... ok
+test_every_lecture_has_a_transcript (__main__.TranscriptRegistry.test_every_lecture_has_a_transcript) ... ok
+test_map_builder_writes_the_layout_column (__main__.TranscriptRegistry.test_map_builder_writes_the_layout_column) ... ok
+test_new_methodology_rules_are_review_rules_on_the_right_path (__main__.TranscriptRegistry.test_new_methodology_rules_are_review_rules_on_the_right_path) ... ok
+test_facts_box_uses_the_class_root_attributes (__main__.Universal.test_facts_box_uses_the_class_root_attributes) ... ok
+test_facts_box_without_root_attributes_takes_common_facts (__main__.Universal.test_facts_box_without_root_attributes_takes_common_facts) ... ok
+test_no_company_brand_in_the_skill (__main__.Universal.test_no_company_brand_in_the_skill)
+A guard: no client's brand, staff or domain in the skill's instructions, rules, references or scripts. ... ok
+test_no_niche_hard_coded_in_script_logic (__main__.Universal.test_no_niche_hard_coded_in_script_logic)
+2026-10-27 (the user: 'universal niche hona chahiye'): validate_map's A33w accepted /trips/ URLs as money pages. ... ok
+test_place_condition_needs_its_measure_not_always_altitude (__main__.Universal.test_place_condition_needs_its_measure_not_always_altitude) ... ok
+test_root_first_link_uses_the_sites_own_money_prefix (__main__.Universal.test_root_first_link_uses_the_sites_own_money_prefix) ... ok
+test_section_read_and_verb_lists_are_not_travel_only (__main__.Universal.test_section_read_and_verb_lists_are_not_travel_only) ... ok
+test_builder_writes_the_fifth_column (__main__.VisualSemantics.test_builder_writes_the_fifth_column) ... ok
+test_chart_query_needs_chart_L63_03 (__main__.VisualSemantics.test_chart_query_needs_chart_L63_03) ... ok
+test_claim_value_outside_home_needs_declared_use_U50 (__main__.VisualSemantics.test_claim_value_outside_home_needs_declared_use_U50) ... ok
+test_clean_visuals_pass (__main__.VisualSemantics.test_clean_visuals_pass) ... ok
+test_conditioned_value_needs_its_conditions_U48 (__main__.VisualSemantics.test_conditioned_value_needs_its_conditions_U48) ... ok
+test_head_term_article_needs_facts_box_too (__main__.VisualSemantics.test_head_term_article_needs_facts_box_too) ... ok
+test_held_or_unknown_value_never_shown (__main__.VisualSemantics.test_held_or_unknown_value_never_shown) ... ok
+test_image_file_name_alt_and_qualifier (__main__.VisualSemantics.test_image_file_name_alt_and_qualifier) ... ok
+test_lecture_rules_untouched (__main__.VisualSemantics.test_lecture_rules_untouched) ... ok
+test_link_in_visual_fails (__main__.VisualSemantics.test_link_in_visual_fails) ... ok
+test_none_needs_a_reason_and_faqs_container_is_none (__main__.VisualSemantics.test_none_needs_a_reason_and_faqs_container_is_none) ... ok
+test_package_page_needs_facts_box (__main__.VisualSemantics.test_package_page_needs_facts_box) ... ok
+test_row_without_visual_fails (__main__.VisualSemantics.test_row_without_visual_fails) ... ok
+test_sc_row_gets_no_table_L43_05 (__main__.VisualSemantics.test_sc_row_gets_no_table_L43_05) ... ok
+test_table_needs_columns_and_surrounding_sentences_L14_02 (__main__.VisualSemantics.test_table_needs_columns_and_surrounding_sentences_L14_02) ... ok
+test_value_without_unit_fails (__main__.VisualSemantics.test_value_without_unit_fails) ... ok
+test_visual_never_restates_the_plan (__main__.VisualSemantics.test_visual_never_restates_the_plan) ... ok
+test_a_pattern_is_not_the_reason (__main__.WhyRankAndLanguage.test_a_pattern_is_not_the_reason) ... ok
+test_builder_writes_why_they_rank_and_simple_language_rule (__main__.WhyRankAndLanguage.test_builder_writes_why_they_rank_and_simple_language_rule) ... ok
+test_complete_analysis_passes (__main__.WhyRankAndLanguage.test_complete_analysis_passes) ... ok
+test_every_core_system_for_every_competitor (__main__.WhyRankAndLanguage.test_every_core_system_for_every_competitor) ... ok
+test_gap_needs_action_and_real_home (__main__.WhyRankAndLanguage.test_gap_needs_action_and_real_home) ... ok
+test_half_analysis_fails_without_declared_competitors (__main__.WhyRankAndLanguage.test_half_analysis_fails_without_declared_competitors) ... ok
+test_language_read_is_required (__main__.WhyRankAndLanguage.test_language_read_is_required) ... ok
+test_links_are_never_estimated (__main__.WhyRankAndLanguage.test_links_are_never_estimated) ... ok
+test_map_builder_writes_the_sheet (__main__.WhyRankAndLanguage.test_map_builder_writes_the_sheet) ... ok
+test_map_why_rank_homes_are_nodes (__main__.WhyRankAndLanguage.test_map_why_rank_homes_are_nodes) ... ok
+test_missing_analysis_fails (__main__.WhyRankAndLanguage.test_missing_analysis_fails) ... ok
+test_pass_evidence_must_point_somewhere (__main__.WhyRankAndLanguage.test_pass_evidence_must_point_somewhere) ... ok
+test_simple_language_target (__main__.WhyRankAndLanguage.test_simple_language_target) ... ok
+test_source_must_exist (__main__.WhyRankAndLanguage.test_source_must_exist) ... ok
+test_steps_include_why_they_rank (__main__.WhyRankAndLanguage.test_steps_include_why_they_rank) ... ok
+test_typed_language_values_fail (__main__.WhyRankAndLanguage.test_typed_language_values_fail) ... ok
+test_unknown_system_fails (__main__.WhyRankAndLanguage.test_unknown_system_fails) ... ok
+test_a_later_phase_stays_locked_until_close (__main__.Workflow.test_a_later_phase_stays_locked_until_close)
+U-209: every step of B1 recorded is not enough: `next` points to `close`, never to a B2 step. ... ok
+test_a_removed_step_text_is_caught (__main__.Workflow.test_a_removed_step_text_is_caught) ... ok
+test_a_shared_check_is_caught (__main__.Workflow.test_a_shared_check_is_caught) ... ok
+test_at_most_four_competitors_and_cited_section_read (__main__.Workflow.test_at_most_four_competitors_and_cited_section_read)
+2026-10-30, user approved: at most 4 competitors read in full; an AI Overview cited URL is read at its cited ... ok
+test_check_takes_one_path (__main__.Workflow.test_check_takes_one_path) ... ok
+test_close_runs_the_checks_in_code (__main__.Workflow.test_close_runs_the_checks_in_code) ... ok
+test_every_required_step_is_in_one_phase (__main__.Workflow.test_every_required_step_is_in_one_phase) ... ok
+test_every_rule_is_shown_at_a_working_step (__main__.Workflow.test_every_rule_is_shown_at_a_working_step)
+2026-10-30: 117 brief and 49 map rules (10 expert rules on the map) were printed only in the final review's list, ... ok
+test_final_review_lists_every_rule_of_the_path (__main__.Workflow.test_final_review_lists_every_rule_of_the_path) ... ok
+test_koray_and_expert_are_checked_apart (__main__.Workflow.test_koray_and_expert_are_checked_apart)
+2026-10-30: Koray's rules and the AIO / LLM expert layer are checked in separate passes, never one mixed list. ... ok
+test_next_names_the_first_missing_step (__main__.Workflow.test_next_names_the_first_missing_step) ... ok
+test_no_line_step_or_rule_is_left_out (__main__.Workflow.test_no_line_step_or_rule_is_left_out) ... ok
+test_one_read_pass_K231 (__main__.Workflow.test_one_read_pass_K231) ... ok
+test_skill_asks_three_paths (__main__.Workflow.test_skill_asks_three_paths) ... ok
+test_skill_description_fits_the_upload_limit (__main__.Workflow.test_skill_description_fits_the_upload_limit)
+2026-10-20: the three-path description grew to 1,300 characters; a skill upload takes at most 1,024. ... ok
+test_skill_md_matches_the_paths (__main__.Workflow.test_skill_md_matches_the_paths) ... ok
+test_step_5_is_split_and_numbered_once (__main__.Workflow.test_step_5_is_split_and_numbered_once)
+2026-10-30: brief Step 5 printed as one 105K-character block, 5.12 was used twice, and the writer cell came after ... ok
+test_step_rules_file_names_real_rules_and_steps (__main__.Workflow.test_step_rules_file_names_real_rules_and_steps) ... ok
+test_step_shows_its_rules_and_only_its_path (__main__.Workflow.test_step_shows_its_rules_and_only_its_path) ... ok
+test_why_they_rank_waits_for_the_gpt_outputs (__main__.Workflow.test_why_they_rank_waits_for_the_gpt_outputs)
+brief 3.0c needs every GPT output in the ledger; since 2026-11-13 it is phase B8, after the twelve research steps. ... ok
+test_apostrophes_are_not_quotes (__main__.WriterCell.test_apostrophes_are_not_quotes) ... ok
+test_builder_puts_the_writer_cell_in_the_methodology_column (__main__.WriterCell.test_builder_puts_the_writer_cell_in_the_methodology_column) ... ok
+test_cell_longer_than_its_section_fails (__main__.WriterCell.test_cell_longer_than_its_section_fails) ... ok
+test_clean_writer_cells_pass (__main__.WriterCell.test_clean_writer_cells_pass) ... ok
+test_competitor_read_must_be_complete (__main__.WriterCell.test_competitor_read_must_be_complete) ... ok
+test_full_entity_repeated_in_a_cell_fails (__main__.WriterCell.test_full_entity_repeated_in_a_cell_fails) ... ok
+test_model_sentence_fails_but_fixed_value_passes (__main__.WriterCell.test_model_sentence_fails_but_fixed_value_passes) ... ok
+test_passage_value_must_reach_the_writer_cell (__main__.WriterCell.test_passage_value_must_reach_the_writer_cell) ... ok
+test_row_without_writer_cell_fails (__main__.WriterCell.test_row_without_writer_cell_fails) ... ok
+test_same_data_point_in_two_rows_fails (__main__.WriterCell.test_same_data_point_in_two_rows_fails) ... ok
+test_same_sentence_in_two_rows_fails (__main__.WriterCell.test_same_sentence_in_two_rows_fails) ... ok
+test_sixth_question_on_natural_english (__main__.WriterCell.test_sixth_question_on_natural_english) ... ok
+test_boundary_naming_a_table_is_not_a_table_request (__main__.WriterInstructions.test_boundary_naming_a_table_is_not_a_table_request) ... ok
+test_bridge_must_be_last (__main__.WriterInstructions.test_bridge_must_be_last) ... ok
+test_cell_longer_than_its_section_is_flagged (__main__.WriterInstructions.test_cell_longer_than_its_section_is_flagged) ... ok
+test_complete_row_passes (__main__.WriterInstructions.test_complete_row_passes) ... ok
+test_do_not_cover_and_section_terms_must_be_in_the_steps (__main__.WriterInstructions.test_do_not_cover_and_section_terms_must_be_in_the_steps) ... ok
+test_empty_boundary_entry_is_missing (__main__.WriterInstructions.test_empty_boundary_entry_is_missing) ... ok
+test_faqs_container_needs_no_boundaries (__main__.WriterInstructions.test_faqs_container_needs_no_boundaries) ... ok
+test_missing_boundary_entry (__main__.WriterInstructions.test_missing_boundary_entry) ... ok
+test_non_commodity_field_alone_is_not_enough (__main__.WriterInstructions.test_non_commodity_field_alone_is_not_enough) ... ok
+test_non_commodity_step_must_carry_the_field (__main__.WriterInstructions.test_non_commodity_step_must_carry_the_field) ... ok
+test_question_type_stays_first (__main__.WriterInstructions.test_question_type_stays_first) ... ok
+test_required_wording_is_not_a_verb_list (__main__.WriterInstructions.test_required_wording_is_not_a_verb_list) ... ok
+test_short_row_may_fold_boundaries (__main__.WriterInstructions.test_short_row_may_fold_boundaries) ... ok
+test_word_limit_must_be_in_the_steps (__main__.WriterInstructions.test_word_limit_must_be_in_the_steps) ... ok
+
+----------------------------------------------------------------------
+Ran 343 tests in 21.367s
+
+OK

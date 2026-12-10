@@ -1,0 +1,29 @@
+{
+ "tasks": [
+  {
+   "result": [
+    {
+     "model": "chatgpt",
+     "items": [
+      {
+       "type": "chat_gpt_text",
+       "markdown": "Mera Peak is 6,476 m high. Autumn is best.",
+       "annotations": [
+        {
+         "title": "a",
+         "url": "https://a.com/mera",
+         "text": "Mera Peak is 6,476 m high."
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://a.com/mera"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+# 23-Lecture 23 - Contextual Connections and Bridges (Clickability) (5 Min.)
+
+[00:00] Hello, welcome to the 23rd lecture. In this lecture we will talk about the contextual connection.
+[00:06] The contextual connections that we have, they provide a kinds of bridge and reasoning between
+[00:11] two different articles. If your internal links do not have any kinds of relevance or logic
+[00:17] or credibility based on the users, it means that you won't pass page rank and you won't
+[00:22] pass relevance. If you change your internal links, but still the search engine crawlers
+[00:27] don't change their crawling behaviors, it means that search engine actually ignores
+[00:32] your specific internal links. You can even use your homepage to understand it. If you
+[00:37] change the links on your homepage, but still the search engine doesn't crawl these things
+[00:41] as it should be, it means that actually they are changed, they don't list on your internal
+[00:45] links that much. And it also, it can also happen that if you are linking somewhere
+[00:50] just for linking purposes. Most of the time I use a single link under a specific
+[00:56] heading. I always put distance between the internal links and most of the time from this
+[01:02] specific top part, I don't link that much. If I do that, it means that some other web
+[01:07] pages will be doing the same and there is a strong lexical relation between them.
+[01:12] It means that also that part is important in our information tree. It will be gathering
+[01:17] all the page rank and according to our prioritization, it will be directing it back. So imagine that
+[01:23] all the countries that we write and all the countries that we create topical maps for
+[01:28] or semantic content networks for, they link to the article of countries in Europe. There,
+[01:35] let's say you want to rank higher for Germany. It means that from this article you will be
+[01:40] linking first the Germany, which means that you will be taking most of the attention from
+[01:45] search engine and you will redirect it. Let's say this is the web page that we use as
+[01:50] a kinds of grouper, as in the lexical relations, as a hypernym. In this case, let's say every
+[01:57] web page direct the links here with the European countries, countries in Europe or this type
+[02:03] of phraseifications or different types of taxonomies and secondances. Then from here,
+[02:08] if you want to rank higher for a specific country, you can directly link back from
+[02:12] the top. If a country is less important, you can link from the bottom or you might
+[02:17] not link at all. This way, we are able to actually configure our semantic content network
+[02:22] further to distribute the relevance focus of the main semantic main focus of the semantic
+[02:27] content network and overall relevance as well. After that, for a while, we don't get that much
+[02:32] actual internal links because in a content brief, the most important part is actually the first
+[02:38] nine and the 10 eating parts. If this part is good enough and quality enough, the rest doesn't
+[02:46] have to be quality in an actual way too. I can tell that if your bottom part of the article is
+[02:51] least quality, it's not that much important. If you don't have enough budget or expertise,
+[02:56] be sure that you write the top section in a really quality way, the middle and the bottom
+[03:01] ground or the bottom sections, they can be least quality. In the same way, we go to the other
+[03:06] internal links and these other internal links, again, they are connected to our source context.
+[03:10] First, we link to the language schools because it's the most important visa for us for this
+[03:15] country. Then we go to the places to visit and visit context is here important than the economy.
+[03:20] Inside the economy, we also have things like, let's say, per capita currency GDP and the
+[03:26] happiness or human development index because we keep economy section a little bit bigger because
+[03:32] here actually, we will be connecting everything to the living there, immigrating there, working
+[03:37] there or finding business opportunities in this specific area. As I say, every subsection here
+[03:44] is slightly related to economy but also some other parts as well. With that said, in the bottom part,
+[03:52] most of the internal links, they are actually coming to do at the bottom part. There is not
+[03:56] that much distance and we use lower, let's say, heating levels here to decrease the prominence
+[04:01] of these links. Here, we actually use mostly H2s and put more distance and add more related
+[04:07] questions because these are more important, let's say, attributes for us. If I move on to the
+[04:12] next content brief, you will realize that the Berlin Language Schools is actually linking
+[04:18] this content brief and from here, we also link to the life in Germany or Germany working opportunities
+[04:25] and we do it actually from the bottom and we put just two internal links, not that much because
+[04:29] page length per link or relevance per link, we try to increase the weight of the link. If you
+[04:35] link too much, it means that you are not linking that much anymore. Of course, in these
+[04:39] sub-sections too, we have different types of question orders, question types, and pirateizations
+[04:44] based on these specific parts. Basically, we have chosen a kinds of query here, we ask the
+[04:49] question for that at the internal link, then we expanded it further even in this area more and
+[04:54] more. You should also understand that if I ask too many questions for a specific attribute,
+[04:59] it means that that attribute is really important for our topical map and I will need to add more
+[05:05] internal links for that area too. In the next lecture, we will focus on these type of
+[05:11] colorizations and these type of screen shots, then things will be more fun.

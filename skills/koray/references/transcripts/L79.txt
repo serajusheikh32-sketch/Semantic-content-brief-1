@@ -1,0 +1,107 @@
+# 79-Lecture 79 - Contextual Domains and Layers in Answer Construction (11 Min.)
+
+[00:00] Hello, this is the seventh and ninth lecture of the Semantic SEO course. And in this lecture, we will examine one more article, and then one more, and then we will be ending the fundamentals section together.
+[00:11] So this is a boolean question. Directly it appears in our macro context as it appears in this area too. And you already remember actually our article methodology in this section to reasons, importance, popularity, or general summary, etc.
+[00:26] And in this part, we actually examine and direct the definition by telling that is it bad or good for us by using the specific word in this section or wording in our macro context.
+[00:38] Then we also tell that is not bad for you even has positive benefits for healthy individuals. The thing here is that we could directly tell that it is actually good.
+[00:48] But then actually we will be a little bit more distant from this specific, let's say, vocabulary. The query vocabulary and the document vocabulary, they should be aligning with each other.
+[00:57] That's why first we tell not bad to be able to use the bad. Then we even talk about the positive benefits and healthy individuals, let's say, or telling that positive effects and the healthy effects.
+[01:10] So it is popular as 79% of people in one survey stated that they prefer to drink cold water, which actually focuses on the popularity section in this area.
+[01:21] And it's filling and it gives the feeling of refreshment. And this is one of the reasons in this part.
+[01:29] And here we tell several studies have suggested that it helps boost metabolism, right, assist weight loss and help boost low blood pressure.
+[01:39] If you remember, all these things actually are already used in our benefits of water article as well. And one more time it is connected to water, but in this time we are using this specific cold adjective.
+[01:49] We will be focusing on the images later, but as you realize here, we have our brand inside the arc, let's say, the eyes, but it's an arctic water brand and there is a drinker and this is the drink.
+[02:04] So always we have actually kinds of flow in our images with the central objects as well. Cold water does have downsides for those with certain medical conditions that could be taken into consideration.
+[02:16] Because when we tell is it bad or good, since according to the conditions it will be changing, we will need to explain these conditions as well.
+[02:24] While doing that, we will need to give certain types of factors. For instance, weaker immunity for those who already have weaker immune systems can exacerbate cold stress for those in emergency situations struggling to keep their core body temperature up.
+[02:42] And despite the complications of drinking cold water, social and cultural values, as well as personal preferences, which are factors, play a big part.
+[02:51] Here we have an expert, Julia Matthews, who serves as an associate dean at the College of the Health of the University of Utah, said that cold water always tastes better to people.
+[03:03] Dr. Carol Tellware of KU Leuven in Belgium, probably this U means a university, found that cold temperature masks bad taste, which may take the drinking cold water more appealing at that time.
+[03:16] So we give even multiple quotes or, let's say, resources or evidences to state an advantage for that.
+[03:25] When we look into the next section, you will realize that we are using these specific parts.
+[03:30] And if you continue by asking what are the risks and disadvantages of drinking cold water, and you remember why we have used both of these wording, it's coming from our queries, you will realize that directly we are giving certain types of parts, but these always with a certain type of, let's say, template.
+[03:51] For instance, we use heat words directly by marking them, like nasal mucus thickening, then always a study, again, something, a kind of risk or disadvantage, a study, risk of disadvantage, study, risk or disadvantage, study.
+[04:07] It always goes like that.
+[04:09] You can imagine that these are like single word sentences or single concept sentences.
+[04:15] If we finish it like here, it means that this is one of the risks, then we actually give the evidence for that.
+[04:21] And it always continues in that system.
+[04:24] We mentioned the cold citrus one more time with a different type of research and the study, which shows the richness of this specific content.
+[04:31] And one more thing is whenever we use the word cold, the thing that you will need to understand that all the specific numbers, they will need to be about Fahrenheit or the Celsius, like liters, cups, gallons.
+[04:45] This time we use Celsius mainly, then we turn it back to Fahrenheit.
+[04:50] I believe in the United States Fahrenheit has been used more, but in Europe I believe Celsius has been used more.
+[04:56] One more time we have women, men and different types of percentages together with all these sections too.
+[05:03] If you go to the further section, which body part can be affected by cold water?
+[05:09] In this case actually we use the specific parts one more time.
+[05:14] We give an answer, then we give a study, answer, study, answer, study, answer, study, or let's say declaration, evidence, declaration, evidence.
+[05:25] It goes like that.
+[05:26] And again, we have numeric values.
+[05:28] Whatever we put in this part, we directly have all these things in these areas too.
+[05:32] This is a unique image one more time.
+[05:34] And which body parts can be affected by cold water?
+[05:37] What are the risks and disadvantages of drinking cold water?
+[05:39] We ask both of the questions here.
+[05:41] Here we give the body parts, here we give the risks.
+[05:44] And we always use this type of visual communication with a certain type of let's say, search engine understanding.
+[05:51] And it is for another, let's say, lecture.
+[05:56] If you look at through these parts, let's read brain and nervous system, which we always mention as the brain functions.
+[06:03] Dr. P. Maxson at the University Hospital in Uppsala, Sweden found that drinking cold water can lead to the sudden headaches.
+[06:13] And Dr. David Schulz of a specific important place warns that if one is suffering from the heat exhaustion,
+[06:23] ice cold water can trigger a nervous system response that leads to the loss of consciousness.
+[06:28] So there are different types of effects on different types of body parts.
+[06:32] And we give evidences and the variations of them as well.
+[06:35] And another important thing here is that we don't directly tell cold water, but also we tell ice cold water,
+[06:41] which is a type of water as well.
+[06:43] Because we can replace the cold water with ice water by telling that, can you drink ice water?
+[06:49] By assuming that ice water also will be the cold water, even if they are not the same thing.
+[06:57] If we look at here, why do my teeth hurt when I drink cold water?
+[07:01] Your teeth, we tell here because here we have mine and opposite is yours,
+[07:05] hurt when you drink cold water if they are already sensitive as a result of other dental problems that have left nervous exposed.
+[07:12] Experts at, again, somewhere, somewhere, company that specializes in dental products
+[07:18] explain that the loss of the protective animal, blah, blah, blah.
+[07:21] In this part, telling this section is important too, because you will need to connect this company back to your context.
+[07:28] Here we have dental problems. Here we have dental products which are completing each other.
+[07:33] So you will need to pay attention to these anchor segments as much as possible.
+[07:38] If we ask this question, what are the benefits of drinking water?
+[07:41] One more time we actually use increased, boosted or improved.
+[07:45] Always we use the same ED section directly and we give the studies one more time.
+[07:50] Declaration, evidence, declaration, evidence.
+[07:53] And always we use different types of your measurement units, percentages or different types of, let's say, the temperature decrease as well.
+[08:04] And we have it inside this image too.
+[08:06] Then we have a boolean question, does drinking cold water help you lose weight?
+[08:10] Drinking cold water does help you lose weight because it increases your metabolism,
+[08:14] helps you feel more stated, satiated, improves performance during exercise,
+[08:19] by keeping your core body temperature down and minimizing sweating.
+[08:22] When asking does drinking cold water burn calories, we can point to the X study, Y study,
+[08:28] and this is likely because the body had to work harder to warm the water body temperature,
+[08:33] thus increasing the calorie burn.
+[08:35] But at the same time, since there are some other types of researches,
+[08:39] we try to actually give a diverse perspective here as much as possible, we can tell.
+[08:45] And this time, since there is not a really good consensus here, we give overall answer.
+[08:51] But when it comes to here, we directly tell you, no, is drinking cold water good for high blood pressure?
+[08:56] No, drinking cold water is not good for high blood pressure.
+[08:59] And then from here we continue like that and this is a scientific,
+[09:04] a kind of scientific chart that shows the effect of cold and the warm water on female and the male body.
+[09:11] Most of the time, I believe, you are realizing that all these things are manual.
+[09:16] We don't use any automation, even just like two minutes ago someone asked me,
+[09:22] how do you do all these things manually? Don't you use any automation?
+[09:26] How do you find unique topics all the time?
+[09:28] And how do you find which research or which consensus should be used?
+[09:31] How to do it in a manual way?
+[09:35] To be honest, the best way for doing these things in a manual way is
+[09:39] understanding the search engine and loving the organization of information.
+[09:43] And you will need to love thinking a lot.
+[09:46] And lastly, here, one more time, how much water should I drink?
+[09:50] A day section has been linked properly.
+[09:52] And as you see, it seems directly natural.
+[09:54] We don't think from the first word.
+[09:56] And once we link it, just around that specific link,
+[10:00] we see that actually certain types of related words, studies, evidences, or milliliters or milligrams.
+[10:07] And in this part directly, the drinking hot water has been linked.
+[10:11] One more time, we ask which one is best for the body, cold water or the warm water,
+[10:16] which warm water has been used in the images as well and in the queries too.
+[10:21] And here we use warm and hot water in a replaceable way for each other.
+[10:26] So this lecture is already too long.
+[10:28] So I will end it here.
+[10:30] And in the next lecture, we will examine the drinking hot water.
+[10:33] And from there, we are ending the fundamentals.
+[10:35] Thank you.

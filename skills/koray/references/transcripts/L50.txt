@@ -1,0 +1,44 @@
+# 50-Lecture 50 - Structuring Context with Macro and Micro Semantics (4 Min.)
+
+[00:01] Hello, this is the 15th lecture of the Semantic SEO course. In this lecture, we will continue
+[00:07] to examine the specific contextual substructure that we created in this area. So, last time
+[00:13] we checked this part and once we finish our specific main content, we start to create a
+[00:17] contextual border one more time. We put 1H2. Once we put it, we tell the person to give
+[00:23] all the books or the scientists with their quotes and etc. Then again, one more time
+[00:28] we tell the person to use the milligrams and describe the electrolytes connection to
+[00:32] direct the water intoxication. Then we try to give a kind of connection from these events
+[00:39] and from there we go to the actual calculation of the... continue to describe it further
+[00:44] after the military training or some other things. If you continue to talk about something
+[00:48] else, the subsection will be too irrelevant. That's why important but also least relatively
+[00:53] least important attribute. It comes at the end with an instruction list and the instruction
+[00:58] definition. Any instruction that we are giving here for the treatment, it will be touching
+[01:03] one of these symptoms one more time. So, basically at the end of the article, again
+[01:07] one more time, we are actually touching the most important part. So, last lecture
+[01:12] we actually talk about, sorry for this, we talk about the distribution of the contextual
+[01:19] domains inside an article. There is one more thing. When we check the articles,
+[01:23] you will realize that the specific context terms in the macro context directly in the
+[01:28] H1, they will be appearing web page site. But some other words or some other contextual
+[01:34] vectors that appears around the nausea, I guess vomiting, headaches, fatigue or color
+[01:40] of the urine. Whenever we talk one of these things, the words that appear in this part,
+[01:46] they won't be appearing in the next one. But there is always a specific context term
+[01:52] that will always be flowing in the web page. It will be about drinking too much water.
+[01:58] So basically, we are using this context term and in every subsection, we slightly talk about
+[02:04] something else together with this. The color of urine won't be mentioned in a low blood
+[02:09] sugar for instance or even if it is mentioned, there will be some other words that appear
+[02:12] in this area but they won't be appearing in this part. This is actually called in
+[02:17] two ways. One of them is statistical linguistics. Another one is actually distributional, if
+[02:26] I can write it correctly, semantics. If you are able to use these two things, it will
+[02:31] be easier for you because in my ranking algorithm examination, I directly told that there are
+[02:36] two types of ranking algorithms. One is coming from the quantities, the other one is coming
+[02:41] from the qualities or qualitatives. And usually checking the quantity is easier than the quality.
+[02:48] So the first initial and the better rankings, it can come with the usage of the proper distributional
+[02:54] semantics. That's why finding the most important context terms for these subsections in the
+[03:00] context of drinking too much water but not the drinking water, drinking too much water.
+[03:05] In this context, if you are able to find the most relevant specific concepts for this,
+[03:09] it will be really useful. Years ago, when I didn't have this level of, let's say, experience,
+[03:16] I was using Word2Vec or related words or different types of systems to find these things. But
+[03:22] after a point, you will start to realize all these specific connections and you will
+[03:27] start to sense it. And for the last four years, I don't use any tool. One more thing
+[03:32] is any of these questions, they don't come from people asking questions. We try to trigger
+[03:37] new questions. We don't repeat the existing ones. Okay, so for the next few more lectures,
+[03:44] we will see actually more content briefs, then we will look at the articles directly. Thank you.

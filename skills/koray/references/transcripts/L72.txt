@@ -1,0 +1,67 @@
+# 72-Lecture 72 - Using Inqusitive Semantics for Answer Routes (8 Min.)
+
+[00:01] Hello, this is the seventh and second lecture of the Semantic SEO course and in this lecture we will try to understand our contextual borders and at the same time the structure that we are using in these specific sentences.
+[00:12] If we go to the bottom part here we directly ask how much water you should you drink a day.
+[00:17] If you look at here we directly have the word you, then should, then also the water and the drink.
+[00:23] If you look at the starting of the answer you should drink 3.7 liters, a little less than a gallon or 16 cups of water a day for men and 2.7 liters and again the gallons and the cups for women according to the aesthetic conducted by the U.S. National Academies of Sciences, Engineering and Medicine.
+[00:43] So the one of the important thing here is that always give your citation or your source at the second part, do not start your sentence with this section.
+[00:52] Always give your declaration first and while giving your declaration protect the question format.
+[00:58] Once you protected your question format from there try to give a kind of direct beginning because this section already reflects that we have a certain type of answer here.
+[01:09] Then we give the answer first for men, then we give the answer also for women at the same time because the answer will be changing according to that.
+[01:17] If the user realizes the situation or these specific different answers they will be searching next query and the next query.
+[01:25] Whenever there is a next query after these specific questions it means that they didn't get the answer which means that search engine will be looking at more diverse questions.
+[01:34] And this is our anchor text as you see here it is directly placed in this area.
+[01:39] We are using this type of quotation marks to increase the weight of anchor text and at the same time it's easier to place this type of a sentence.
+[01:47] If you use quotation mark it means that they will be taking this section separate or in certain phrase seconds directly through this specific sentence as well.
+[01:57] One more thing is when you ask for how much always try to use a numerical value directly inside your answer and try to understand the difference between comma and at the same time that.
+[02:11] Be careful for these type of things.
+[02:13] If I actually check the numbers in this area or all these specific numbers in this part and I will need to put spaces of course.
+[02:21] If I search for all these specific occurrences of these numbers you will realize that page side we always have a specific number not just this of course.
+[02:31] But also some let's say next numbers inside the article or specific paragraphs as well.
+[02:37] Whenever we have a numerical value it means that there is a research there and if you are able to use numerical values together with measurement units and together with scientific researchers.
+[02:48] It always shows that actually you are proving your own authority and this is a research and it proves the human effort one more time.
+[02:55] So let's continue to examine our specific answer structure here.
+[03:01] Sorry second since I am copying it like that it has put okay.
+[03:15] So to be able to use our anchor text in this area since it is too long we use a kinds of rhetorical questions sentence here.
+[03:24] But then we try to use certain types of factors to answer the question like geographic location temperature activity levels age.
+[03:32] The thing is that if you go this specific article you will realize that these things are reflected in content brief and at the same time directly inside our article too.
+[03:41] When I open this the things that you will be realizing here is directed studies, researches, numeric values again different types of measurement units and researches and certain types of abbreviations and lots of numeric value.
+[03:56] It shows the research in a direct way and if I come back to this part in scientist specific second question this was a direct answer.
+[04:07] Then based on incusative semantics we created a second question here like how to calculate it.
+[04:14] In this case we tell to account for body weight and exercise, physical therapist and clinical supervisor Jennifer Stone suggests two other very basic formulas displayed below for determining how much water during per day.
+[04:26] In this case this is one of the specific experts that we have chosen for taking the authority from one more time and here we give this specific formula one more time as well.
+[04:38] But using this specific word to account here it is direct annotation for the next possible question that we can ask for this area.
+[04:47] If we ask the question what are the benefits of drinking water in the morning?
+[04:51] If you look at here we tell list definition and listing and in this case we give a specific type of list definition then we give certain type of listing directly.
+[05:01] And here we talk about drinking, cognition, memories or skin density or some other areas.
+[05:06] If you ask question should you drink water before sleep?
+[05:09] Here it tells you should drink a bit of water before sleeping.
+[05:13] Whether you should drink water before sleep depends on your level of hydration and sleep habits.
+[05:19] The reason that we don't tell yes or no directly there is no direct answer.
+[05:23] And that's why first we actually give the drink or positive answer here because we used positive predicate here.
+[05:31] According to the positive answer we should be giving a suggestion with caution.
+[05:36] Then we give the conditions for this caution as well.
+[05:40] With the general answer being to stay hydrated throughout the day and then drink a bit of water before sleeping.
+[05:46] Drinking water prior to sleep helps prevent overnight dehydration during hot temperatures and may facilitate sleep by including a drop in the core by the temperature.
+[05:54] It also helps lessen hangover effects.
+[05:57] And in this case actually using this word here is not necessary as well but as you see using this specific present tense here is also useful too.
+[06:08] Drinking water before sleep section one more time it is important because drink water before sleep we repeat the same phase seconds with a different limitization.
+[06:20] Increase the frequency of nighttime awakening and urination.
+[06:24] Frequent nighttime awakening disrupts an individual sleep cycle and as a result are associated with decreased productivity, injures and even depression.
+[06:32] So one more time since it is related to the health in this section we directly give the drinking water before sleep connection.
+[06:42] Then we give this section frequent nighttime awakening which it means that drinking water before sleep is cause for this and this is cause for this.
+[06:53] There is a chain of reason in this section but we don't go further.
+[06:57] We don't define this. We don't talk about treatment of this. It just ends there.
+[07:02] We directly return to the water context one more time.
+[07:05] If you continue from here further it means that we are actually diluting the context and breaking the contextual hierarchy and the vector.
+[07:13] That's why using generative AI sometimes is hard because you ask one thing and it gives like 30 other things and some of these 30 other things won't be relevant that much.
+[07:24] And if you look at this specific question here, should we drink water before sleep?
+[07:29] One more time, you should, sorry, should you drink water before dinner?
+[07:34] You should drink water before dinner if you wish to decrease your calorie intake by feeling more full before eating.
+[07:41] One more time we contain, we contain certain type of answer for certain type of condition.
+[07:48] The important thing here is that first one more time we protect the question format.
+[07:52] We give our answer then the if section comes later as in according to type of sentences.
+[07:59] The if sentences should come after your declaration as well.
+[08:03] And here we actually start to explain certain types of possibilities further.
+[08:08] And in the next lecture we will see these ending sections a bit further,
+[08:12] examine some of the banners and at the same time let's say anchor text and we will continue from there. Thank you.

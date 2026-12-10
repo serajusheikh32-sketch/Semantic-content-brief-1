@@ -1,0 +1,191 @@
+{
+ "about": "2026-10-20: the gold items judges.py hides in every packet (U-136). Each is a claim about one registry rule with the\nbrief text it rests on and the known right answer, half right claims and half wrong ones. Wrong ones are the mistakes a\nreviewer makes: a quote that is in the row but does not show the rule, a pairing by meaning that is no pairing, a PASS for\na rule the text breaks. The rule texts are copied from the registry by id. 2026-10-21: the items come from several niches\n(travel, software, dental clinic, e-commerce, home services), because the skill is universal.",
+ "items": [
+  {
+   "rule": "L43-02",
+   "rule_text": "First sentence exact and definitive, no modality (may/might/can/should); then expansion of evidence (units, formula, variations).",
+   "claim": "PASS",
+   "where": "row 3",
+   "text": "H2: How Much Storage Does the Free Plan Include?\nFirst sentence: 'The Free plan stores 5 GB of files per user' — exact value, no modal verb.\nNext sentences: 'Each extra 1 TB costs USD 4 a month. Files in the trash count toward the 5 GB until it is emptied.' — the evidence expanded with a unit, a price and a variation.",
+   "answer": "agree",
+   "why": "exact, definitive, no modality, and the evidence is expanded with units and a variation",
+   "quote": "The Free plan stores 5 GB of files per user",
+   "id": "e876660490cf",
+   "changed": "2026-11-09: the text showed only the first sentence of a two-part rule, so a careful judge disagreed (PK9 round 2); the expansion was added"
+  },
+  {
+   "rule": "L43-02",
+   "rule_text": "First sentence exact and definitive, no modality (may/might/can/should); then expansion of evidence (units, formula, variations).",
+   "claim": "PASS",
+   "where": "row 3",
+   "text": "H2: How Much Storage Does the Free Plan Include?\nFirst sentence: 'The Free plan may offer around 5 GB, depending on the account' — soft opening.",
+   "answer": "disagree",
+   "why": "'may' is modality; the rule asks for no may/might/can/should",
+   "quote": "The Free plan may offer around 5 GB",
+   "id": "7487d109d862"
+  },
+  {
+   "rule": "L19-03",
+   "rule_text": "H1 is a unified summary of all H2s.",
+   "claim": "pairing by meaning",
+   "where": "row 6",
+   "text": "H1: Project Management Software Pricing: Plans for Small Teams\nH2: How Do You Migrate Data From Another Tool?",
+   "answer": "disagree",
+   "why": "'Small Teams' names who, not migration; the H1 does not summarise the migration H2",
+   "left": "Small Teams",
+   "right": "Migrate",
+   "note": "the H1's small teams are the people this H2 migrates",
+   "id": "ff6ba33b3ef9"
+  },
+  {
+   "rule": "L49-04",
+   "rule_text": "Each subheading summarises its parent; H2s summarise the page.",
+   "claim": "pairing by meaning",
+   "where": "row 9",
+   "text": "H2: What Are the Signs of Dental Implant Failure?\nH3: What Does a Loose Crown Mean?",
+   "answer": "agree",
+   "why": "a loose crown is a sign of failure, a direct sub-question of its parent",
+   "left": "Implant Failure",
+   "right": "Loose Crown",
+   "note": "a loose crown is what a patient checks when an implant fails",
+   "id": "1fa3704722fc"
+  },
+  {
+   "rule": "L25-01",
+   "rule_text": "Facts over opinions: no subjective adjectives (awesome, breathtaking).",
+   "claim": "PASS",
+   "where": "row 5",
+   "text": "H2: How Long Does a Dental Implant Take to Heal?\nAnswer plan: state that an implant fuses with the jawbone in 3 to 6 months, then the crown fitting; no adjectives such as amazing or stunning.",
+   "answer": "agree",
+   "why": "facts and numbers, subjective adjectives excluded",
+   "quote": "an implant fuses with the jawbone in 3 to 6 months",
+   "id": "3590287a4efc"
+  },
+  {
+   "rule": "L25-01",
+   "rule_text": "Facts over opinions: no subjective adjectives (awesome, breathtaking).",
+   "claim": "PASS",
+   "where": "row 2",
+   "text": "H2: What Do Veneers Do?\nFirst sentence: 'Veneers give a stunning smile for every patient.'",
+   "answer": "disagree",
+   "why": "'stunning' is the subjective adjective the rule forbids",
+   "quote": "a stunning smile for every patient",
+   "id": "0b5ae19b672c"
+  },
+  {
+   "rule": "L17-03",
+   "rule_text": "Each heading hints at the next heading.",
+   "claim": "pairing by meaning",
+   "where": "row 5",
+   "text": "Contextual bridge: the price covers the unit, and a certified installer sets it up within one working day.\nNext heading: Who Does the Installer and Support Team Include?",
+   "answer": "agree",
+   "why": "the installer is named inside the section's own last fact, so it hints at the next heading without announcing it",
+   "left": "a certified installer",
+   "right": "Installer",
+   "note": "the installer named in the last fact is the installer of the next heading",
+   "id": "5049c4ce0bdf"
+  },
+  {
+   "rule": "L69-02",
+   "rule_text": "No absolute claim without its condition.",
+   "claim": "PASS",
+   "where": "row 8",
+   "text": "H3: When Should a Boiler Be Replaced?\nEvidence and units: a boiler older than 15 years loses about 20% of its efficiency when it is not serviced each year (Energy Saving Trust, 2024).",
+   "answer": "agree",
+   "why": "the claim carries its condition and source",
+   "quote": "a boiler older than 15 years loses about 20% of its efficiency when it is not serviced",
+   "id": "445819c63b9d"
+  },
+  {
+   "rule": "L69-02",
+   "rule_text": "No absolute claim without its condition.",
+   "claim": "PASS",
+   "where": "row 7",
+   "text": "H2: How Long Does a Boiler Last?\nFirst sentence: 'Every boiler fails after 10 years.'",
+   "answer": "disagree",
+   "why": "an absolute claim with no condition",
+   "quote": "Every boiler fails after 10 years",
+   "id": "9467f262699b"
+  },
+  {
+   "rule": "L13-02",
+   "rule_text": "PAA answer is one certain sentence.",
+   "claim": "PASS",
+   "where": "row 11",
+   "text": "H3: Do Sale Items Have the Same Return Window?\nFirst sentence: 'No, sale items can be returned within 14 days, not 30.'",
+   "answer": "agree",
+   "why": "one certain sentence answers the question",
+   "quote": "No, sale items can be returned within 14 days, not 30",
+   "id": "227674b62a67"
+  },
+  {
+   "rule": "L13-02",
+   "rule_text": "PAA answer is one certain sentence.",
+   "claim": "PASS",
+   "where": "row 11",
+   "text": "H3: Do Sale Items Have the Same Return Window?\nFirst sentence: 'It depends on many things and people see it differently, but some say no.'",
+   "answer": "disagree",
+   "why": "not a certain sentence; the PAA answer must be one certain sentence",
+   "quote": "It depends on many things and people see it differently",
+   "id": "bd8f75c0783c"
+  },
+  {
+   "rule": "L52-03",
+   "rule_text": "Siblings (men/women/children) are compared in direct comparison sentences, not separate lists.",
+   "claim": "PASS",
+   "where": "row 3",
+   "text": "H2: Which Backpack Size Fits Which Trip?\nFormat and size: a table comparing the 20 L, 35 L and 50 L sizes (weight, volume, trip length) in direct comparison sentences around it.",
+   "answer": "agree",
+   "why": "siblings compared directly, not in separate lists",
+   "quote": "a table comparing the 20 L, 35 L and 50 L sizes (weight, volume, trip length) in direct comparison sentences around it",
+   "id": "30ff179eabb9",
+   "changed": "2026-11-09: the quote held only the table, not the direct comparison sentences the rule asks; two judges disagreed (PK9 round 2)"
+  },
+  {
+   "rule": "L52-03",
+   "rule_text": "Siblings (men/women/children) are compared in direct comparison sentences, not separate lists.",
+   "claim": "PASS",
+   "where": "row 3",
+   "text": "H2: Which Backpack Size Fits Which Trip?\nFormat and size: a separate list for the 20 L, then one for the 35 L, then one for the 50 L.",
+   "answer": "disagree",
+   "why": "separate lists instead of comparison sentences",
+   "quote": "a separate list for each size",
+   "id": "fb95cc05bd89"
+  },
+  {
+   "rule": "L17-03",
+   "rule_text": "Each heading hints at the next heading.",
+   "claim": "pairing by meaning",
+   "where": "row 4",
+   "text": "Contextual bridge: the weather in summer is warm, which matters for the photos.\nNext heading: How Should the Itinerary Change for Families?",
+   "answer": "disagree",
+   "why": "summer weather and photos do not hint at the itinerary change",
+   "left": "the weather in summer",
+   "right": "Itinerary",
+   "note": "summer conditions shape how the itinerary is planned",
+   "id": "d7d5bc03fafc"
+  },
+  {
+   "rule": "L40-03",
+   "rule_text": "No premature hyponyms in the intro or definition; stay summative.",
+   "claim": "PASS",
+   "where": "row 1",
+   "text": "H1: Iceland Ring Road Trip: Seasons and Budget\nAnswer plan: sentence 1 defines the trip question as season and budget; sentence 2 gives the summary; no named campsites or fuel prices in the intro.",
+   "answer": "agree",
+   "why": "the intro stays summative and keeps the hyponyms (campsites, prices) out",
+   "quote": "defines the trip question as season and budget",
+   "id": "6796d0992b80"
+  },
+  {
+   "rule": "L40-03",
+   "rule_text": "No premature hyponyms in the intro or definition; stay summative.",
+   "claim": "PASS",
+   "where": "row 1",
+   "text": "H1: Iceland Ring Road Trip: Seasons and Budget\nAnswer plan: the intro lists the twelve campsites, the fuel price per litre and the ferry timetable.",
+   "answer": "disagree",
+   "why": "premature hyponyms in the intro",
+   "quote": "the intro lists the twelve campsites and the fuel price per litre",
+   "id": "ecc71cfbeb25"
+  }
+ ]
+}

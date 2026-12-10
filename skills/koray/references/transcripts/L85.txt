@@ -1,0 +1,136 @@
+# 85-Lecture 85 - Creating a Root for Multiple Source Context (17 Min.)(1)_compressed
+
+[00:01] Hello everyone, this is the 85th lecture of the Semantic SEO course. In this lecture we will be creating the last content item brief for now.
+[00:09] And in this content item brief we will be focusing on the QR code generator topical map that we have created.
+[00:15] At the beginning we just check the topical map that we created from end to end to remember all the topical map nodes
+[00:21] because we will be giving all of them an order in the root of the semantic content network that we are creating.
+[00:27] We will be actually creating first our columns one more time, contextual vector, hierarchy, structure and bridges.
+[00:35] Then we will be creating our contextual vector in the form of the headings and we will be using different types of heading vectors
+[00:40] to actually reflect the context and the context distribution. In this specific content item brief design
+[00:46] I will be marking some specific type of predicates as bold. If you didn't read the predicates
+[00:52] and the context connection from our case studies I will suggest to check that.
+[00:58] At the beginning we directly actually use the free online QR code generator and the creator phrase seconds in our macro context.
+[01:05] Then we directly go for the how to generate question because first of all to be able to understand this content item
+[01:12] where you will need to understand the semantics inside the webpage layout which usually comes from the denotational and annotation semantics.
+[01:20] Basically based on the webpage components or their layout or sizes we or let's say the receiver change the meaning of the specific sections.
+[01:32] Imagine that all the words come together and they change the context and the meaning.
+[01:36] In a similar way all the webpage components they come together and they change the meaning. There are even data sets.
+[01:42] To understand what type of webpage layout convey what type of actually usability or the meaning.
+[01:47] In this case since this is a tool basically we will need to be explaining how this tool can be used for what purpose
+[01:54] and we explain the how to questions or let's say their answers for responsiveness and relevance.
+[02:01] But at the same time if this webpage has really let's say big amount of or long amount of secral depth it's not something that much positive.
+[02:11] That's why we will need to actually be using an interactive tapped structure so that we can actually have a more dense let's say more dense and usable tool.
+[02:20] At the same time we can keep everything closer to the above the fold area and we can reflect and distribute the context in a better way.
+[02:28] So you will need to play with the design together with the content item base.
+[02:33] Basically not everything is about how we put the heatings it's also about how we structure or even colorize or how what kind of a typography we are using on the webpage.
+[02:42] So you will need to imagine or feel or sense these things as the search engine does and in the future we will see these things better.
+[02:48] So if you continue to check our content item brief you will realize that we are ordering everything and stacking the most similar things to each other.
+[02:56] One more time we are using italic plant styling for actually reflecting the certain types of sub sections or the contextual domains and the sub domains inside the main macro context.
+[03:08] And we continue to construct our main content in this area and most of it actually focuses on the specific half to question.
+[03:17] Then we put a contextual border and we will be going to do further and different types of questions and it starts with actually what are the query code file types in the query code generator.
+[03:29] Basically one hour we actually generate a query code there will be a generated query code with a specific type of file type which means that it is the end of the generation process.
+[03:40] That's why it is actually the border and at the same time all the dowlund buttons on all the web pages they will be having a certain type of dowlund function for one of these file types.
+[03:52] That's why we start from there and inside the topical map all the sections that we created here whether generating query code for social media platforms,
+[04:00] SMS phone or the contact or events or Wi-Fi's or museums, cryptocurrencies or commercial users, marketing brochures, flyers, business cards or URLs or multilinks.
+[04:10] All of them are already processed let's say included in the topical map in the raw version which means that we will need to be actually deciding which one of these things will be having an anchor text and which ones don't.
+[04:24] And it requires to actually check the query networks even further.
+[04:27] Most of them and if you look at some of these sections for instance when it comes to the cryptocurrency it can be united with the bitcoin directly.
+[04:35] That's why actually we see the article methodology section there inside that area as a hint.
+[04:41] And some others they might be united or they might be just a subsection of a specific content item.
+[04:48] And according to that sometimes the order of these things out of hierarchy might need to be refined further.
+[04:53] But over 99% of the time that specific topical map will nearly let's say it can go longer but it won't be shorter than as is.
+[05:06] So we continue to compare the file types to each other.
+[05:11] We include SVG, PNG, PDF and APS based on one more time the usability and also some certain types of common features.
+[05:19] Then we go to actually scan context and scanning has been connected to testing and testing has been connected to design.
+[05:27] Once we have the design we go to actually certain types of styles of the query codes like classic query codes or rounded query codes or smooth query codes.
+[05:37] And we are also bolding all these predicates so that we can realize it like generation, generated, creation, create and make or adjust, add, branding or let's say branded etc.
+[05:53] All these things actually will be signaling a kind of contextual transition between the different subsections.
+[05:59] From here we also go for the let's say after choose the query code background color to generate a quick response code.
+[06:07] Even in every healing basically when it comes to design we always target a specific type of direct or derived attribute of the query code.
+[06:16] For instance scan limit of the query code or when it comes to also scan limit we will need to also explain how we can determine the query code scan limit
+[06:27] while using this specific tool. Most of these sections will be filled in the identical methodology and the contextual structure even further.
+[06:34] When we ask the definition of the query code it is clearly a new section and it will be having its own subsections in the context of using actually the tool to generate the query code.
+[06:45] Dynamic and static query codes are mentioned there directly and we are to the end we are putting to the bar code which is the outer, the most outer section of the topical map
+[06:56] and that's why it is at the bottom and when we process the bar code it will be linking actually from a higher point because our source context will be always closer to the codes rather than the bar codes.
+[07:07] And we distribute our contextual hierarchy you can realize that how the subsections are let's say processed, how the hierarchy has been constructed for weighting different contextual zones inside the content brief.
+[07:22] And when you look at to do actually the predicates that we have chosen not all of them actually directly appeared in the query networks as well but they are always targeting a specific type of attribute and that attribute appears in the queries.
+[07:38] So sometimes you will need to actually complete the possible words and constants that appear inside the queries by adding further things.
+[07:45] In our general summary section even if I don't use the queries here easily free query code, query code generator, create a query code, generate quick response code.
+[07:55] All these specific phrases it means that will need to be actually used inside our introductionary section.
+[08:00] And of course general summary section will be connected to also the end or the last heading as well.
+[08:06] We start with the definition we use the verb make which is the middle ground between generate and create.
+[08:15] We create a connection to the both of them that's why we use make there.
+[08:19] Include the verb designed together with the make.
+[08:22] Explain the five main use purposes of the query code.
+[08:25] Give main four benefits of query code.
+[08:27] Include conversion rate optimization in the measure because it is also inside our outer section of topical map.
+[08:33] And the definition of the query code with the semantic web as well which is also inside our outer section of topical map as well.
+[08:40] Include algorithms, IS, CII characters or pixels because they are also sub-parts of the query codes.
+[08:48] Options for customization, main file types for them and also at the end we define the specific tool.
+[08:56] Which means that we focus on every possible contextual interpretation of the specific query.
+[09:01] We leave the tool to the end because rest of the section will be heavily be let's say processed with that and the tool will be already inside above the fold area.
+[09:10] That's why it will be having enough level of relevance but for other sections all of them also will be processed in the context of tool which is the purpose generating a query code.
+[09:20] When it comes to the specific how to questions we basically give an instructive paragraph with the key points which means that every sentence will be starting with a verb in the instructive form.
+[09:30] And every sentence will be unique which means that we won't be repeating the same sentence in other how to question sections.
+[09:36] And we will be defining the last noun in the question which reflects our purpose while generating the query code and we will be connecting it back to the of course always the query code context, duration of the query code generation or kinds of designs while types.
+[09:49] All of them also will need to be processed.
+[09:51] For the A18 we also directly use the, not 18 actually, let me just check.
+[10:00] For the let's say in a way we tell that payments, records, they should be used together in the context of the cryptocurrency so that we can distribute and connect the let's say context in a better way and it should be actually A19.
+[10:17] When it comes to the question of what are the query code file types in the query code generator and as a creator we use a list definition listing with the heatwurst.
+[10:25] Every list item will need to be including actually the file type, why it's better for sharing or protecting or safety or query code uses basically.
+[10:33] And in the list author we use actually scanning context because in the future we will be directly using the scanning as well.
+[10:39] And this is our actually grouper question or let's say root question for the supplementary content with a border.
+[10:46] At this point it is important to actually process it in the context of generation as much as possible while signaling the future sections as well.
+[10:54] When we come to the actually scanning area or how to scan a query code after generation basically and by the way using words after, during or for or two types of function words around the word generation together with the query code is important too.
+[11:11] Again we start with a definition, we give method steps and procedure for that and we give an example and also parts of the scanner has been used there because we need to also use the word scanner there connected way to the scan.
+[11:22] And parts of scanner means actually what kinds of parts that tool has.
+[11:26] Then we also go for the test section which is another context area and we focus on the fraud, you remember it from the topical map, user statistics and one more time we go back to the actually validation process and the steps.
+[11:40] You should also understand this scanner part because scanner is a tool, we are also a tool too, there is a connection there in terms of types.
+[11:47] Instructor paragraphs also have been used in the design context too but this time we actually focus on the design components and customization.
+[11:56] Inside the customization actually we focus on the classic style rounded or thin or smooth or circle query codes, these things appear inside the queries and the query networks.
+[12:05] And sometimes even if they are not included inside the document sometimes they might be included inside the web documents and if these documents have page rank in a positive historical data search engine will try to see them at some certain level.
+[12:19] That's why being able to classify together with all these documents in a more comprehensive way it's always useful because you will be able to tell the search engine if you rank us you will be already ranking others too.
+[12:32] So you don't have to worry about the subtracted web documents from the index.
+[12:39] We go for the logo or adding a logo context as well for the query codes and we connect it also to the branding because it's seen the signal in the branding section as well.
+[12:49] We use actually auto or margin and we ask a pre-accident question for the last paragraph as well because we didn't add it as a sub-heating there because it's not a heavy attribute what is still useful to give further information there for creating information gap.
+[13:05] And what are the roles of pixels during the query code generation?
+[13:08] It's an opportunity for defining the pixel one more time as you should remember it was also inside the introduction report.
+[13:15] How does a pixel count actually affect the query code scanning generation or size?
+[13:19] What's the optimum pixel range or the query code from security speed generation or scanning and design point of view?
+[13:25] You should understand that all these things are coming naturally.
+[13:29] I don't use any tool while writing these things.
+[13:31] I just check the serve.
+[13:33] Now from there I actually make these things up based on certain types of rules and principles.
+[13:39] And that's why at the beginning of the course I say that we are upgrading our mindset because semantics it requires a certain type of, to be honest, natural talent.
+[13:50] We all have it but some people might have it better.
+[13:53] But it doesn't mean that these reflexes can't be earned.
+[13:57] After certain type of let's say or certain amount of exercises your brain will be creating these thought streams and reflexes and it will be happening.
+[14:06] That's why you will need to continue to watch and do these things after a point of your brain will be starting to sense the search engine at the same time too.
+[14:14] You will be increasing your confidence.
+[14:16] It doesn't have to be happening like suddenly or in the first time but eventually you will start to feel these things.
+[14:22] At the supplementary content and most of the section has many bridges there you will realize that actually we put directly consistent things with our contextual bridges.
+[14:33] And we distribute actually our definitions and classification methodologies one more time for the query course.
+[14:39] And one more time when it comes to the definition of the query code types are coming just after that.
+[14:45] If you remember the types of the attributes you will get this idea better because types is always a root attribute.
+[14:51] That's why it's important to process it and it always creates opportunities to connect things further to the other sections as well.
+[14:57] And at the end we focus on to the barcode one more time.
+[15:01] So we are coming to the end of this specific content item brief 2.
+[15:05] We continue to actually distribute our anchor text according to the certain types of topical map nodes.
+[15:11] And one more time according to your source context you can make it more detailed or less detailed from time to time as well.
+[15:20] And query code scanner query code validation there also being added too.
+[15:24] And based on let's say in the anchor text area too I have directly written that it requires to understand the index construction criterias of the search engines not all of them require a new web page.
+[15:36] Only a few of them require a new web page as well.
+[15:39] Index creation means that when a search engine decides to create a new index it requires to understand actually many things there.
+[15:47] But one more time it is about cost of breadth level, the root of entire journey.
+[15:53] So in the next one you will see an outflow video and we will be inviting you to a private community. Please join there.
+[16:00] And at the same time we will be continue to support the private community by helping people individually answering questions and we will be arranging coaching sessions.
+[16:09] People as 101 and at the same time group coaching sessions will be happening too.
+[16:15] And the purpose here is actually supporting you.
+[16:18] And as your homework you can create, you can actually continue to create your source context for this specific topical map.
+[16:27] And you can decide which pages should be opened and which ones shouldn't be opened.
+[16:32] And if you want you can even change the order of anchor text and based on that you can even change the order of the lesser headings which will be changing the contextual vector which will be affecting actually introduction part.
+[16:43] Which will be affecting even this supplementary content and the last headings as well.
+[16:47] Everything is connected to each other, nothing is random.
+[16:50] So watch the outflow video.
+[16:52] Thanks for coming to this level, it means a lot.
+[16:56] Let's go.

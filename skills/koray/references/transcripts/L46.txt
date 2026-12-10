@@ -1,0 +1,67 @@
+# 46-Lecture 46 - Conditional Synonym Phrases in Macro Contexts (6.5 Min.)
+
+[00:01] Hello, this is the 46th lecture of the Semantic SEO course. In this lecture, we will look at
+[00:05] the contextual vector that we have created based on the macro and the micro contexts that we
+[00:11] see inside these three columns. So, when we look at our macro context, we directly use
+[00:17] a conditional synonym phrase. This is the question that appears directly inside the search terms
+[00:23] and the search queries, and this is the answer of the query. When I look at here too, we
+[00:27] actually have loving-hate and hating-love. And the love and the hate, these are antonyms
+[00:34] to each other, they are opposite to each other, they are not similar at all. But when we
+[00:40] use these two terms like this, loving-hate, it appears inside the queries, then we give
+[00:45] the answer directly. So, since we ask this specific question, we will actually need to
+[00:50] expand this representative question a little bit further in this area. This way we ask
+[00:56] what is too much water intake. And if you remember, in this specific benefits of drinking
+[01:02] water section, we already talked about the nutritional value of water which doesn't exist,
+[01:08] but it helps body to function in a proper way. In this case, we try to give an over-intake
+[01:14] or the maximum limit for the water intake a day, and then we also focus it or connect
+[01:21] it to the body functions or broken body functions, then we expand our evidence further with
+[01:26] the gender and the age. Then we ask the effects of drinking too much water. One more time
+[01:32] we tell that give the harms, the effects, describe them and use a paragraph. This is relevant
+[01:39] to the supplemental content and the answer format choice in this area. We wanted to
+[01:44] use a paragraph here too, because the first structured content in your document, it is
+[01:51] really important as much as anchor text, the first anchor text actually you are using.
+[01:56] If you want to increase your relevance and chance to rank the first structured answer
+[02:03] that you are using, whether it is an HTML table, whether it is an HTML list, it always
+[02:08] actually should be inside the macro context. So, the effects of drinking too much water,
+[02:15] it is not directly or let's say it's not the most important context there. If you look
+[02:20] at the queries, the most important attribute that you will be seeing will be symptoms. Then
+[02:25] we will see actually the treatments and some other sections as well. In this case,
+[02:30] actually, we focus on the prose type content and we try to expand this specific question
+[02:35] especially. Then we go until to the age four and then we ask a Boolean question.
+[02:42] If you look at this specific content in this area, you will realize that there are only
+[02:46] two, sorry, there are only three age tools. So, this is the prose type content and it is
+[02:54] directly expanding this specific part. Then we focus on this area and we directly get the
+[03:00] most important symptom. The thing here is that we directly use drinking too much water and then
+[03:06] we tell symptoms. Drinking too much water, these are phrase seconds which is synonym of
+[03:12] water intoxication. The main problem in these two specific query columns is that it's not that
+[03:18] much clear whether these two things are synonyms to each other or not. Because when you look at the
+[03:24] health line, they directly rank for these type of questions too like how much water to drink a
+[03:30] day. This is relevant to the water intoxication but not synonym. When the health line ranks for
+[03:36] both of them but when you look at in this area and these queries always they are ordered
+[03:42] according to the rankings of these URLs. If you see the query at the top, it's not because the volume
+[03:46] is higher, it's because they are ranking higher for these specific queries which means that we are
+[03:52] always able to see their macro context and their highest relevant queries and performing queries
+[03:57] for this specific URL. So, we see that water intoxication is not relevant as much as this
+[04:02] question actually to this area but when we look at the specific list, the specific page that we
+[04:08] are targeting for this query network is actually structured better. In this case, we are being
+[04:13] classified with health line and we are also creating a more consolidated and more organized
+[04:19] and structured web page as well. And when we look at all these questions here, you'll see that
+[04:24] actually there are prose type questions. Then we actually directly ask this question and this
+[04:30] question is nearly similar to this. The similarity from this question to this one
+[04:35] is over 80%. But that 20% difference, it directly creates a contextual differentiation
+[04:43] and that's why we always focus on too much drinking water. While how much water to drink a day
+[04:50] is actually connected to this specific area. So, basically we are trying to fix the perception of
+[04:56] the search engine by creating multiple other pages. We are classified to the website that
+[05:02] we target and to be able to increase the contextual consolidation, we always try to focus
+[05:08] on a specific type of context. Water intoxication is not synonym with this one but it is a synonym
+[05:14] with this one. But this query is still similar to the this query. And we use representative
+[05:22] questions in this area and according to our heating hierarchy or contextual hierarchy,
+[05:28] this is the first section. Once we actually give the dangerous effects of drinking excessive
+[05:34] water, which is excessive water is a synonym for too much water, then we use the symptoms
+[05:40] for drinking too much water. So symptoms is a signifier for the context of disease,
+[05:47] which means water intoxication is a disease in terms of neural matching, we match the
+[05:52] answer to type. Then we tell that drinking too much water here, it is equaled to the water
+[05:58] intoxication even if we use the word excessive together. Then after asking the symptoms,
+[06:05] then we give actually our incrementally ordered heating list. And from there we start our
+[06:12] supplementary content with a contextual bridge. In the next lecture we will look at our contextual
+[06:18] vector a little bit further so that everything can be more clear. Thank you.

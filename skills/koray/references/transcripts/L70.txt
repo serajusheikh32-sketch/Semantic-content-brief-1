@@ -1,0 +1,68 @@
+# 70-Lecture 70 - Concensus and Modalities (Formal Semantics) (5 Min.)
+
+[00:01] Hello, this is the 17th lecture of the Semantic SEO course. In this lecture, we will try to understand some of the other reflections of our article methodology inside this specific article.
+[00:11] For instance, as you see here, we use some certain types of predicates to reflect our context terms better, like physical performance, improve, increase, develop, or make better.
+[00:22] If you use our multi-search extension here, and if you click or if you just search it, you will realize that we are actually using these specific phrases.
+[00:31] Again, one more time, page, webpage, site. Sometimes it's physical activity, sometimes it's just physical activity, performance, or some other types of specific phrases like help, increase, develop, we always use them.
+[00:45] Another thing is that if you look into the study and the research sections that we are using, for instance, sometimes here we have the American College of the Sport Medicine, or sometimes we have, let's say, British Journal of Nutrition, or sometimes Peking University, and sometimes we have University of East London School of Psychology, and for another one we have European Journal of Nutrition,
+[01:12] and another one we actually have some other types of researchers like Canadian Journal of Infectious Diseases and Medical Microbiology.
+[01:20] So if I make this actually the research, you will see some others, Arizona State University, or we can see the Department of the Psychology of the Australian Institute of the Sport.
+[01:31] So there are three things that we should be understanding here, actually.
+[01:35] First of all, whenever you use a specific type of named entity, and since I keep everything practical here, I won't be giving the definition of the named entity.
+[01:44] If you don't know it, please check the case studies that we have given in a list form, but whenever we give a named entity, and whenever one of these named entities are basically a kind of research organization or alternative scientific organization,
+[02:00] and whenever we use really specific type of researchers, for instance, if you look at here, we use quotation marks.
+[02:07] The quotation marks here, it means that this is direct name of the research, and whenever this specific phrase has been appearing on the web pages,
+[02:15] the search engine will be getting this specific research context as well.
+[02:19] For instance, when I search it, you see that effects of dehydration and rehydration directly,
+[02:24] and you will be able to see the same research or other similar researchers on the same context in different areas as well.
+[02:30] So this will be bringing us three points.
+[02:33] First, why don't we just link out, or why don't we create a kind of reference and sections at the bottom of the web page?
+[02:40] First of all, any reference section that I will be creating at the bottom, it would mean nothing to do a search engine or any kind of mission, to be honest.
+[02:49] First of all, it is really hard to process.
+[02:51] Second of all, when you look at the text in the reference section, it's just numbers.
+[02:56] After the numbers, we just have the organization names.
+[03:00] It's like piling all the research names or piling up research names, researchers, and the studies through a specific section of the web page.
+[03:08] And all these sections are linked back to these specific areas with the numeric values, like 1, 2, 3, 4.
+[03:16] First of all, when you use jump links for your references, like with the numeric values, 1, 2, 3, 4, etc., these numbers, they don't have any relevance to your topic.
+[03:25] Second of all, when you give your references by piling them up, there is no context in this text as well.
+[03:31] In this case, my suggestion to you is that to making everything more readable and more connected to the direct context of the paragraph,
+[03:40] and to keep your page rank and overall authority in your specific web page, try to integrate the research researcher and the research organization
+[03:50] and date of research, topic of research, subject count of research directly in your article.
+[03:57] While doing that, you should also try to understand one more important thing is you can use Google Scholar or other types of research organizations
+[04:06] to find the most important resources to be able to add them to the website.
+[04:10] In this case, you can check actually the specific citation count, or you can directly use this specific person's name.
+[04:17] For instance, here we can search this, like the water, and in this case you will be able to get actually certain types of researchers
+[04:24] that this person directly actually joined or has shown any kinds of activity.
+[04:30] The purpose here is finding the best possible authorities for any kinds of topic.
+[04:35] And one more fact is that you can always use consensus app like specific AI systems.
+[04:43] If here I write hydration basically, it will be showing me all the researchers directed for the hydration related.
+[04:50] And from this area, by using this type of researcher names or research citation count or date of the research,
+[04:58] you will be able to actually choose the most relevant researchers for your specific topic.
+[05:04] The rest is connecting these researchers from the most important part directly to your own article.
+[05:11] For instance, if you look at some of the researchers that I have chosen in this area, we talk about digestion
+[05:19] and the research here, the hydration and hypo hydration promote poor digestive health and are associated with the delayed digestion,
+[05:28] bloating gastric acid reflux and constipation.
+[05:31] For example, the researchers from the department of the gastroenterology at the University Hospital must read,
+[05:38] found that the hydration leads to the delayed gastric emptying and hearing to the recommended data liquid intake
+[05:44] of 2.7 liters of womb for women and 3.7 liters for men.
+[05:50] Adjust the personal circumstances will help ensure healthy digestion.
+[05:55] So as you see, we have found this specific research directly for a specific section to connect it back to the in this area.
+[06:02] This way we have given our declaration.
+[06:05] We also have taken support from.
+[06:08] Hi, the authority of sources.
+[06:10] And at the same time, even if search engine wants to bring all these researchers together as we did, they wouldn't be able to do that as well.
+[06:19] To be able to find researchers or research papers further, you can also use this type of some search operators sometimes if you want.
+[06:26] If you search for file PDF, it will be giving us some certain types of, let's say, PDF files.
+[06:32] And in this case, you can directly tell here, for instance, you can tell that, let's say, water.
+[06:37] You can also tell in URL we want to add.
+[06:40] In this case, we want to see PDF files from university or educational websites and the water should be there.
+[06:46] You can even write here entitled.
+[06:48] Using this type of search operators, they will be always actually be helpful for you.
+[06:52] And directly here, we have fundamentals of water treatment or drinking water, importance of water or many other things.
+[06:59] The University of Hawaii might not be that much alternative for your topic, but this lecture is already long.
+[07:06] But basically, if you see this type of single page things, just stay away from them.
+[07:11] It doesn't work for it.
+[07:13] You need citations and you need really important researchers for this type of topics.
+[07:19] And of course, make your location, if possible, UK or USA, the locations that are more, let's say, have more universities that do proper researches.
+[07:30] By saying location, I mean search location.
+[07:33] Okay. We will continue. Thank you.

@@ -1,0 +1,137 @@
+# 81-Lecture 81 - Topical Map Creation (With All Components) (10 Min.)
+
+[00:01] Hello everyone, this is the 81st lecture of the Semantic SEO course and we are coming to the end.
+[00:06] In this lecture we will create a topical map together and we will examine all of the concepts that we coined together,
+[00:12] like central entity or core section of the topical map, author section of topical map, central search intent, source context and many more.
+[00:20] So inside this topical map we will be focusing on the query codes and the query code generator,
+[00:25] which means that actually we will be a SaaS company or we will be a technology here.
+[00:29] The main problem here is that when we check the search engine result pages overall,
+[00:33] we see that actually there is an exact mesh domain which means that we will need to implement the exact mesh domain in nature
+[00:38] or the methodologies that we published before. If you check the YouTube channel that we have or our website
+[00:44] you will realize that we already published the most extensive research for the exact mesh domain in SEO
+[00:49] by explaining why they are working and you will also need to understand the query semantics overall.
+[00:54] But if you leave these theories behind and if you move on to the direct practices,
+[01:00] you will realize that we are using the word creator because it is the synonym of the generator in the context of the query codes,
+[01:07] which means that we will try to use the creator as our brand name, generator as our synonyms or the alternate name for our brand.
+[01:16] That's why we will be using actually this specific context as the source purpose and also the brand identity
+[01:23] and it will be our monetization purpose as well.
+[01:26] And then we also try to define the query codes by writing is actually long version.
+[01:30] You should also understand that this topical map is raw, which means that we are not writing our overall context angle content format
+[01:39] and we are not giving entire macro context overall.
+[01:42] We are just giving our main entities and also the attributes that we will be focusing on to connect everything to each other
+[01:49] in the context of being a query code generator as much as possible.
+[01:54] So we focus on the types of the query codes, but you will realize that there are two different classification here.
+[01:59] Dynamic query code, static query code and types of the query code.
+[02:03] IQR code, SQRC code, frame query or HCC2D code.
+[02:09] So you should understand that according to the certain types of aspects and the context, there will be different types of classifications
+[02:16] and we will be getting all of them. That's why the types stay at the middle.
+[02:20] You will realize that from time to time, we are bolding the phrases.
+[02:23] Every bolded part actually represent a different section inside the topical map.
+[02:27] In normal conditions, I don't use them, but here for easing the process, I am using them.
+[02:32] At the same time, I am keeping the most relevant things to each other in a closer way.
+[02:36] For instance, when you look at the query code algorithm, you will realize that it is closer to the query code reader.
+[02:41] It is also closer to the scanner because query code algorithms are directly related to these two.
+[02:46] And then you will realize that query code payment is connected to the Bitcoin query code generator
+[02:51] and query code for bank account.
+[02:53] Once we have the bank account, you will realize that we go for the query code fraud because it's always about security.
+[02:59] And that's why we have the business card at the same time because fraud is known for business at the same time.
+[03:05] That's why we keep these things closer.
+[03:07] Once we create transition for purposes of the query code, from there, we go for the Wi-Fi connection sharing, for instance.
+[03:14] And once, one more time, we actually hit through specific phrase or let's say predicate the scan,
+[03:22] we will start to actually connect them to each other.
+[03:25] This is the phrase that I am using here. It's an exact query.
+[03:29] That's why I am using quotation marks for the connector of this Wi-Fi network to increase the overall relevance
+[03:34] and differentiating that specific topical map node for further ranking single consolidation.
+[03:39] Then we go for the football. And we bought the marketing because flyers, brochures,
+[03:44] and even sometimes social media platforms will be connected to that.
+[03:47] Social media platform, it is a hyper name here, Facebook, Instagram, Snapchats.
+[03:52] They are the hyponyms. We are using lexical relations here based on the query networks
+[03:57] and index construction criterias of the search engines.
+[04:00] Then we go for the WhatsApp and one more time we see the phrase scan.
+[04:04] Then we actually want to reconsider that one more time.
+[04:07] That's why we are taking scan to the upper section with a general phrase.
+[04:11] Then we open a subsection for it and we make it more detailed because according to the specific tools
+[04:17] that we are using, whether Microsoft, PC, iPhone, Android, et cetera,
+[04:20] we will see different types of applications or the query networks possible
+[04:24] and related search activities or the query paths.
+[04:27] That's why we try to catch all of them by connecting these documents to each other.
+[04:30] One more time we are actually creating this time.
+[04:33] So we actually create a jQuery article generator and scanner together by coding in a custom way.
+[04:40] And we also do it with a JavaScript and HTML5 at the same time too.
+[04:45] Okay. So it will be a little bit hard to make this voice over without breaking my voice.
+[04:51] That's why actually it's hard to breathe because I fastened the video so that everything can be
+[04:56] in a kind of pill size or bite size.
+[04:59] I am trying to achieve that.
+[05:01] So I keep the Google review and the Google form closer to each other than we go for the URLs
+[05:06] because multilink share is not a context statue.
+[05:09] Authenticator and email are connected to each other.
+[05:12] That's why we keep them closer.
+[05:14] Location and the ways are closer to each other.
+[05:17] Restaurant and museums are closer to each other in terms of local businesses
+[05:21] and museums will be connected to exhibits.
+[05:23] It's a signal for the outer section of topical map at the same time.
+[05:27] Then we go for the query code alternatives.
+[05:29] This is the border between the core and the outer section.
+[05:32] Not directly we actually right now at the outer section I can tell
+[05:36] because all these things will be processed in the context of the query codes.
+[05:39] I put the note of the flow code is a company there because it's a little bit more complicated there.
+[05:44] There are nearly two different types of entity types or the identities there.
+[05:48] Then we go for the comparisons.
+[05:50] We start from the barcode because barcode is the most important one for us.
+[05:55] In this context it will be processed even further.
+[05:58] Then we go for the using the query codes.
+[06:00] So until now we have seen the predicates like scan, test, validate,
+[06:07] or generate, create and some others.
+[06:12] Now we are focusing on the using it and it is important.
+[06:15] That's why we will need to repeat it more for actually increasing the overall consolidation
+[06:20] and making things more connected to that context so that we can play with the statistical semantics.
+[06:25] Using, usage, using, using.
+[06:27] We have used it and we focused on the here a little bit the inventory.
+[06:31] It is also important because it will be connected to barcode one more time in the outer section.
+[06:36] Then we have the query code companies and again editing will be connected to by the way.
+[06:41] Then we have the query code companies.
+[06:44] We write them and we will be adding some others here too.
+[06:48] It's important to be an author for your competitors brand identity too.
+[06:52] If you are able to define your competitors in the Google's own memory
+[06:56] it means that you can manipulate their identity in a way that it will be helping to you.
+[07:00] And this is the black hat section of the semantics.
+[07:03] And then we add the Shopify there because they also do that
+[07:06] and it will be helping us for connecting everything to do e-commerce context a little bit.
+[07:10] Now from here we actually go for the business card design with the query code one more time.
+[07:16] This is the second time we mention it and this is for the design context mainly.
+[07:19] Then we actually focus on the PNG and the styling.
+[07:22] The object hyperlinking is where actually the author section directly starts
+[07:26] and how to visit a museum and the query code for museums and exhibits will be connected to each other.
+[07:31] Inventory storage systems will be connected to barcodes and at the same time inventory
+[07:35] or inventory management with query codes.
+[07:39] And here we actually fix it up with the style of the topical map look.
+[07:44] We color it. I am coloring it so that you can actually realize the borders in the topical map a little bit further.
+[07:50] And we are checking the sections to see whether we forget something or not.
+[07:54] And we change the order or the sections a little bit for increasing
+[07:59] or let's say prioritizing different topics based on topical borders
+[08:02] and their closeness to our source context.
+[08:05] Then we start to process the barcode because barcode is the most
+[08:09] compared thing to the query codes at the same time.
+[08:12] And types of barcodes or barcodes for products
+[08:16] let's say traceability in terms of inventory management it will be processed.
+[08:21] Barcode generator will be connected to our route directly as an alternate.
+[08:24] Barcode for business card will be connected to.
+[08:27] At the same time we are actually checking how which query has been connected
+[08:31] to the which query in what context.
+[08:34] So we can actually choose the predicates or let's say contextual paths in a proper way.
+[08:40] Then we will be asking some origin related questions
+[08:44] and essence related questions. Some of these outer section questions
+[08:47] they are for defining the specific entity in a better way.
+[08:51] If you are an author for the definitions it's the best way for actually promoting
+[08:55] your own products or reviewing your products in a better way.
+[08:58] These who questions are for person type of entities in the context
+[09:01] of the query and the barcodes.
+[09:03] And here I am writing a not. Basically this is a raw topical map
+[09:07] which means that none of the specific sub sections has been processed
+[09:10] by writing entire macro context or signaling the content format
+[09:14] or the content angle together with the context signals.
+[09:18] And if you complete it or if you want to complete it you can do it.
+[09:22] You can send us your output then we can interpret it
+[09:25] and give you a feedback. Start implementing. Do not get scared.
+[09:29] And thank you. In the next one we will see another topical map example.
+[09:34] And let's go.

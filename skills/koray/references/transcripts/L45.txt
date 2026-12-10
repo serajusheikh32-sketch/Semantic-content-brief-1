@@ -1,0 +1,67 @@
+# 45-Lecture 45 - Predicates, Nouns, and Distributing Contextual Relevance (6 Min.)
+
+[00:01] Hello, this is the 4th to 5th lecture of the Semantic SEO course. In this lecture, we will
+[00:05] look here to do another content brief, and we will try to understand how we continue to structure
+[00:10] the macro and the micro context for the macro and the micro semantics. And in the last lecture,
+[00:16] we have talked about the format selection for increasing the overall relevance, especially
+[00:20] for the passage ranking algorithms. In this lecture, when we look here through this
+[00:24] specific content brief, you will realize that, again, we actually have three columns in
+[00:28] this area. And the macro context that we have chosen here is actually drinking too
+[00:34] much water and its effects or its health effects this time. If you look at these two things,
+[00:40] they seem like similar. Again, we have the drink, and again we have the water, and here
+[00:44] we have the drinking water. The thing is that, when we think about the drinking water,
+[00:49] there are two possible interpretations for that. One is predicate, drinking water. Another
+[00:54] one is the drinking water, which means a type of the water. So, to be able to be relevant
+[01:00] to the specific context or contexts, we will need to process this predicate and this specific
+[01:08] qualifier in every way, and we will need to replace or we want to use these things
+[01:14] as substitute contexts to each other. In the previous content brief, we actually processed
+[01:21] this specific term or this specific concept, drinking water as a process and also as a type
+[01:29] of water. We defined the specific benefits in this process and also in this type of water
+[01:36] at the same time. That's why, from time to time, also we have focused on the time
+[01:40] of the drinking water or also amount of the drinking water or at the same time the
+[01:46] drinking water is, let's say, the cost to connect everything to the Svalbard as much as possible.
+[01:53] Then, we actually focused on the day iteration, which is nearly the opposite of the drinking
+[01:59] water. And when we go to this part, again, this is actually opposite of this. So, right now,
+[02:04] we are actually in LA, we are actually focusing on this specific area as much as possible. And
+[02:11] here we have more symptoms than just a nine. From time to time, when we continue to create
+[02:17] these specific content items or the content item briefs, sometimes while creating this specific
+[02:22] brief, we can go further to the specific numbers or go further from the previously planned
+[02:30] content item. And if it is happening, you will need to always go back and you will
+[02:35] need to update the specific anchor text. In this situation, since we have published
+[02:39] everything suddenly, it wasn't a problem because we had enough time to be able to fix all these
+[02:45] anchor text or change their places and etc. And when we look into these specific three
+[02:50] columns, one more time, we see helpline, which is the place that actually we are trying to
+[02:54] be classified together. And again, we see another government website. So, during the COVID
+[03:00] process or the situation and the pandemic, especially the government websites, they
+[03:05] actually started to rank higher. We called this situation as the search engine promotion.
+[03:11] And any website that gets closeness or association with the government sources in terms of a
+[03:17] citation mentioned or being linked to, it was a clear signal for the authority and
+[03:23] authoritiveness and the misinformation during the COVID. It was all severe, especially many
+[03:30] news websites. They just lost really good amount of rankings. And I have also published these things
+[03:35] in the past. You can check, for instance, my slide share account to see how the news sources
+[03:41] ranked further or just lost their rankings just because they were against the vaccinations and
+[03:46] other types of things. So, basically, if I look into the R query columns, one of them is just
+[03:53] for the term water intoxication. And this one is for being classified and this one is for
+[04:01] outranking for that specific term, which means that one more time, we will need to
+[04:05] create a contextual vector together by looking at these three columns. When we look at here,
+[04:11] when we search for actually drinking too much water, it brings us the water in the intoxication.
+[04:18] That's why in our macro context, first, we use this specific question because it appears
+[04:25] directly inside the queries. Then to the end, we actually define this situation. The
+[04:30] drinking too much water. In this case, we can tell that this specific macro context terms,
+[04:36] this is a slight variation and the modified version of our previous macro context. It is
+[04:43] connected in terms of a different health condition. In this one, we have focused on the benefits.
+[04:49] Here, we are actually focusing on the risks. So, in terms of the effect or the context
+[04:55] signifier, we have an afternoon situation. And when we look at to do the specific term
+[05:01] in this area, we will need to talk about and use the specific attribute symptoms. This one here,
+[05:08] we directly have this query. And if you go further to the below parts, we will see that
+[05:13] actually that one more time and the baby or the babies. The same thing will be appearing
+[05:18] in this part too. The thing is that only this specific question one more time, it is appearing.
+[05:25] How much water to drink per day and how much water is too much water. Basically,
+[05:30] then we have some other types of conditions and the definitions and etc.
+[05:35] So, in the next lecture, we will directly look at our contextual vector.
+[05:40] And especially the contextual bridge will be important because as you see here,
+[05:45] again, we have an incremental order heading list. And this list doesn't start from this area.
+[05:53] In the previous example, it was starting directly here. And there was a number in this part.
+[05:58] But here we have a question, then a definitional part, then we actually start to give the symptoms
+[06:05] as a heading list. And then we have a bridge. And from there, we actually go to the
+[06:09] supplemental content and the micro semantics. So, see you in the next lecture.

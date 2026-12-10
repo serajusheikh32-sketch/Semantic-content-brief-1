@@ -1,0 +1,50 @@
+# 74-Lecture 74 - Constructing a Knowledge Base (Consistent E-A-V) (6.30 Min.)
+
+[00:00] Hello, this is the seventh fourth lecture in the Semantic SEO course. In this lecture, we will try to understand the connection between our heading, anchor text and the next article's title and also the H1.
+[00:12] As you see, the phrases or the question format that we are using directly in our heading and in our anchor text and also inside our next target article's title and H1, they are exactly the same.
+[00:25] Another thing is that whatever answer we give in this area, it will be expanded further with a consistency. Again, and one more time, I am telling that if you here tell 3.8 and if you hear you tell 3. something else, let's say, it means that you are writing random articles and search engine is able to understand it.
+[00:44] We are constructing a knowledge base in the form of content, which is called semantic content network, which means everything is aligned and they are consistent and they are aligning together.
+[00:54] So, in this case, if you look at this part, you will realize that first, we give the first possible answer or let's say, the most important specific answer here. But directly here, we actually mention a few things like the U.S. National Academies of the Sciences or the Engineering and the Medicine.
+[01:10] So, the information that we or let's say, whatever we give inside this methodology, it is reflected in this area and owns column, liter, sweet or the urine. These are also mentioned in this part.
+[01:21] Then we tell in the first sentence or the first sentence article methodology, we directly tell, give the answer, sorry for this area, give the answer directly based on organization. Mention a second organization for a second possible answer variation after the first sentence.
+[01:36] So, this is the institution that we have chosen. Actually, I have chosen. I have chosen it because it's the most important institution that appear together with this specific topic and it is referenced the most. That's why I am going with the consensus at the beginning.
+[01:48] Once I give it, this is the second one and the second one has to give a different answer than the first one. If they give the same answer, just don't or if you really want to mention it, you can mention it.
+[02:00] But then the answer will be a little bit late. To be able to give the answer earlier, at the earliest point, I use the correct section as well. And inside the second one, we actually have one more time use. We are using cups, gallons or liters or ounces, etc. We use abbreviation of the specific institution as well.
+[02:16] Then we also continue to actually give the factors or internal and external factors for it and recommended water intake per day. So, in this case, actually, you can realize that water intake
+[02:28] or different types of phrases or closely related other types of phrases, they are actually used inside this area too. And everything has been connected back to the hydration or water percentage in humans as well.
+[02:40] Because water percentage of the humans and whether male, female or senior or junior or child, etc, it will be connected back to the water, let's say, data water intake.
+[02:52] One more thing is that in terms of the contextual coverage and the weight of the section in the contextual flow, we should understand one important thing. And when you look at this section, since this is the supplementary content here, we give just one single answer.
+[03:06] We don't go deeper, but when it comes to here, we even give multiple sources. We even give the most possible or the best optimum value for pregnant women.
+[03:15] Imagine that you give the pregnant woman, but also the wrong information that is accepted before like eight multiplied eight rule, which is coming from 1945 from this specific institution based on these specific values.
+[03:28] And we directly tell that it's actually not correct anymore too. On average, 20% of the water comes from the fluids you eat, we directly tell, and we give also different types of, let's say, water intake sources for ourselves too.
+[03:42] Then we connect everything to the water percentage in the human bodies, and then we give the water's benefits and the functions one more time.
+[03:49] And from here, we actually give further researches by connecting everything to the dehydration. We explain what happens when you actually don't drink enough level of water.
+[03:58] And here we give a unique image with branding as well.
+[04:02] So in the next section, we directly ask what effects daily water needs. And in this area, as you see, we use a kind of heating, let's say, heat verse in the form of a format of listing.
+[04:12] You should understand that whenever we use the word Kilomate inside the list, the search engine will be taking this HTML list, and there are researches for that.
+[04:20] They just create the lists and HTML tables on the web to understand the context and the informativeness of the list.
+[04:26] So you will realize that whenever we talk about Kilomate or something like this, water always inside the answer section.
+[04:32] Whenever you use the water and certain type of context which is connected to this H2, it means that this list will be making sense.
+[04:38] If you skip the context terms like water or hydration, dehydration, water need, daily water take, etc.
+[04:45] If you skip some of these things, it means that this specific list item will be disconnected to rest.
+[04:51] That's why we will always will need to be using this specific context terms inside these sections as much as possible too.
+[04:58] If you look at this part, for instance, when we use representative questions like this, how much water should adult drinks?
+[05:05] Here we tell give the exact definitive answer with a numeric value directly.
+[05:09] And one more time, we actually use this structure above.
+[05:12] We give a specific type of answer directly by mentioning certain types of resources.
+[05:17] If you come here too, you will always see numeric value in the first sentence.
+[05:20] The reason that we are using the numeric values in the first sentence as much as possible is that using the predictive information retrieval thresholds,
+[05:28] we want to give the answer earlier so that we can actually stay relevant.
+[05:32] And lastly, at least for this lecture, to show some of the fundamentals.
+[05:37] You will realize that if I use a kinds of H2 or a kinds of representative, let's say H2 like this,
+[05:43] and if there is a kinds of certain plurality in it, and if we use a kinds of list after that,
+[05:49] mostly I use this type of images as well.
+[05:52] Basically creating these images so easy.
+[05:54] Just your logo background and certain type of, let's say, listings.
+[05:58] And these are already coming from here.
+[06:00] So it gives us actually a visual communication chance.
+[06:03] If you are able to use unique images, multiple unique images in a communicative way with your, let's say, with the search engine,
+[06:11] by reflecting the context, it will be a signal also for further clarity as well.
+[06:16] In the next lecture, we will continue to examine this specific article.
+[06:19] Then we will see two more to examine others as well.
+[06:23] Thank you.

@@ -1,0 +1,18 @@
+{
+  "name": "koray-seo",
+  "version": "3.2.5",
+  "description": "Koray semantic SEO in three layers: skills and agents for topical map, content brief and SEO audit; the koray MCP server (one path per session, every call recorded); engines (SERP, Firecrawl, TextRazor, semantic groups, LLM answers). One rule list, one ledger, one set of checkers.",
+  "author": {
+    "name": "Seraj"
+  },
+  "keywords": [
+    "seo",
+    "semantic-seo",
+    "koray",
+    "topical-map",
+    "content-brief",
+    "seo-audit",
+    "ai-overviews",
+    "geo"
+  ]
+}

@@ -1,0 +1,59 @@
+# 01-Lecture 1 - Introduction to Koraynese (Koray's Framework) (5 Min.)
+
+[00:01] Hello, welcome to the Semantic SEO course. This was the first lecture and I will be explaining Koray's framework.
+[00:07] In my framework, I always create these type of drive folders. In these drive folders you can find about us page briefs,
+[00:13] which will be used for defining our source context so that we can connect every entity to ourselves in a better proximity or relevance.
+[00:22] And we also design internal links or we do many other things here, but most important two folders here are content briefs and articles.
+[00:30] In the lectures, I won't dive into the theories that much. That's why I will suggest you to check actually on my YouTube channel
+[00:36] or all the case studies that I published for just free and over half a million words and 60 hours of videos.
+[00:42] They actually wait for you with all the concrete examples and the concrete live or living websites and the real world SEO case studies.
+[00:50] And if I open this, you will realize that there is already a topical map there and the topical map actually has three main parts.
+[00:58] These are just the continents, North America, Europe and Asia.
+[01:02] The reason that actually we use continents in this part is understanding the query networks.
+[01:08] For example, if I use my time one more time, if these are different types of query networks that are connected to each other,
+[01:16] you actually have a task here and it is find the most popular entity type in the query networks.
+[01:25] And most of the time the most popular query, sorry, entity type inside these query networks is always a country.
+[01:32] And how you can actually classify the countries? One method is local proximity.
+[01:37] If you get the local proximity between these countries, then you will get the continents.
+[01:43] From there, you will actually dive into the lexical relations.
+[01:47] In other words, if you are able to rank for European visa, it means that ranking for Germany visa will be very much easier.
+[01:55] And this section brings us also to the concept of semantic distance and also similarity.
+[02:02] Because the Germany, if I will tell you that, what is the closest other most relevant entity to the Germany,
+[02:10] most people would actually use something that Germany already entails like Berlin, but it's not a country.
+[02:16] I need another entity from the same type. So in this case, actually, again, the most relevant country will be one of the actual neighbors.
+[02:24] But this is a logic that comes from the dictionaries and semantic SEO in my methodologies.
+[02:31] We don't use encyclopedia. That's why most of the topical maps that I see, they are wrong.
+[02:37] They are created as a concept map, not as a topical map.
+[02:41] When I look at here too, you have Germany, the closest or the most semantical relevant counter to here,
+[02:47] it will be coming from actually user behaviors.
+[02:50] In the content configuration section, when I open it, you will see that the closest counter here is actually Bulgaria or Turkey or Lithuania,
+[02:58] I guess I will be writing it right, I hope, or these type of countries.
+[03:03] And there's a certain reason for that as well.
+[03:06] So find the most popular entity type, then create your topical map according to that entity type by taking all the attributes
+[03:14] and prioritize your topics and create your topical borders according to the proximity between them.
+[03:21] If I open here, if I open this specific file here, Europe, you will see all the countries in Europe are directly here.
+[03:28] And if I am able to open here the Germany, you will see that there is a separate ship.
+[03:32] Inside this separate ship, you will realize that actually there are many things.
+[03:36] But the first section that I will be showing you is content configuration.
+[03:40] So you see here student visa, education visa, language use, and the Erasmus and the internship.
+[03:46] These things are here.
+[03:47] These are the most important notes here because inside the content configuration,
+[03:53] we basically increase relevance and query responsiveness by adding new information or removing some sections,
+[04:00] changing internal links. We configure the content for higher relevance as always on.
+[04:05] To be able to do that, we always check how the article ranks, what are the new queries, lost queries, shared queries.
+[04:12] And then according to that, we continue to prioritize certain sections with each other.
+[04:16] So here, if I check my notes, I always see that actually Bulgaria and Lithuania, they always appear too.
+[04:24] So the thing here is that when you create a specific entity attribute pair and when you create a web page for it,
+[04:32] if that web page ranks well, you should understand that probably it will be happening for another entity from same type.
+[04:39] This way, we go to the other countries with the similar attributes.
+[04:43] And at the same time, we realize that even if we write for Germany, we take impressions from Bulgaria and Lithuania.
+[04:51] It happens because of the Erasmus. Because all the students from these regions, they search for Erasmus wizard.
+[04:57] And since people search for Germany from these other two countries,
+[05:01] Search Engine assumes that these countries are related to each other, even if the local proximity is not that much high.
+[05:07] So in this case, it means we need to change our topical map, configure it better,
+[05:12] and we need to increase the relevance between these things.
+[05:15] So that Search Engine actually can rank Lithuania related articles for Lithuania related queries
+[05:21] and Germany related articles for Germany related queries as well.
+[05:25] And we will be using internal links between them so that they can support each other in a better way.
+[05:30] To be able to find these type of things, always you will need to check the queries or the search query sessions.
+[05:35] In the next lecture, we will talk about that.

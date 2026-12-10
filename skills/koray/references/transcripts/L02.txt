@@ -1,0 +1,51 @@
+# 02-Lecture 2 - Introduction to Query Semantics (5 Min.)(1)
+
+[00:01] Hello. In this lecture, we will talk about the user behaviors and the query semantics.
+[00:07] First, query semantics come from user behaviors and user perception. They don't come from dictionaries.
+[00:13] And it means that every word or every search term, they take their relevance and their meaning
+[00:19] from the user's behaviors and user's perception. That's why despite German and Lithuania are not
+[00:24] that much close to each other, thanks to users, they suddenly become actually similar or relevant.
+[00:30] And in this case, we will talk about clustering. A search engine can cluster only treatings,
+[00:36] documents, queries, and users. A search engine's purpose is basically matching queries to topics
+[00:43] and entities and topics and entities to the documents and documents to the users so that
+[00:49] user can reach out to the document via topics, context, and the queries. But in this case,
+[00:55] sometimes a few complicated things might happen. Here we have three queries and three users.
+[01:03] Let's assume that user one only searches for the query one and query two. Then we see that
+[01:10] user three searches for query three and query two. We see that user two, that person searches
+[01:17] for query one and the query three, but the person doesn't search for the query two in this
+[01:22] case. So there are a few concepts here that you will need to understand. One is correlative queries,
+[01:28] query path, and sequential queries. So basically query path is which query has been searched
+[01:36] after what query. If query one has been searched first under query three, it means that query
+[01:42] path goes like query one and query three. If the person searches first, let's say the query
+[01:49] two, then the query one, it goes two to the one. The second thing is correlative queries,
+[01:55] which query has been searched together with another, which another. And in this case,
+[01:59] we see that actually none of these three queries are being searched together. Only two
+[02:04] of them always are being searched together, which means that there is not an absolute
+[02:08] correlation between them. Then we see the sequential queries. A sequential query is about
+[02:13] actually a kinds of search session. Let's say this line here, it represents a search session,
+[02:19] and this line here, it represents another search session. In this case, you can see that the query
+[02:24] three maybe appears in this part and query one appears in this part. The search engine decides
+[02:30] that both of these query sessions appear from the same search context or the user state.
+[02:37] They don't take this middle ground and they directly assume that these two queries are actually
+[02:42] coming from the same search state. They find they directly relate these two queries to each
+[02:47] other. But I think here is that how we can create a query cluster, because none of these
+[02:53] none of these three things are being actually searched at the same time. If you accept that
+[02:59] these three users are actually the same user, then you will realize that the same user
+[03:04] actually are searching all these three queries at the same time. The real magic happens actually
+[03:11] where you put the border, because if you take these two users, then the query paths and the
+[03:15] correlations and the sequential queries, they all will be changing. If you take it like this,
+[03:20] again, everything will be changing one more time. If you take it like all these three, then it's
+[03:24] easier. But this time you can realize that some of the really small websites, small sources,
+[03:30] they might lose traffic, or some of the affiliate sources suddenly their topical coverage might be
+[03:35] decreased too. Because if you are targeting these users here, actually they are behaviors
+[03:41] and the entities that appear inside these queries and the query context, all these things
+[03:46] actually will be determining your borders. That's why in our topical maps, usually we try to go
+[03:51] broader so that we can always stay safe, even if everything goes wrong. One more thing that you
+[03:56] should keep in your mind, I won't talk about the theories that much in the future lectures,
+[04:02] is actually semantic distance. In every core algorithm update, the semantic distance between
+[04:07] the topics, it changes. That's why in the previous lecture, we talk about content and the relevance
+[04:12] configuration and it is an always on process. And that's why in our content briefs, we never leave
+[04:17] gap. We cover everything without any kinds of luck. We determine everything, nothing is random,
+[04:24] everything is planned, and we cover everything in the best possible detailed and highly accurate
+[04:29] way. So that search engine can't find any chance besides ranking us. Thank you. In the next lecture,
+[04:37] we will see topical map of this project.

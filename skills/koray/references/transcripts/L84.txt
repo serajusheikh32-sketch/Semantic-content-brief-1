@@ -1,0 +1,235 @@
+# 84-Lecture 84 - Semantic Content Item Brief Creation for Root (17 Min.)-compressed
+
+[00:01] Hello, this is the 84th lecture of the Semantic SEO course. In this lecture, we will be creating
+[00:05] a content brief directly to construct our semantic content network. And to be able to do that,
+[00:10] we will need to actually examine our topical map, and we have chosen the glasses topical
+[00:14] map as an example. As I said before, we didn't choose a source context for this specific
+[00:20] topical map yet. That's why our content brief, which represents the entire route for entire
+[00:25] semantic content network, will be having multiple different types of aspects. That's why you
+[00:30] will see different types of product carousels, prices, images for the products, and at the
+[00:34] same time, definitive questions or comparison-related questions together. And from there, you can
+[00:39] actually understand how we can actually balance the context while actually distributing the
+[00:44] contextual signals to the different types of possible search behaviors in the context
+[00:48] of possible and related search behaviors. And while creating our content brief, we always
+[00:54] put our headings, which represents our contextual vector and heating level, which
+[00:58] represents the contextual hierarchy, article methodology for the contextual structure, and
+[01:03] anchor text for the contextual connection. When it comes to semantics, as I said before
+[01:08] too, everything is about context. And first, we actually use a numeric value. As I said
+[01:13] before, in my case studies too, if you use a numeric value in your H1, which represents
+[01:18] our macro context, you will be able to actually increase your rankings further. And since
+[01:23] we have focused on the types of the glasses and the frames at the beginning, with our
+[01:28] vector, start actually our macro context and the main content area directly with the
+[01:33] types of the glasses. We start from the shapes of the glasses because face shapes
+[01:37] and also shapes of the glasses, they will be helping us for increasing our overall
+[01:42] historical data with appropriate weight because it's easier to rank in that area
+[01:47] rather than the health-related sections. And at the same time, most of the
+[01:50] entities always will be connected to these sections with certain types of
+[01:54] context. Now we go for different types of classifications for other types of
+[01:59] glasses as well, whether it is tinted glasses, computer glasses, or geometric
+[02:04] glasses, glossy glasses, or vintage glasses, modeling glasses, rimless glasses, or
+[02:08] semi-rimless glasses, etc. All these glasses are connected to each other and
+[02:13] at the same time they are ordered with a specific type of priority in terms of
+[02:17] search demand or also semantic closeness to each other. They are grouped
+[02:22] together. And once we are able to actually finish our heating list or let's
+[02:28] say incrementally order numeric heating list, we will be choosing a group or
+[02:33] question which will be representing actually our contextual bridge. From time
+[02:37] to time you'll see that actually I am also writing some hints for the
+[02:41] article methodology. For instance, for the prescription glasses I have used the
+[02:44] word press to rip with the lemmatize which means that we will need to
+[02:47] actually be using different versions of the same word inside that area. We have
+[02:52] started our contextual border between the macro and the micro-summon micro
+[02:58] contextual zones of our content brief directly with the question of what to
+[03:02] know about the different styles of the glasses because it will be helping us
+[03:06] to actually connect everything back to all these type of glasses. And we
+[03:11] put the gender like how the glasses types differ based on the
+[03:15] gender directly to the beginning of our actually let's say border. The
+[03:20] purpose there is actually increasingly gender related attributes or the
+[03:25] traits a little bit further and at the same time it means whenever we are
+[03:29] processing one of the types of the glasses we will need to be
+[03:32] focusing on the gender aspect of that specific glasses a few more times which
+[03:36] means that let's say clear glasses for women or tinted glasses for men. They
+[03:41] will need to be processed for both of the genders but it will be reflected in
+[03:45] the article methodology further. From there we actually go for the which
+[03:48] glasses types are healthier than the others because in our topical matter we
+[03:52] have a really large area for the eye health and the eye anatomy at the
+[03:57] same time and we might be an optometrist or eye doctor at the same
+[04:01] time. So that's why we are putting these after the gender directly which
+[04:05] means that from commercial aspect that we go for a different aspect and we
+[04:09] support it further with the context of the sunglasses because query network of
+[04:13] glasses is connected to sunglasses. That's why I have also put the
+[04:16] prescription glasses to the end before just the border between our main
+[04:23] anti-supplementary content section. We also ask volume questions to deepen the
+[04:27] context further but we are delivering the hierarchy there so that we can
+[04:31] actually increase the prominence of the next sections a little bit
+[04:35] further. We ask questions for how does an eye health test work or also after
+[04:41] the health rate context as in the topical matter we directly focus on the
+[04:45] lenses one more time. We mentioned the custom customizable glasses or 3D
+[04:50] try-on glasses that you can find them also inside our topical map as well. We
+[04:54] still keep the commercial aspects and informative aspects together as much as
+[04:59] possible and inside the article methodology will realize that how these
+[05:02] contextual angles are distributed further. At the end we directly focus on the
+[05:07] choosing at glasses and while choosing the glasses we focus on the face
+[05:11] shapes will be connected back to the topical map the core section of topical
+[05:16] map and at the same time to our main and the main content and macro context
+[05:21] area with the shapes of the glasses as well. At the bottom we focus on the
+[05:25] brands and directly because it's the most commercial area we directly bring
+[05:29] context back to the commercial section and it will be helping us to actually
+[05:33] link whether an e-commerce category page or whether the best type of
+[05:37] listicles it will be up to our choices according to the source context. So once
+[05:43] we finish our contextual vector and the contextual hierarchy we start to
+[05:47] construct directly to our article methodology or the contextual
+[05:52] structure. The first thing that we can do is actually directly choosing which
+[05:56] cells will be united because it means that actually these specific let's say
+[06:01] these specific context vectors are highly similar to each other and we can
+[06:04] actually give common prompts for them. I am using the concept of prompt here
+[06:08] because these are basically prompts in the context of content engineering and
+[06:12] algorithmic authorship and we always train the authors. I didn't share some
+[06:17] or let's say most of the algorithmic authorship rules here but in the
+[06:21] future we will be sharing them as well and most of the authors that we work
+[06:24] together they already know which or what exactly all these prompts mean and
+[06:30] how they can be written. That's why we use this code language inside the
+[06:34] content briefs as we stated before too and once we arrange our spaces for
+[06:40] contextual bridges and also the methodology we start to write our
+[06:44] article methodology we always start with a definition and directly we give
+[06:49] especially inside the macro context area and the section that I call as the
+[06:55] general summary which is unification of the obstructive and extractive summary
+[07:01] with mix we directly actually give the main types of the glasses maybe the
+[07:06] major attributes of dimensions and also we focus on the subtypes and the parts
+[07:11] of the glasses like lenses frames hinges pads and we also focus on the
+[07:16] price effects and which one of these sub parts are the most expensive one
+[07:20] and overall most expensive or the cheapest ones main manufacturers for
+[07:24] them or differences between men and women glasses to add the actually one
+[07:28] more time the gender aspect inside the queries and we also focus on the health
+[07:33] benefits then we also tell directly include the product carousel with the
+[07:37] major brands and the types after the product carousel directly we actually go
+[07:41] with a table and then based on the that we even give the table column
+[07:47] names and what we should be written in the column columns and column order and
+[07:52] also what we will need to be writing after the table it has been given to
+[07:56] you and from there we actually give the classification matters for the glasses
+[08:00] because we will be classifying the glasses and we talk about the types of
+[08:03] the glasses which means that the main context there is actually the
+[08:06] classification and what since the query has a commercial intent we also include
+[08:10] the product carousels and also the comparison tables for them too so
+[08:15] inside the columns we see the glasses type names advantages disadvantages use
+[08:19] purpose example glasses price ranges lens options which will be processed
+[08:23] heavily frame depth and bridge depth which means the parts of the glasses
+[08:27] with the sizes and we add a few more sections there as well and it comes to
+[08:32] do directly to the specific glasses types we start with the definition of
+[08:38] that specific type then the parts of that specific type and how it is
+[08:43] different from others in this area you will need to explain every difference
+[08:47] okay what kinds of hinges it uses patch or the bridges they are using
+[08:50] how the material or the durability or the fearness of these things are
+[08:54] changing you can even talk about actual temperature durability if you want or
+[08:58] maintenance or the repayment cost of these things or ease easiness of
+[09:02] finding some replacements etc but kinds of lenses are used in them and what
+[09:07] kinds of brands are manufacturing these type of glasses directly and whether it
+[09:11] is better for women or men and how it affects actually health and for what
+[09:16] kinds of eye diseases it can be used and whether it requires a prescription or not
+[09:21] we talked about even a temple with lens height of the glasses or frame depth or
+[09:26] ponto so pun sorry pantos coptic tilt of the glasses and we define all these
+[09:31] things with the numeric values color options or even the weight of the
+[09:34] glasses and as well the face face tapes or let's say for which age is
+[09:39] is better or which event it can be used in and what kinds of price range
+[09:45] it can be reflecting to us we all we process all these things at the end we
+[09:49] give the pros and the cons down we give a product carousel with the four main
+[09:53] products for each and from there also we will be linking to the every
+[09:57] individual type whether it is a basilical whether it is an e-commerce category it
+[10:02] will be changing according to the source context or your own choices and
+[10:05] you can even according your own choices choices you can make changes here and
+[10:09] you can send us your questions and it will be actually your homework so then we
+[10:15] start to construct our contextual border here to go to do to do supplementary
+[10:21] content we started list definition as a listing as the sentences which means
+[10:25] that the every list item will be a sentence and inside these sentences will
+[10:29] be explaining how do they differ from each other one more time we focus on
+[10:32] the classification and how do they differ from each other based on types or
+[10:36] styles or the frames and we also give every let's say origin of glasses and
+[10:42] every origin of every type materials lenses and reasons behind them by
+[10:47] missing the reason signs behind the lenses wherein we are giving the
+[10:51] definition of the optic signs and it will it will need to be a single
+[10:55] sentence because if we increase its weight it will be a problem to go
+[10:59] further there and then we also include the word style with that so that the
+[11:03] context can stay in the area that we want so from there we go for the glasses
+[11:10] types differ based on the gender and we even write some example sentence here
+[11:15] you can check it we even give the product carousel directed for this area
+[11:19] and we even give a product carousel outro like the main key points for
+[11:22] choosing the glasses for a gender based on age or demographics or and here we
+[11:27] tell 10 frequency which means actually we will increase the ages 10 by 10
+[11:30] then we go for individual genders by defining the glasses for that gender and
+[11:35] we give the most popular names of the specific models for that gender and we
+[11:40] all we also put a warning there by telling the use an inclusive language
+[11:44] and include a source for each gender in terms of the glasses uses and give
+[11:49] high health statistics for every gender and we also tell that give a product
+[11:53] here so we increase the product count here per gender as well we also give
+[11:57] an outro there and we are we will be linking to the specific subsections which
+[12:01] glasses types are healthier than others question we define the I held which
+[12:05] means that slightly we actually make a justification for future anchor text we
+[12:10] also actually slightly trunk we slightly actually trans let's say transfer the
+[12:17] context from a bit the commerce commercial intents to the element
+[12:20] informative contents and different angles for classifications of the glasses
+[12:25] and which type of glasses are better for I held included a research name
+[12:28] researchers subject on your of the research definition of the air called we
+[12:31] directly tell from there we also go to the question so what type of glasses can
+[12:36] block sunlight is sunlight or sunglasses healthy for I can the sunglasses block
+[12:40] blue light we grow the context of the blue light one more time and we
+[12:44] directly tell that actually compare blue light or sunlight to the different
+[12:47] types of lights like whether it is nature light or not natural light and we
+[12:51] also put in terms of the formal semantics if you read the case that is
+[12:55] you will remember that we also tell that use the can modality inside the first
+[13:00] sentence directly and connected to the lenses we put because in the future
+[13:03] sections we will be talking about lenses as well and we tell direct
+[13:07] definite answer directly which and we put some certain most like a 39 or 41
+[13:13] directly the purpose there is actually using specific type of commands for
+[13:19] specific type of sections we give the unique size of the sunglasses I have
+[13:24] stay on the sunglasses but here I change the order of the questions one more time
+[13:28] you will realize that I change them because I realize that actually I will
+[13:31] need to decrease the weight of another one and I have chosen a shorter question
+[13:36] and more direct question as they're more representative question there and we
+[13:40] actually give the definition of optometrist prescription because
+[13:43] sunglasses can be prescribed with the or by an optometrist and then we use
+[13:47] also a product carousel there and in the outer will be explained the
+[13:52] prescriptions for the sunglasses available further you can usually will
+[13:56] need to be reading every sentence here to be able to get the main idea behind all
+[13:59] these things then for the I help test we directly go with the definition one
+[14:04] more time type stages process procedures or the for the high I help tests we
+[14:08] are based on that the structure we add a few previous sentence if you want
+[14:14] sentences the previous sections as well since the video is too fast sometimes
+[14:19] it's harder to speak speak fast as well when it comes to the question of the how
+[14:24] the lenses differ from a glasses to style to another or how do they change
+[14:30] with the vehicle with the definition of the glasses and the lenses types of
+[14:33] lenses most common types for them or expensive was cheapest ones or though
+[14:37] which one is easier to produce because we will be talking about the
+[14:39] manufacturers and the brands then based on the lenses choices or production
+[14:44] method choices we will be actually talking about the price factors and why
+[14:47] it is hard to produce them I put it anchor text here but later I will be
+[14:51] changing its place also you should be and you should realize that we are
+[14:56] actually using italic format for the subsections of the content briefly when
+[15:01] you see an italic text instead actually we talk about or we create a different
+[15:06] sub segment to transfer the context in a different area then bring it back to
+[15:11] have a straight contextual vector we add the anchor text for the 3d try on
+[15:16] glasses and at the same time we actually use the single vision be focal
+[15:22] and progressive vision lenses directly because they are the most common ones
+[15:26] and the most important ones for the high health contact and we add further
+[15:29] questions in terms of the brands or material uses and double types of the
+[15:33] glasses in terms of style then for the question of how to choose glasses
+[15:37] according to the face shapes as you realize it's an italic section to when
+[15:41] we directly link to the face shapes and from there we also define the face
+[15:44] shapes main types of face shapes or why it affects the glasses choices we also
+[15:48] explain them now we create a list definition with the heat words and we
+[15:52] directly include the possible face shapes with possible glasses types in a
+[15:56] match now we go for this specific face type face types and the glasses with a
+[16:00] product carousel directly for that specific face shape then we will be
+[16:04] linking to the subsections as well and you can realize these from our
+[16:07] topical map too and at the end we go for the brands will list them directly
+[16:12] let's say you are competing against them you can go with their alternatives one
+[16:15] more time or you can compare them to which there is an affiliate or you can
+[16:17] link to the e-commerce categories as well according source context it will be
+[16:21] changing you can be even a map to be honest and in this area we give
+[16:25] definition of the company origin of the company most known models then we give
+[16:28] a product carousel and we give the price range most expensive and
+[16:32] affordable models for them as well and we are adding our into our also anchor
+[16:37] text as well then we check the overall structure of our content brief and I can
+[16:41] tell that it is completed so in the next one we will be seeing actually one more
+[16:46] content item brief creation and you will be getting to these things better so
+[16:52] your homework is according the source context modifying this specific content
+[16:56] brief and changing specific sections after that just send it us now we can
+[17:01] revise it for you and thanks for the listening so let's go

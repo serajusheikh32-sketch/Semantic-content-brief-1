@@ -1,0 +1,51 @@
+# 65-Lecture 65 - Data to Website (7 Min.)
+
+[00:00] Hello, this is the 65th lecture of the Semantic SEO course. In this lecture, we will try to understand the contextual bridges that we are using and is harmony with the contextual vector that we are using at the same time.
+[00:11] First of all, if you realize that, specific type of anchor texts that we are using, they have certain types of annotation texts that are appearing around the anchor text.
+[00:20] Plus, they always appear in inside the specific query networks or other connected query networks. At the same time, we try to use them at least once before the specific link.
+[00:32] For instance, if you look at the specific word, let's say the test, of course, it will be appearing inside our H2 or let's say heating in this case.
+[00:39] But at the same time, we are able to use or you were able to insert that specific predicate with some other words in this area as well.
+[00:49] If you look at the alkaline water and the acidic water in this area that we are using in this section, we are talking about actually what are the harms of the high pH drinking water and the low pH drinking water.
+[01:03] The thing is that low pH drinking water and the high pH drinking water, these are conditional synonyms for these two specific things because these are representatives of these specific two classes.
+[01:16] That's why we are using them in this area and it means that if you create these content briefs at somewhere in your H1 or your, let's say, macro context area, you will need to mention their pH levels directly in a consistent way in this article.
+[01:32] If here you tell that it is, let's say, four, in the article that you created here, if you tell it is five, it means that it is inconsistent.
+[01:39] It will be causing you to actually lose the quality and the responsiveness scores in terms of the information that you are actually creating.
+[01:47] Whenever you create these things, always understand one thing.
+[01:50] The methodology here that we use, it is actually called data to website.
+[01:56] We create a kinds of data set here to construct an information graph and the information graph that we are creating in the form of visuals and the text or different types of structured data.
+[02:08] They are turning themselves into do a website.
+[02:11] In this case, if this data is inconsistent, it means that the website will be conflicting with itself and it is a really dangerous thing when it comes to the semantics.
+[02:19] That's why we are linking these specific pages in the context of harms and the benefits or the risks together with the pH, which means that in the next article's specific macro context area, you will need to focus on this.
+[02:32] Then we talk about actually the, let's say, harms of the low pH drinking water and at the same time we go there, from there we go to the lowering the pH.
+[02:41] It is also appearing inside our query network and ways of testing pH and lowering pH, these are connected to each other.
+[02:49] Since every type of water has different types of, let's say, benefits and also the pH levels and since the pH and the benefits are connected to each other from this H2, we directly link to the types of water.
+[03:01] Then we give all the types in this area, which are represented in this section one more time.
+[03:06] As you see here, we actually use a list definition and listing, directly we give these specific listing in this area.
+[03:14] Then inside the list outro, we tell, explain their uses briefly and give the importance of pH for them.
+[03:19] In this case, importance of pH for the drinking water has been expanded further after we give all the types of water to the individual types.
+[03:29] We give the importance of pH for every individual type of water in this area.
+[03:35] We ask this question, is top water safe to drink directly in this part?
+[03:39] And the purpose here is that since our contextual vector is a little bit tense, I am trying to use less internal links.
+[03:47] If the content brief will be actually very much more detailed, I will be able to add more internal links here.
+[03:53] But since we have budget and timing issues, I needed a brief that is able to rank against this one and helps me to be classified with health line.
+[04:01] And at the same time, being able to transfer further relevance and authority to my source and also to the other pages that we created in our semantic content network.
+[04:11] And if you look at here, the word safe has been mentioned in this area too, the safe pH ranges.
+[04:16] It is mentioned with drinking water.
+[04:18] In this case, we actually ask it one more time for the tap water in this context.
+[04:23] Once we dive into this part, we directly link to the sparkling and luxury water.
+[04:28] As I said, this is for connecting every topic here back to our specific source context.
+[04:33] And sparkling water has been used because it's highly popular type of water.
+[04:39] And it is connected to the drinking water in a direct way as an alternate and they're always being compared to each other.
+[04:46] So all these red ones, since we didn't process them directly and since processing them will be taking time to to not lose the relevance, I'm included their definitions in this area.
+[04:58] Because if you want to rank for pH of the water, benefit of water, quality of the water.
+[05:03] And if you know that processing these things will be taking time, include the definitions of all these nouns directly in this specific content.
+[05:12] Once you create this one and link these pages from this specific page, it will be increasing your relevance and overall ranking possibility even further.
+[05:21] If you're able to define the same noun sight-wide repeatedly by always connecting it to the specifically targeted query network and the context vectors and the contextual domains, it will be helpful for you to increasing your overall relevance as well.
+[05:37] Luckily we are, right now we have generative AI and it means whenever you give it a feedback or a text, it will be taking the text context and it will be turning it to something else.
+[05:48] But you should understand that more text doesn't mean always a better context.
+[05:54] Always focus on context and the context connections first and from there connect everything back to the query semantics before lexical semantics.
+[06:03] And from there you will be able to understand actually the proper order of these links.
+[06:07] Since all these things are here, they are red, it was easier for me to actually link through these two in a direct way as well.
+[06:15] Okay, so now we will see the articles from these specific content briefs.
+[06:20] And since these articles are already on the web and they are ranking, it will be easier for you to understand the kitchen site and the output and how it will be reacting to this specific type of query updates at the same time.
+[06:32] Thank you, see you in the next lecture.

@@ -1,0 +1,53 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Mera Peak is 6,476 m high. It is a trekking peak in Nepal."
+     }
+    ]
+   },
+   "groundingMetadata": {
+    "groundingChunks": [
+     {
+      "web": {
+       "uri": "https://a.com/mera",
+       "title": "a.com"
+      }
+     },
+     {
+      "web": {
+       "uri": "https://b.com/nepal",
+       "title": "b.com"
+      }
+     }
+    ],
+    "groundingSupports": [
+     {
+      "segment": {
+       "startIndex": 0,
+       "endIndex": 26,
+       "text": "Mera Peak is 6,476 m high."
+      },
+      "groundingChunkIndices": [
+       0
+      ]
+     },
+     {
+      "segment": {
+       "startIndex": 27,
+       "endIndex": 58,
+       "text": "It is a trekking peak in Nepal."
+      },
+      "groundingChunkIndices": [
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "modelVersion": "gemini-2.5-flash"
+}

@@ -1,0 +1,47 @@
+# 61-Lecture 61 - Sequence Modeling and Canonical Queries (7 Min.)
+
+[00:01] Hello, this is the 61st lecture of the Semantic SEO course. In this lecture, we will talk about
+[00:07] seconds modeling and the large language model optimization in the context of the search engine optimization.
+[00:13] At the beginning of this course, most probably you have seen my Saigon speech. There also, we have talked about the future of the SEO.
+[00:20] And since we will keep this course active and at the same time updated and related to the future possibilities as much as possible,
+[00:27] including natural language processing, understanding, or generation, we will need to understand the importance of the seconds modeling a little further.
+[00:35] So the thing is, when you actually process all these queries like a search engine, you will realize that these are just canonical order representative queries,
+[00:45] which means that some of these queries, they are the root query in that cluster, but some others, they are just represented by these canonicals.
+[00:55] If you go to the kinds of visual representation here, it will be easier to explain, together with the seconds modeling.
+[01:02] So the thing here is that, if you check this query, let's say drinking water, the words that can come to this middle part are already predetermined,
+[01:12] and the words that can come after these, and the words that can come before these specific seconds, they are all actually predetermined.
+[01:20] If you choose the specific word, let's say, if you choose the word 1 to this area, some of the word possibilities or the word seconds possibilities in this part, they will be eliminated,
+[01:31] and some others, they will be increasing, actually, their possibility.
+[01:34] And this probability game actually will be helping us to create the content briefs or also structure our documents as much as possible.
+[01:43] In some of my SEO case studies, I always told that you use unique anagrams, because if you are able to use unique phrase seconds that are not seen before,
+[01:53] with unique information, it shows that you are an author on that topic because you are able to provide the unique information.
+[02:01] When we look at this section here, we see that if you choose the word 1, in this area, it is a higher possible that we can actually see the word 2.
+[02:11] If these two are aligning with each other, there will be a word 3 in that part.
+[02:15] If you look at these queries in this area, we will realize that the words that come before the drinking, the words can come before the water, they are changing.
+[02:26] And since the most important word here is the adjective that we are using, which is hot, it means that the benefits or the risks or some other types of sections like disadvantages or the side effects,
+[02:38] some other aligning or let's say consolidating terms will be appearing together.
+[02:44] The thing is that in our supplementary content, we are trying to give some of these probable probabilities or the possibility of word seconds a little bit further.
+[02:54] This way especially we focus on after eating or after dinner, before dinner, during dinner, drinking hot water before sleep or when something else happens,
+[03:05] drinking hot water when you have a headache or when you have a toothache or many other types of context here that actually we can add to our supplementary content.
+[03:15] The reason that I don't directly add some of these rich word seconds directly to my macro context is that inside the queries, we already have a really clear contextual signal
+[03:29] because the specific query is here from both of the sources that we are targeting site-wide or the page-wide, they are aligning with each other in a really good way.
+[03:40] Most of the time you can get these small contact signals from the bottom parts or the queries that these pages actually are ranking with lower query volume.
+[03:49] The important thing here is that in terms of your specific word seconds or the seconds modeling, whatever you have chosen in this area,
+[03:57] the transition in your contextual vector from first macro context area to the micro context section, it always to be able to be connected to each other.
+[04:08] When we ask for what kinds of water can you drink hot, we are trying to unite word seconds hot water with the hot Arctic water, hot luxury water or hot mineral water, hot vitamin water or many other things in this area.
+[04:26] When it comes to this specific volume question, drinking hot water daily or drinking hot Arctic water daily and when it comes to the base time to drink, it is connected to the actual best temperature to drink.
+[04:38] So, frequency, timing or specific measurement for specific hot water definition, all these things are coming together in the context of providing unique engrams, word seconds in a proper order as well.
+[04:53] Most of the time, try to leave these type of things a little bit to the bottom part. You can even talk about actually not just drinking hot water but also using hot water for massage or therapy or other types of things and you can explain its benefits in this area and you can connect these things to the health and from health to the drinking hot water one more time.
+[05:12] And if we need to talk or show a few examples in the recurring neural networks, we have all these seconds one by one.
+[05:21] If you check these seconds as pronoun, verb, article, adjective and the noun, these things always will be coming together in different types of contexts as well.
+[05:30] You can change movie with something else or awesome with something else but there are some constraints.
+[05:35] If you use a certain type of noun here, some of the adjectives, they will be eliminated and based on that, always you will need to think about word seconds as much as possible.
+[05:46] And in terms of the probable probabilities of these word seconds, it is called seconds modeling.
+[05:53] If you are not able to think some of these word seconds in a proper way, there are some certain other ways to imagine these things as much as possible.
+[06:01] For instance, we can actually use some of the large language models to predict the next word or we can use sometimes these type of simple Chrome extensions.
+[06:11] I don't use this type of Chrome extensions personally, but let's say if you don't know what to do or have to do exactly, text optimizer or some other options, they might help you to see some of the word seconds.
+[06:25] My suggestion to you is that try to always use your brain first.
+[06:29] Then if you need really, try to get a little bit support from some of these options as well.
+[06:35] And when you look at our supplementary content in this area, you will realize that we always overlapping with different types of nouns or adjectives while creating the best possible connected question to the previous sections as much as possible.
+[06:49] And whenever we have a possible connection, we actually use some of these anchor text in this area.
+[06:56] Thank you.

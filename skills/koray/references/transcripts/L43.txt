@@ -1,0 +1,68 @@
+# 43-Lecture 43 - Contextual Border (6 Min.)
+
+[00:00] Hello, this is the 43rd lecture of the Semantic SEO course. In this lecture, we will look at
+[00:06] our contextual border and the bridge between the macro and the micro context section. So,
+[00:13] in this area, inside our contextual structure, we use a rule, exact definitive answer, an expansion
+[00:21] of evidence, which means that the first sentence that we use for answering this question, it
+[00:27] will be giving the answer directly, precisely, and with certainty, which means there is no
+[00:34] way that we are using a modality like should, may, might, or can. We directly give the
+[00:40] fact, then we expand it further with further evidence by supporting it. We are using different
+[00:48] types of representatives of this specific main answer, and we are also always giving different
+[00:57] types of phrase sentences with different context variations. So, to be able to explain this section
+[01:04] further, of course, we will be checking our articles as well, but at the same time, sometimes,
+[01:09] after giving this rule, I add certain or extra instructions, like explain it with milligrams,
+[01:18] calculation formula for different genders, weight, or hates. This especially helps authors
+[01:24] to what to prioritize in this answer, which means that the first unit, measurement unit
+[01:32] that we will need to be using will be actually a milligram, then we will actually give a
+[01:35] formula to calculate this thing after our actually exact definitive answer, then we
+[01:42] will need to vary the formula for different genders, and the weight and hate will be
+[01:46] part of it as well. So, basically, in this area, the rule that we are using, it is coming
+[01:53] from the rule section, and this helps us to decrease the amount of time that we will
+[01:58] need to spend for every article methodology that we are writing. If you are able to
+[02:05] train an author, you will be able to use shorter article methodologies, which will
+[02:10] be helping you a lot. This section will tell list definition and listing, which means
+[02:16] that we will need to use a sentence to define the list. One of the mistakes that
+[02:22] the SEOs do is using half sentences, the sentences that they didn't complete, like
+[02:27] benefits of drinking water, they tell, and they just put actually a column, which is
+[02:32] a mistake. You should actually complete sentences always, like benefits of
+[02:36] drinking water in the morning are listed below. There is one more rule
+[02:41] that I am using, like descriptive list definition. I don't use it always, but
+[02:46] if I use it, in this case, you will need to give a different and
+[02:49] variative definition of benefits of drinking water, in a way that you can
+[02:55] actually connect this section, especially to the next headings or the next
+[02:59] heading sections. For instance, you can actually directly tell that benefits of
+[03:03] drinking water varies according to the water drinking time or amount or etc. So
+[03:09] you can give criterion in your descriptive list definition, but I don't do it
+[03:13] always, because this is an H4 or H3, but it will be going to the H4 section.
+[03:19] If I use the descriptive list definition, usually I don't add these, but I need, as I
+[03:23] say, voice search sessions and more accurate answers to actually have
+[03:28] further authority here. So I just keep this section short so that I can go
+[03:31] further more in this area. You will always need to calculate the cost of
+[03:36] your content briefs and the article output, because whatever I put here, it
+[03:40] is cost for the project. And at the same time, if I keep this section too
+[03:46] long, which means that we will be diluting the importance and the context
+[03:50] of the previews and the next sections. Imagine that I answer this question
+[03:53] with 10,000 words, which means that there is an article inside the article
+[03:57] and it will be affecting the macro context. The topicality and overall
+[04:00] relevance calculation is one of the most important things for being able to
+[04:05] rank. And here, once we give our list definition, now we give our listing,
+[04:10] which means list definition and listing. Use the word morning and
+[04:14] synonyms within the list elements. Everything here that you see, these are
+[04:19] list elements. And I want the person to use the word morning and the synonyms,
+[04:23] because they appear in these queries, like they or some other variations. And
+[04:29] to be able to create a certain types of relevance just after this, I need to
+[04:34] use it further. And that's why also I am adding it into my specific
+[04:40] heading here, which is under and also after, directed this, which is connected
+[04:46] here too. And being able to relevant in this part to this anchor text will be
+[04:51] helping that specific article even further and we will be able to
+[04:54] outrank both of these targeted pages even better. And then we also ask what
+[05:01] are the benefits of drinking water every day. We here give the format
+[05:05] because I don't want to use a list. This section is important for choosing or
+[05:10] in terms of choosing the right format, because we always need to use right
+[05:15] format in the right spot, which means we don't want to compete against our own
+[05:20] answers. If you have a macro context match for a specific query network, use
+[05:27] the correct format there, not in everywhere. And basically here we tell
+[05:31] the search engine that to answer this question, go here first. This is just a
+[05:36] supporting page and supporting evidence. You don't have to use the most
+[05:41] comprehensive or the directly correct format in the supplementary content. And
+[05:47] in the next lecture, we will talk about it further. Thank you.

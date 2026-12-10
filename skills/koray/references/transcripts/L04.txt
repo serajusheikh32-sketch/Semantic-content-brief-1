@@ -1,0 +1,29 @@
+# 04-Lecture 4 - Topical Map Components (6 Min.)
+
+[00:02] Hello, on the fourth lecture we will talk about the central search intent. So you remember the source context, basically it is unification of how you make money and who you are and your brand identity.
+[00:13] So we are making money here by providing visa consultancy, but there is something that actually you will need to understand here. Because even if you provide a source context and even if you unite it with your actual central entity, you will get a central search intent.
+[00:31] But always try to augment the context. If I would ask you what is the main purpose or what is the main search intent here, most people usually tell me this, taking visa.
+[00:45] This is not the main or the major search intent here. You will need to check the second lecture one more time because there you will see that how these things are actually connected to each other.
+[00:57] Taking visa is just one step there. The purpose of this specific user group, actually it is visiting or knowing, learning or travelling or living, let's say in or two or four or around Germany.
+[01:16] If you are able to create these type of functional words and these type of predicates, you will be getting your macro context for entire topical map, then you will actually shape your entire central search intent around this.
+[01:32] As in central entity, a central search intent has to appear in all of the content briefs, all of the website, all of the web pages, especially in the top part in the main content.
+[01:45] The website always should talk about the same thing and it has to create similar context vectors, which means one of these predicates will be appearing at the top of your content all the time, maybe in title text, maybe in introduction areas, maybe in headings, but somewhere in the main content, it has to appear especially together with an internal link.
+[02:08] Because the purpose of the outer section of the topical map, as you see here, we don't talk about visa. In the core section, we only focus on the monetization part and the root and the central entity here, it doesn't focus on the main section of the core section of topical map or the outer section, it is an independent part.
+[02:29] So in this case, once you create your central search intent, try to make it actually shorter to understand the main idea. And here, no and go, let's say, and here we can tell that Germany.
+[02:43] So if you are able to understand the query search language a little bit, you will see that no and go will be entailing all these predicates.
+[02:51] And actually, we also talk about this in the predicate section or the predicate case study and the Germany is our central entity. Once you get your actual central search intent, you will realize that knowing and going to the Germany with one of these visas is in the core section.
+[03:12] But in the outer section, we don't have the go section or the go part of the central search intent that much, but we always have the no.
+[03:20] The thing here is that the core section of topical map is mainly unification of central entity with the source context, while outer section of the topical map is unification of this specific central entity.
+[03:36] The one of the predicates in your central search intent, which is no. And outer section of the topical map will mainly be linking the core section.
+[03:47] And basically, the outer section is actually for better and higher historical data, getting more sessions, getting more queries and proving the point that we are actually more relevant to this specific entity.
+[04:02] Because when you think about the search or entity oriented search like this, here we have actually an information graph, let's say, and this is Germany.
+[04:14] And here we have the visa. And if you think like that, the core section goes even deeper. All these things here, the small bubbles here, all these things are again connected to visa or visa related things one by one or in a bulk way.
+[04:29] But these things here, these are in the actual outer section and these are different from the previous parts. We have different attributes here, like the, let's say, religion.
+[04:38] Or here we have the flag and here we have, let's say, the politics for specific entity, which is Germany.
+[04:44] And in this case, the search engine will see that if you are able to provide more information for all these outer section and for all these attributes and the possible context that can come from them.
+[04:56] If you are able to provide enough level of expertise and also enough level of accuracy, unique information and continuous quality increase, the search engine actually will be increasing your websites, your sources, context, contextual relevance to the Germany.
+[05:13] And if you are able to be closer and more relevant to the Germany, it means that you will be able to rank higher for visa section two.
+[05:20] So all these things here, they are proving your overall topical relevance to Germany. Now we and all these sections will be creating a possible contextual connection to the visa and all of them will be linking also directly to the visa section.
+[05:33] And I think here is that these will be happening. All the countries inside Europe and all the countries inside Europe, they will also be linking each other to then all the continents also will be doing the same thing too.
+[05:47] And that's why we call this a semantic content network. We focus on entity type, we create a topical map, then we actually integrate it to the other entities, then we connect and associate everything together.
+[05:59] In the next lecture, we will give a summary of this area, then we will talk about actually the process, title tags or the process version of the topical map. Thank you.

@@ -1,0 +1,52 @@
+# 14-Lecture 14 - Koray's Frame Work (Context is Everything) (4 Min.)
+
+[00:01] Hello, welcome to the 14th lecture. So the thing that you see in this screen is basically the most important part of the Koray's framework.
+[00:09] I always use a contextual vector, contextual hierarchy, contextual structure and contextual connection.
+[00:15] When it comes to semantics, everything that you see, they are always about actually the context.
+[00:20] So basically, the first thing that I do is taking the search query terms.
+[00:27] Then from these queries, I generate these questions and I give questions a kinds of order, which means actually I prioritize them.
+[00:35] Then I create a kinds of hierarchy for these questions. Then I create a kinds of structure.
+[00:41] Basically here, I explain you how you should be answering these questions in what format, whether you should be using a table or list.
+[00:49] If you use a table, I will be even giving you the row count, the column count and the column names and the column order.
+[00:55] I will be giving you those sentence that you will need to be using before the list, after the list.
+[01:00] I will need to even give you actually the image design that you will need to be using and the image alt tag.
+[01:05] How many statistics or what kinds of researchers that you should be putting there.
+[01:10] And this is not just for the informational content. For e-commerce too, we are using the same thing.
+[01:16] In our case, the web story, if you check the articles and the videos, you will see that there are really good amount of actually e-commerce cases as well.
+[01:23] Just according to the main context, we just change the format of these things.
+[01:28] And when it comes to the contextual connection, these are the internal links and anchor text that we are using.
+[01:34] In my methodology, in my topical authority methodology, I always use the most important anchor text in the root.
+[01:42] So as I say before, in my methods, always there is a root, there is a seed and there is the node.
+[01:49] So the thing that you just see in this part actually, it is a root article.
+[01:54] Basically, it will be connected to the most important thing and the most important things, they will be connected back to here.
+[02:01] And according to the connections, we have different types of internal link prioritizations.
+[02:06] For instance, if you look at here, you will realize that.
+[02:09] First, we will link to the actual Europe.
+[02:11] Because all the counter-related root articles, they will be linking to Europe.
+[02:16] Then from Europe, the Europe section will be linking back to all the countries.
+[02:21] And this is where actually, after me at least, the specific project a little bit implemented things differently.
+[02:28] Because they have broken this structure.
+[02:31] If you examine it, it will be better.
+[02:33] Most of the time, if the structure is wrong, I use these type of colors.
+[02:37] The red color in the contextual connection, it might signal two things.
+[02:41] One is, I put here the internal link, but this article brief is not read yet or the article is not written yet.
+[02:48] Basically, it actually makes the SEO to remember to insert the internal link here by providing a contextual bridge between these two nodes.
+[02:56] Or it is skipped, for now at least.
+[02:59] And there are other types of colors that we will be talking about that too.
+[03:03] So inside the contextual vector, the first heading is connected to the last heading with a proper type of order.
+[03:11] And if you look at the bottom part, you will see that we actually have very much more internal links and the anchor effects.
+[03:18] In my methods, I don't use that much boilerplate internal links.
+[03:22] Most of the time, I put internal links to the main content so they can actually have heavier weight inside for the crawlers.
+[03:29] And also page strength flow and also the relevance attribution.
+[03:33] So when it comes to these supplemental links, as you see most of the time, the heading hierarchy here is like H4, H3, or HY4, again H3.
+[03:42] Which means that according to the order and according to the heading hierarchy, we directly actually change the weight of the link there.
+[03:50] And there are many things here for me to explain.
+[03:53] So right now, I'm just giving a kind of general explanation.
+[03:57] And in the future lectures, we will explain all these four or five different columns one by one.
+[04:02] For instance, how we filter the queries and how we parse these queries, how we generate questions,
+[04:08] and then how we determine this structure and how we order the internal links.
+[04:13] This is the most important part.
+[04:15] Once you get it, the next step is just training the author and making them write these things.
+[04:20] And you will get good amount of recordings in the future lectures for all these things.
+[04:25] So you are finishing the fundamentals and the starting.
+[04:28] Good job. See you in the next lecture.

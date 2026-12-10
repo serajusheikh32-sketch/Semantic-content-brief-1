@@ -1,0 +1,55 @@
+# 35-Lecture 35 - Contextual Vector Construction from Different Web Sources (5 Min.)
+
+[00:01] Hello, this is the 35th lecture of the Semantic SEO course and in this lecture we will try to
+[00:06] understand the order in this area or the structure in the contextual vector and its combination
+[00:12] or alignment with the queries that we are choosing. So I told that this will have heavier weight
+[00:19] in our contextual vector than we will be taking some other types of context terms in this area
+[00:24] to be classified together with this source. Then we will be using this area especially
+[00:28] for the internal links. One more thing is that, I need to tell you, while using this section,
+[00:36] it is important to balance your uniqueness. If you are a too unique source, which means if
+[00:42] you are too different than the others, which means that you are writing in a different way,
+[00:47] you don't have consensus or you don't align with the existing authorities, it might be really hard
+[00:53] for you to start ranking on that point. Search engines don't have the perception of the fact,
+[00:58] they just have the consensus from the alternative sources. Which means that this section is also
+[01:05] for taking the initial approval from the search engines. Once you have the authority, once you
+[01:10] are in the topical authority state, then you can determine what effect is for a search engine,
+[01:14] then you can go and be unique as much as you want. So for ranking and for also consensus and
+[01:21] also being classified together and for mostly internal links. And when it comes to this area,
+[01:26] you will realize that we use a numeric value. In my case studies, in your free training,
+[01:33] I many times told that if you use a numeric value at the beginning of your H1 and the title tags,
+[01:39] you will be increasing your rankings. It will also increase your CTR as well.
+[01:46] When you look at here, we actually have our most important phrase seconds and also the central
+[01:52] search intent directly here. And here we have the attribute, the most important attribute of the
+[01:58] central entity. Then we have more specificity because when you look at the benefits of drinking
+[02:04] water, context might be anything, physical performance might be there too, since we
+[02:08] have the word physical here. But we mainly focus on the health, in terms of physical health,
+[02:12] in terms of psychological health and in terms of nutritional daily intakes, again for the health.
+[02:20] So you will need to combine all the words that you put in this area to create small different
+[02:26] contextual vectors, then you will need to distribute them. When you look at this area,
+[02:32] you will realize an important thing. All the first words that we are using, these are
+[02:39] predicates. And as you see here, we have mainly positive predicates, improves, increases, improves,
+[02:48] treats, helps, prevents, carries, regulates, provides, protects, flushes.
+[02:57] Okay, it's a bit natural, but improves one more time, helps, improves, improves, protects.
+[03:04] My suggestion to you is that you should understand the context of the predicates as much as possible.
+[03:11] If you will go with the actual harms of drinking too much water, it will be in this case,
+[03:16] and you will see that actually instead of increases, mostly we will see the words like
+[03:21] decreases, causes, and most probably let's say breaks or crates, and this type of other
+[03:30] words. When you look at it to do a second section here, you will mostly see actual nouns
+[03:38] like physical performance, energy, which is again connected, brain function, constipation,
+[03:45] kidney stone, weight loss, hangovers. Another important thing here is then I could tell
+[03:52] actually decreases weight, but I need to tell helps for weight loss, because weight loss should
+[03:58] stay in this way, and decrease is not contextually helpful on enough level.
+[04:03] Now here we have dehydration, oxygen, cells, digestion, body temperature, electrolyte,
+[04:09] organ tissue, bacteria from bladder, immune system, depression, productivity, muscle growth,
+[04:15] and joint. So next step for you is actually distributing the concepts or the unnamed
+[04:21] entities in this area to do our context entries. For instance, when you look at the
+[04:28] word physical, the energy, physical performance, and some other sections in this area like oxygen,
+[04:34] cells, and others, or oxygen to cells, these are relevant to most of the physical section.
+[04:39] When you look at the brain functions, it's actually psychological. And whenever we write
+[04:44] something here, it is connected to one of these things, and always we will be staying
+[04:49] in the same context, which is health benefit of drinking water in the context of these specific
+[04:55] context entries, which means that we are actually creating small word combinations with the
+[05:01] proximity. At the next step, we'll be actually creating a kinds of order first predicated,
+[05:07] then the noun, and nouns are also ordered with a proper structure. It's not a coincidence that
+[05:14] we put physical to the first place, and directly we use the word physical one more time. And it
+[05:19] will be explained in the next lecture. Thank you.

@@ -1,0 +1,58 @@
+# 21-Lecture 21 - Contextual Structure (4 Min.)
+
+[00:01] Hello, welcome to the 21st lecture. In this lecture we will talk about the contextual
+[00:06] structure. Inside the contextual structure basically we tell authors what they
+[00:11] should be writing and in what format. If you look at here, the first thing that I
+[00:15] want to give here is the population, then the location, then the names of the
+[00:21] neighborhood countries, then the official name of the country, capital city and the
+[00:25] form of the government. I have chosen these specific attributes. The first
+[00:29] reason is that you should understand this. Whenever you put something here,
+[00:33] someone spends money. This one your purpose is not creating the best, best,
+[00:37] best possible article always. Your purpose is just being better than the
+[00:41] existing competitors so that we can actually proceed in a cost-effective way.
+[00:46] And we have focused the population because it's the most important
+[00:50] attribute for us in the context of these things and we will
+[00:54] need to connect population to the location because it's our first anchor text that
+[00:58] we use in this area. And there is a map behind all these things of course. As I
+[01:03] say, nothing is random here and sometimes if we change a single question
+[01:07] from here, a question from the next content brief, it might also
+[01:11] change as well. When it comes to the contextual structure, besides choosing the
+[01:17] attributes with a certain order, which means the author will need to give
+[01:22] population before the location. Besides that, we also give the format. We also
+[01:28] give the phrases that the person will need to be using. For instance, this
+[01:31] specific phrase will need to be used here as it is stated in the rules
+[01:35] section with these quotation marks. And sometimes if you tell that you should
+[01:40] be using actually a kinds of list definition and listing. It means that
+[01:45] you will need to define the listing with a single sentence and you will
+[01:48] need to give your actually listing with a specific order and we give also
+[01:52] these type of examples as well. And besides the format, besides the order
+[01:58] of the attributes, sometimes we also give certain types of let's say
+[02:04] necessities. For example, names of the entities, dates or units like Celsius or
+[02:10] Fahrenheit or certain types of entities that will need to be actually mentioned
+[02:15] in this area. For instance, when you ask for the
+[02:18] internet extension, we give the let's say domain extension and we also tell
+[02:23] that what is the distribution of it for the existing websites and is it
+[02:27] necessary to submit an official document to get the relevant extension.
+[02:31] We didn't ask this question as you see inside the contextual vector, but we
+[02:36] asked that question inside the contextual structure. We would ask this
+[02:40] question if this internet extension would exist in our H1 or really
+[02:47] important areas like the top question areas. So that's why once we actually
+[02:53] distribute our overall contextual vector, the extra things will need to be
+[02:58] accessed in that subsection and we call these things as preceding question.
+[03:04] First, we give an answer to our representative question,
+[03:08] which we have written to the representative question here.
+[03:11] Then we ask more specific question in a connected way
+[03:15] and then we also answer it. This is called inclusive semantics, which means
+[03:19] we give an answer then we ask the next one. But we don't ask any more questions
+[03:24] because if we keep one of these sections really long, it means that overall
+[03:29] contextuality of the document will be changing.
+[03:32] That's why inside the contextual vector and in the structure, we will need to
+[03:37] share these spaces in a logical way. For example, if you talk about the
+[03:41] internet extension in the most of the document like this,
+[03:44] it means that context is already broken and our H1 is not connected to this body.
+[03:50] And in this part, we try to keep every section richer than our competitor, but
+[03:54] also we don't go so deep. For the certain sections, if we go through
+[03:58] these specific articles, then we go deeper only for that contextual
+[04:03] domain as well. In the next lecture, we will talk about contextual connection,
+[04:08] then we will check some other content briefs, then we will move on.
+[04:11] Thank you.

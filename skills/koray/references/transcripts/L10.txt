@@ -1,0 +1,26 @@
+# 10-Lecture 10 - Context Specification with IR Zones (4 Min.)
+
+[00:01] Hello everyone, in the 10th lecture we will talk about the image alt tags and also the image URLs.
+[00:07] So the first thing that you should understand for both of these things, I use these things for reflecting my overall topicality and the contextuality better.
+[00:17] Basically, whatever you see in web page title tag and web page URL and web page description, in the image URL in the image alt tag we just expand it further and vary it further.
+[00:27] If there are certain types of words or the vocabulary that I didn't use before, I use them here. For instance, chlamytic, let's say, and here we have chlamate and chlamytic, then here we have also vegetation, which is a similar word to the fauna.
+[00:43] And orbotonic, it's up to you. But based on these specific variations, we always try to reflect our topicality better to increase overall relevance.
+[00:53] In the image URLs, they might be slightly longer than the URLs in this area, because as you see here, we always use a single word.
+[01:01] But when it comes to the featured image URL, we can actually use longer phrases or multiple words in this part. And most of the time, I don't exceed the three words.
+[01:13] Even the image URLs, I try to use shorter ones. The purpose of using shorter URLs is actually providing search engines a kind of cost advantage. The shorter URLs, they are better for search engines to process.
+[01:26] And as a tip, if a search engine sees two duplicate pages, exactly the same, but let's say there is no canonical tag at all, they usually choose the shorter URL as the canonical one.
+[01:38] And at the same time, when you use shorter URLs, it's easier for them to actually augment these things, verbalize these words, and understand the main context of that specific URL as well.
+[01:48] When it comes to the image L tag, I usually try to use the words inside my image URL with even more verbalized. Whenever you see the words in this part, they are like actually variations or expansion of the words in the image URL.
+[02:02] So nothing is random here. German life cycles, living conditions cost in Germany, let's say German language education and language schools, or many other things here, we can also use them, or we can decrease the distance between different types of words too.
+[02:17] Because when you look at here, the cost and the Germany, there are actually, there is a little bit distance in this area. But if you look at here, cost and Germany, they are really close to each other.
+[02:28] If we aggregate all the words that appear in all these sections, you will be able to get the overall topicality of the website. You will understand which word is closer to which word, and in what way, and what are the vocabulary changes.
+[02:40] And all of them are actually for reflecting relevance and increasing the overall responsiveness too.
+[02:44] When it comes to the core section of the topical map, this section is of course more important, and here we try to actually use some other enriching context terms as well.
+[02:56] And usually, as you see here, this part, especially alt text, they are longer. In my headline or featured images, I don't use sentences. I usually use conjunctive words like and.
+[03:07] I don't use complete sentence, but I just use context terms like German permit or application for citizenship in Germany, etc.
+[03:16] In the future lectures, I will also explain how I design my headline images. I always use a text in my images. Usually that text is a shorter version of my hitting one.
+[03:27] And I put it to the top or to the bottom. I always add my brand. I always use unique images. I always license the image to show the human effort that we actually put there.
+[03:37] And at the same time, the image should be so unique that it should be like first image the search engine has seen, so that actually they can evaluate you as an alternative source earlier.
+[03:48] And the objects inside the image, especially objects at the center of the image, they should be reflected in your alt text.
+[03:56] The other surrounding objects, they are not that much important. And we will see these examples as well in the future lectures.
+[04:03] Thank you.

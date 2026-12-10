@@ -1,0 +1,1214 @@
+# 00-4-Semantic SEO and Topical Authority Instructions
+
+[00:06] So first of all, thank you for having me here. It's a great happiness to be in Saigon. And at the same time,
+[00:12] I know that there is a party just after that. I will also get the runt there. So if you come, I will be happy.
+[00:18] Thank you. And if you are planning to have like three or four drinks, make it like eight or ten, because you will definitely need it,
+[00:26] because our brains can actually melt down after my presentation a little bit. And
+[00:30] today, actually, we will talk about the semantics, but everything won't be about that.
+[00:35] We will also talk about a little bit the reason behind it.
+[00:37] And we will also talk about the page rank to understand the logic behind that as well.
+[00:42] And as you already know, Googlers, usually they call the page rank as a kinds of bad word,
+[00:48] but it doesn't have to be always a kinds of bad word as well.
+[00:51] So I will answer two simple questions, because when I, after I published a topical authority case study, and after I actually
+[00:58] conceptualized that, I just realized that some of the link building agencies,
+[01:02] and I believe some of them were behind the comments on the YouTube video,
+[01:07] they actually started to talk about a little bit badly about the topical authority. So first of all,
+[01:12] I can definitely tell that I am not against buying links.
+[01:16] So even if actually you want to sell it to me after I just go there,
+[01:20] I will buy some. So you can come and offer some of your links as well. And at the same time, do I buy links?
+[01:27] Yes. From time to time,
+[01:28] I also do these type of things as well, because I am actually in holistic SEO, which means that if I'm able to realize that my
+[01:35] website will rank higher whenever it is rainy, I will worship to the rain guard so that every day actually I see the rain
+[01:41] and my website actually goes higher in the rankings. So I don't have that much limitation in my SEO, whatever works,
+[01:47] I will be doing that. But when it comes to actually topical authority,
+[01:53] if you think that, does it have to make sense?
+[01:56] So when you look at the SEO, we actually do many things and some of these actually practices,
+[02:02] it actually doesn't have to make sense always. For instance, in 2016 and 2017,
+[02:07] I was actually a manager for a PBN and I was in Istanbul and I was in the blackhead casino industry.
+[02:13] The casino industry in Turkey, it's a little bit different because it's illegal,
+[02:16] which means that really awful people work in that industry on that time.
+[02:20] And I had really a good amount of PBNs on this time, like 3,000 websites, and we lost all of them in one day.
+[02:27] Then I actually started to do some attacks on my competitor.
+[02:32] So in blackhead SEO, you always don't try to actually rank higher.
+[02:36] Sometimes you try to make your competitor to lose rankings.
+[02:40] So I actually tried to do some DDO's attacks on them.
+[02:44] Then I realized that they even gained more rankings.
+[02:47] So imagine that you do DDO's and the website increases its rankings more.
+[02:52] Then I realized that they never sent me a DDO's attack, even if I sent them,
+[02:58] because they always attract that.
+[03:00] So my point here is that when you look at the SEO practices, it doesn't always have to make sense.
+[03:05] Sometimes it just works. But if you read it, if you read the research papers,
+[03:09] if you read the patents, or if you read the Bill Slavsky for years, every day, seven hours,
+[03:14] after a point, you will start to get things.
+[03:16] And in this case, I actually realized that whenever I sent DDO's attack to my websites,
+[03:21] they were increasing their rankings because Google thought that this was actually a direct traffic to my website.
+[03:27] I was sending basically fake traffic to my website.
+[03:30] And Google thought that, okay, we have page rank, we also have direct traffic.
+[03:35] So this should be a brand, and we should actually start to rank it higher.
+[03:39] So then I conceptualized this as rank merge.
+[03:43] On the web, we actually have many different types of things, because, for instance, the porn websites,
+[03:49] when you look at them, they don't have any links.
+[03:52] No one links the porn websites, but I believe many of us here, they visit as well.
+[03:57] So when you look at here, porn websites, they don't have page rank, but they have traffic.
+[04:02] Some other websites, like universal websites, they have page rank, but zero traffic.
+[04:07] So in a way, a search engine has to find a kind of balance between page rank and the actual traffic,
+[04:12] so that actual links can make more sense.
+[04:14] In my situation, I can tell that page rank is a kind of for blind librarian.
+[04:20] If you think about the blind librarians, you will realize that.
+[04:24] A blind librarian basically tries to understand the relevance, but they don't get the book at all.
+[04:29] If you hold a book like a blind person, you will realize that there are some words around of the book,
+[04:34] but you don't understand the sentences.
+[04:36] But you have to put the book somewhere into a kind of shelf, so that you can retrieve it back when it is needed.
+[04:42] So rank merge was just a kind of helpful thing there.
+[04:46] But if you think about the topical authority, it is not about signals that come from this page rank that much.
+[04:54] It's actually basically about understanding the content as much as possible.
+[04:58] So I can also tell that when I found this concept, and when actually I formalized the concept,
+[05:03] it was a kind of actually protest, not against the link building or the link builders.
+[05:08] It was a kind of protest actually against not understanding the search engine.
+[05:12] If you are able to understand the search engine in a proper way, you will always be able to actually rank higher.
+[05:17] But if you don't understand it, you can lose 3,000 websites, as I did before, in one day.
+[05:23] Then we actually spent nearly $1 million to understand the Google algorithm, and we failed.
+[05:29] Then, actually, I started to work in whitehead industries, then I am here.
+[05:36] So you all actually know this specific case study, and in fact, in reality, I have sent this specific article to the five different mainstream SEO institutions.
+[05:46] They all rejected it, because they didn't get it, and also they didn't believe that.
+[05:51] The sixth one, I won't mention, but you know, they accepted to publish it, but they forgot to publish it on that day.
+[05:59] So I needed to actually push them harder.
+[06:01] Then three days, nothing happened.
+[06:03] Fourth day, I realized that there are eight notifications on my phone.
+[06:07] I said maybe a few people read, but it didn't stop with a few people, because many of the people, or many of the audience here, they started to understand.
+[06:16] So I was about to come closer to my purpose in this case.
+[06:20] So about the samples.
+[06:22] Some of the files that I will be showing here, it's only for you.
+[06:25] Probably the online version won't have these things here.
+[06:27] So you are lucky to be here, actually, directly in this room.
+[06:30] So some of these samples, they will also include some certain types of internal SOPs that I actually use, and I will also give the website name.
+[06:41] So the first one is the coolest, an English website, and we actually came from 800,000 clicks of the Trimian clicks in six months.
+[06:49] We didn't use the links, not because I am against using links.
+[06:52] I don't care about that part.
+[06:54] Just I didn't need to use them.
+[06:56] And we heavily use semantics on this specific website.
+[06:59] AI is not used as well.
+[07:00] It is actually a heavy semantic website, but I cannot tell that actually we had to fire five people during the trainings as well.
+[07:07] So it's not that much easy, too.
+[07:09] So the first thing that I did in this specific website is actually filling the topical gaps, because this website here, if you check it, you will get it.
+[07:15] It is a kind of general topic website.
+[07:17] Entertainment, architecture, social skills.
+[07:20] There are many different types of sub-segments.
+[07:22] And I had to unite all of them under the personality types.
+[07:26] Here, actually, you see that there is a kind of topical map that I created directly for the personal types.
+[07:32] The most important section is actually here, the publication date, because first thing that you should do, once you choose a topic, you should always create a kinds of publication frequency.
+[07:42] If there is no frequency for this specific topic, you won't be able to take the attention of the search engine and you won't be able to rank higher.
+[07:52] And for this part, the text section that you see, actually, it shows a kind of content brief that actually I use.
+[07:59] There are many columns in this area and every column has a different purpose.
+[08:03] You see the headings, you see the article methodology.
+[08:06] Some people in this room, actually, they already have seen these things before as well.
+[08:10] Anchor text, sentiments, annotations text, which is a text around the anchor text, nothing is random in this area.
+[08:16] And sometimes some of these content briefs, they are like longer than 10,000 words.
+[08:19] Imagine the article in this case.
+[08:21] Sometimes we spent like two hours until I configure this specific briefs.
+[08:26] And in this specific ones, you will realize that context vectors or contextual hierarchy, contextual structure or contextual connection.
+[08:34] Basically, there are many different types of concepts here, but probably I will call these things as basically like Corey's framework or something like that.
+[08:42] But you should understand that everything here is basically about context.
+[08:47] Anything you see about semantic issue is basically about context.
+[08:52] So sample two, this is my favorite business model because we sell a bottle of water for 90 euros.
+[08:59] So also we need a little bit investment for this project.
+[09:01] If you want to be part of it, we can talk.
+[09:05] And in this specific website, we actually published 27 articles, only 27.
+[09:10] We only use PHP people or real experts.
+[09:13] And with 27 articles on health industry, we were able to take this amount of traffic.
+[09:18] And you here actually see that my topical map, I have marketing section, mocktails, or there is a little bit link separate, but this is for internal links.
+[09:27] And we have a kinds of main topical map as well.
+[09:31] This is a visualization of the topical map.
+[09:34] And in this case, the section that I actually marked in this part, it is a section that I completed the topical map.
+[09:41] So we were able to complete on the five percent of the topical map, but still actually we were able to take the overall traffic.
+[09:47] You see the animation of this topical map here and all the connections.
+[09:51] They represent the internal links based on a specific type of context.
+[09:55] And this is the article that I have written this specific website before.
+[09:58] I didn't mention the name if website is still open, but soon it will be redirected to somewhere else while is it's still open.
+[10:05] I will suggest you to check the articles.
+[10:07] You can actually see how I am structuring the articles a little bit.
+[10:11] This specific small chamber that you see here is Svalbard.
+[10:16] And basically we are competing against Healthline WebMD, Medical Newsday, and Everyday Health.
+[10:21] Every click that we get is actually coming from the global authorities in the health niche.
+[10:28] And this is the basic formula of the topical authority.
+[10:32] A website outranks another website for a topic for a certain amount of time.
+[10:37] And this will be creating a kinds of re-ranking.
+[10:40] If you are able to prove that, you are actually better than any other website.
+[10:44] With certain level of historical data, you will actually rank higher.
+[10:49] But exactly when is the main question.
+[10:52] So to be able to explain the when section, I will suggest you to focus on the core algorithm updates.
+[10:57] Because in my opinion, core algorithm updates is when the Google actually refreshes their own network.
+[11:04] Here actually you see again my topical map and my content briefs and all these colorizations
+[11:09] because I use lean management.
+[11:11] I don't like talking to authors that much.
+[11:13] That's why I manage them with these type of colors.
+[11:16] And in this part, you see that there is a kinds of mark.
+[11:19] So the thing here is that even if you optimize the website, we continue to lose traffic until the core update.
+[11:26] Once the core update arrived, all this traffic actually came back in a way much better way.
+[11:31] This is an English website on finance.
+[11:33] And this is about beauty and again health, same topical map and the same result.
+[11:38] Until to the core update, we lost traffic and after the core update, it came back.
+[11:45] So if you ask when exactly this ranking will be happening, it will be definitely happening after a core update.
+[11:51] Until you get the core update, you have to show the patience.
+[11:54] Even if you do everything best, even if that website is the most quality website on this planet.
+[12:00] Until to the core update, you won't get any kinds of feedback from the search engine.
+[12:05] So I will suggest to actually keep going.
+[12:08] The article that you see in the bottom part is actually a kinds of explanation or examination
+[12:15] or study for the Google's on re-ranking and initial ranking studies.
+[12:19] So you can also read it on my official website, reflecting the main topic of website.
+[12:25] So if you want to use the topical authority, you always need to actually use the main topic.
+[12:31] And the main topic has to be connected to your actual websites on source context.
+[12:38] So let's say to understand the main topic of a website, there are two segments on a website
+[12:44] and it is a little bit different.
+[12:46] Let's say this website has 999 pages about porn.
+[12:52] The last page is about Bible, which is not possible.
+[12:56] I don't know what kinds of sick person will create that website.
+[12:59] Definitely not me.
+[13:01] But let's assume and in this perfect world, everyone is like a saint and they only visit
+[13:07] the Bible website or Bible's web page.
+[13:10] No one visits the porn.
+[13:13] Not that much convincing, but this is just a theory.
+[13:17] So if I will ask you a question, what is the main topic of this website?
+[13:21] We have 99% of the web pages are about porn, but 99% of the traffic goes Bible.
+[13:29] So to understand the main topic, we will be looking at the web pages or to the traffic.
+[13:35] I usually look at the traffic and this was the reason that I actually explained the
+[13:39] rank merge, because even if you have high page rank, if you don't have traffic, you
+[13:44] won't be able to prove your authority that much.
+[13:47] You have to be popular or you need to prove it over time.
+[13:51] So in this case, to be able to reflect our main topic, I actually create quality
+[13:56] noise.
+[13:57] So in a topical map, when you construct it, not every article has to be quality.
+[14:03] Some of them will actually be less quality and they will be just for covering the
+[14:07] specific topic, but when you look at the quality notes, they are the most important
+[14:13] articles and you have to put these articles through your homepage and you
+[14:17] need to keep them closer to the crawlers.
+[14:23] This is the second sample, the coolest, the same methodology I here used as well
+[14:27] to change the main topic of the website.
+[14:29] I create a semantic content network or semantically optimized content network.
+[14:32] Then I put everything to the homepage.
+[14:34] Then I give them to the Google and the Google does the rest.
+[14:37] I just wait.
+[14:39] Macro and micro semantics.
+[14:40] In this area, I can tell that thanks to large language models and the future of
+[14:45] the SSO with the AI, you will see especially the micro semantics a lot.
+[14:49] So I will be giving you four more samples.
+[14:51] And this one here, I have an NDA and I don't want to pay half million dollar
+[14:55] just for telling a company name, but the company is actually from NASDAQ, same
+[14:59] topical map, and from NASDAQ too, we have similar results.
+[15:03] And I can tell that even if I increase the traffic company stocks, actually
+[15:06] they go down and in this part, you can actually blame the CEO rather than SEO.
+[15:12] At least when I talk to the CEO, I told this.
+[15:14] So basically SEO, I can tell it doesn't change the stock prices that much.
+[15:19] This one is a German language website.
+[15:21] It is important because even if I actually use English language in my
+[15:26] topical map, in my content briefs, I create all of them in English, but
+[15:30] authors write them in actually German, but still we increase the rankings
+[15:35] because semantics are language agnostic.
+[15:37] The same topical map and the same content briefs, they will be working
+[15:41] also in other languages as well.
+[15:44] The last example here is Cambonize, a kinds of competitor to Asana and
+[15:48] also Trello, I guess, and the same results are here too.
+[15:52] This was an existing website, so it was a little bit harder to configure
+[15:55] things because you can imagine that when you create a topical map for an
+[15:59] existing website, it is like a kinds of body surgery.
+[16:02] You just block a new arm to already existing body and it has to make
+[16:07] sense, the person should be able to use it in a good way.
+[16:11] So algorithmic authorship and content engineering.
+[16:14] As you know, Matt Diggida actually once told that working as an
+[16:18] author under cry should be a nightmare.
+[16:20] So he has a point there because I actually have over 200 rules and
+[16:24] it's not that much easy to train humans.
+[16:27] That's why I can't tell that just this week, I guess I have two resignations,
+[16:31] but I thought I actually hired five more, so I'm safe for now.
+[16:35] So probably if you implement these things, you will need to do the same as well.
+[16:41] So this is a question for explaining the algorithmic authorship to you.
+[16:45] For instance, we have a query here.
+[16:47] It says, what is a penguin?
+[16:49] And all these three sentences, all of them actually explain or define the penguin.
+[16:54] And if I will ask you which sentence creates the more relevance to the
+[16:58] specific question, what is a penguin?
+[17:01] Probably everyone will tell something else in micro semantics.
+[17:05] We just changed the word seconds and the word orders or the word compositionality.
+[17:10] And they play with the relevance.
+[17:12] I call it relevance configuration.
+[17:14] And in all of my SEO case studies, actually this is what I do.
+[17:18] Even if I'm able to increase the relevance with just 0.1 percentage.
+[17:22] And if you multiply it with 1 million sentences in entire content network,
+[17:27] you will be actually ending up with way much higher relevance as well.
+[17:32] If the query is, where does a penguin live?
+[17:34] In this case, actually relevance will be the opposite.
+[17:37] For the first query, first sentence is most relevant.
+[17:40] For the second query, the last sentence is the most relevant one.
+[17:47] So prioritizing the attributes and the context, if you have an
+[17:51] interrogative term inside the query, you always have to understand that
+[17:56] a specific type of entity you will need to be using.
+[17:59] So in this case, if you want to do this specific sentence more relevant to
+[18:04] query, you have to use a place name inside the sentence on an earlier point.
+[18:10] So realizing these type of things is not that easy when you actually
+[18:13] do SEO in the real world.
+[18:15] That's why you will always need to actually train your team as much as possible.
+[18:22] So to be able to prioritize the attributes and understanding context,
+[18:26] you will always need to understand how to process the queries like a search engine does.
+[18:31] If you use actually a single word query like penguin, you will need to
+[18:35] complete the rest of the query and you will always need to
+[18:38] understand all the possible contexts here.
+[18:40] Actually, uh, during the rubbers event, I created actually a kinds of
+[18:44] presentation here, semantic search engines and query parsing nearly 80
+[18:48] different Google designs are actually processed here for processing
+[18:52] the queries as search engine does.
+[18:54] So this is just a look to the, my algorithmic authorship rules.
+[18:58] I actually have over 200 rules, but this is only some of them.
+[19:02] And I will be sharing 14 of them just here.
+[19:04] And they are just the top level ones.
+[19:06] And I can tell that in my experience, I am able to just implement.
+[19:10] 39 of them with the authors, if I am lucky, it becomes 40.
+[19:16] And this is actually a code language that I am using inside my content briefs
+[19:21] because it's sometimes hard to explain everything to the authors.
+[19:24] That's why from time to time I use these type of sections.
+[19:27] For instance, what kinds of a sentence you will be using before the list
+[19:32] after the list, after the heating, or what kinds of a sentence you will
+[19:36] be using just after the heating.
+[19:38] If there is a comparative word, I actually configure everything in this area.
+[19:42] It is a little bit beyond human patient.
+[19:48] Sorry.
+[19:50] So the first rule is actually be certain.
+[19:53] For instance, even if it is, it looks like a fact.
+[19:56] If you tell a sentence like some will rise tomorrow, it doesn't mean
+[20:00] that actually this is a fact because you are using a wrong modality.
+[20:04] Some will rise tomorrow.
+[20:05] Sentence is just your opinion.
+[20:07] Some rises every day is actually a fact.
+[20:10] If you understand from the NLP, you will realize that any sentence
+[20:14] with will, should, or have to, or need to, or these type of sentences,
+[20:19] these are not sentences or declarations, basically for the fact extraction.
+[20:25] Cut the fluff out.
+[20:27] This is the second rule actually I give my authors.
+[20:29] If you look at these yellow mark areas, these are context list words.
+[20:34] In other words, whenever you use a paragraph, be sure that all the
+[20:38] words that you are using, they always have a kinds of contextual relevance.
+[20:42] If you look at the second one, the green mark ones, they actually have
+[20:45] directly relevance configuration benefits for us.
+[20:52] So use numeric values.
+[20:54] I always tell my authors that do not tell me how many reasons exist or do not
+[20:58] tell me there are many reasons exist.
+[21:00] Just tell me there are five main reasons, six main reasons or seven.
+[21:04] Just use a numeric value in your sentences.
+[21:07] Sometimes numeric values are also not good enough and you will need to
+[21:10] tell me that, for instance, six severe symptoms or nine rare symptoms because
+[21:17] expertise requires using numbers.
+[21:19] And in our case studies, in all of them, I always tell authors to just
+[21:23] use the numeric values, use the percentages.
+[21:26] If I don't see any number in a content, I will just understand that
+[21:30] this doesn't reflect any expertise at all.
+[21:33] The fifth one, understanding the context of the verbs.
+[21:37] If you look at the verb increase, it is actually a verb that signals
+[21:40] the health context.
+[21:42] Improve actually signals a context for health and skill.
+[21:46] Develop signals actually just a skill.
+[21:48] If you go to the Google and if you check some of the verbs, you will realize
+[21:51] that every verb is connected to a different types of context.
+[21:55] According to these contextual zones, actually the relevance will
+[21:58] be changing for them too.
+[21:59] So give examples after a literal noun.
+[22:02] For instance, do not tell there are 40 different cryptocurrencies in Coinbase.
+[22:07] After telling that cryptocurrencies tell what kinds of
+[22:09] cryptocurrencies these are.
+[22:11] And it is important to use these type of examples as much as possible as well.
+[22:17] And using part of speech tag, if you're able to actually go to do
+[22:22] Svalbard, you will realize that for certain types of lists, I am always
+[22:26] actually using certain types of verbs or instructions as much as possible.
+[22:30] If I ask a question with how to, every list item will
+[22:33] always start a kinds of verb.
+[22:36] If you check the articles, you will realize what I mean.
+[22:39] And optimize a subordinate text, which means that sometimes the search
+[22:43] engine processing systems, they don't check entire content.
+[22:48] If the subordinate text, which means that the sentence after heeding, if it
+[22:52] is not responsive enough, they might not check the rest of the article.
+[22:55] That's why giving the answer earlier, as much as possible with the correct
+[22:59] format, it is really important.
+[23:02] Another thing here is that actually putting the if statements or because
+[23:06] type of sentences to the second part of the sentence sentences as well.
+[23:10] Actually, I have some samples here, but most probably from my USB
+[23:14] flash, but like Matt's opened a different file there.
+[23:17] That's why we aren't able to see some of them.
+[23:19] But later, if you share the original file, you will be able to see them.
+[23:23] But basically do not tell that a becomes, if a becomes B do X, just
+[23:29] tell your instruction or your result or the declaration, give the
+[23:33] condition after that.
+[23:35] The 10th rule that I use, actually match the anchor text with the
+[23:39] targeted web pages title.
+[23:41] In this case, if you want to use a sleep efficiency in your actual anchor
+[23:44] text, be sure that it appears in the targeted web pages title and also
+[23:47] the source pages heating as well.
+[23:49] If you're able to match them by providing contextual relevance too, it
+[23:53] will be providing actually best possible responsiveness as well.
+[23:57] The 11th one is do not delay the answer.
+[24:00] If I ask you, what are the benefits of the vision boards for
+[24:03] entropy nears, do not define the, for instance, the vision board
+[24:06] stare, just tell me what is the benefit, how many benefits exist,
+[24:10] which one is most important for what kinds of entropy near.
+[24:14] And in this case, you will need to think a lot, or you can use
+[24:17] sometimes to get help from AI systems.
+[24:22] Another one is balding the answer, not the search term.
+[24:26] Basically, if I ask what is a penguin, do not bolt the penguin,
+[24:30] bolt actually flightless sea bird, because it is the answer section.
+[24:34] If you bolt the answer format, you will be actually signaling the
+[24:37] answer part of your text to the search engines.
+[24:40] So the instructions be cheaper.
+[24:44] This is actually the most important rule that I can ever tell you, because
+[24:48] if you are cheaper for the search engine, they will be able to
+[24:50] rank you higher as well.
+[24:52] This is actually a Google engineer.
+[24:54] And this video is from like 11 years ago.
+[24:56] And sometimes it's true that actually I am stalking the Google engineers.
+[24:59] And in this specific screenshot in this area, the specific engineer
+[25:03] tells that, but then you will pay in cost.
+[25:07] Here, John Miller tells that because it is cheaper.
+[25:10] And here, the power hire tells that prove the cost is worth it.
+[25:14] So cost of ranking a website can't be higher than cost of not
+[25:20] ranking the website.
+[25:21] If ranking you is really, really costly, if understanding your text
+[25:26] is really hard for my systems, I won't bother myself.
+[25:30] I will just go to the other website because their content
+[25:33] is easier to process and easier to rank as well.
+[25:37] So if I asked you a question like which one is cheaper, website A or
+[25:41] website B, the website A has 600 content item, 900 triples and 59
+[25:48] accuracy, let's say, and website B actually has very much more
+[25:51] content, more triples, more accuracy, and more clarity and more
+[25:55] topics for this type of samples.
+[25:58] Usually people actually tell me that bigger website should be
+[26:01] costlier for ranking, but it is not true always because as a
+[26:05] search engine, my purpose here is not ranking more websites
+[26:08] because if I'm able to rank a single website to satisfy 20,000
+[26:14] queries, it means that actually it's better for me because to
+[26:18] satisfy 9 million search queries, I won't rank 9 million
+[26:22] different websites.
+[26:23] If I'm able to actually satisfy these 9 million queries with a
+[26:27] single website, my cost of retrieval will be lower.
+[26:31] And this is actually how the topical authority idea is came
+[26:35] up because if I am able to provide the best possible
+[26:38] information in a semantically organized way for the search
+[26:41] engines, I will be able to decrease their cost and they
+[26:44] will be able to rank me.
+[26:45] So it's a kinds of agreement with the devil.
+[26:53] Having the query responsiveness.
+[26:54] So query responsiveness is not about relevance.
+[26:57] You don't always have to have the relevance to be able to
+[27:00] rank higher.
+[27:01] When it comes to the query responsiveness, it is actually
+[27:03] about giving the correct information to the search
+[27:05] engine as much as possible.
+[27:07] In these images here, if you're able to see, I guess it's
+[27:11] not reflected because of the light, but there is a kinds of
+[27:13] actual blind librarian.
+[27:15] And when you look at the information retrieval, any
+[27:18] traditional SEO methodology that targets the on-page SEO,
+[27:22] etc., they actually try to focus on information retrieval.
+[27:26] This is actually not the place that I focus on at all.
+[27:28] I mainly focus on actually information extraction.
+[27:31] Basically, inside the information extraction, we are
+[27:34] trying to understand the sentence structures and we are
+[27:36] trying to give the highest possibility of responsive
+[27:39] answer in the earliest point.
+[27:43] To be able to increase your information responsiveness, you
+[27:45] will actually need to understand how to generate
+[27:47] unique questions.
+[27:48] This is actually a gift from my book, Keywords to
+[27:51] Questions.
+[27:51] It actually explains how the search engines generate
+[27:53] questions and there, I believe if you read 35,000
+[27:58] words, you will learn that.
+[28:00] And sample line is Ain't it the Identity Creation?
+[28:04] This is also about actually the page rank because this
+[28:07] person here that you see, Emma Kuller, she was actually an
+[28:10] ex-wife and I can tell that this is a kind of feminist
+[28:12] SEO case study because the ex-husband has a kind of
+[28:16] really strong media ownership.
+[28:18] So in this case, Mrs.
+[28:20] Emma actually told me that I want to be seen as an
+[28:22] ex-wife, I am actually a dentist, I am a cosmetic
+[28:25] dentist and actually I have a business.
+[28:27] So why this is actually about the page rank?
+[28:29] First of all, all the news sources that tell that this
+[28:33] person is an ex-wife, they have high level of traffic,
+[28:36] high level of page rank.
+[28:38] But the thing here is that the sources that I use, they
+[28:41] don't have page rank, they don't have that much
+[28:42] popularity, but even if they are not that much rich in
+[28:46] terms of, let's say historical data or even sometimes
+[28:49] topical authority, I was able to convince Google that
+[28:52] this person is not an ex-wife, ex-person is a
+[28:55] dentist and also a cosmetic dentist in Istanbul.
+[28:58] It's like a kind of having a propaganda word for the
+[29:01] search engines because one side says that ex-wife, ex-wife,
+[29:05] ex-wife, other side I am telling that no, no, no, not
+[29:07] ex-wife, dentist, dentist, dentist.
+[29:10] And this is like actually competing against your
+[29:12] competitor for telling something more frequently with
+[29:16] better sentence structures and that's why I'm actually
+[29:18] mentioning the micro semantics a little bit more here.
+[29:21] So understanding the comparative ranking, this is
+[29:24] also important because inside the comparative ranking
+[29:26] methodology, even if actually we all use chat GPT here,
+[29:30] even if we all use AI or even if we all actually get
+[29:33] the semantics in a really well way, we all will be
+[29:35] creating different types of websites and at the end
+[29:38] of the day, the quality threshold will be increased.
+[29:40] And actually this creates a kinds of problem because
+[29:43] even if your methods work right now, it will be
+[29:46] working until someone else that understand these
+[29:48] things in a better way come to your industry as well.
+[29:52] So to be able to understand the future generative AI
+[29:56] search, I actually have some case of the samples there too.
+[29:59] This website here, it is about alcoholic drinks.
+[30:02] Here you see actual taxonomy that I have created before.
+[30:05] And at the beginning, we were actually taking like
+[30:07] two, 3000 clicks.
+[30:08] Then we actually went to the 65,000 clicks a day.
+[30:11] One day we woke up and Google actually punished us
+[30:14] and everything became actually zero.
+[30:16] It was a manual penalty because they can't punish
+[30:18] these type of websites algorithmically.
+[30:20] It's not possible yet.
+[30:21] And then we have started to take actually the traffic
+[30:24] back again, but it is around always like four
+[30:27] to 5,000 like as before.
+[30:29] The thing here is that I will suggest you to use AI.
+[30:33] But if you want to use it, do not use it directly
+[30:35] and do not publish like 400, 500 content items a day.
+[30:38] Try to increase your frequency and momentum slowly.
+[30:42] And at the beginning, start with the human effort.
+[30:44] Then you can actually move on to the AI.
+[30:46] It will be more healthier to communicate with
+[30:48] the search engine.
+[30:49] This is actually how it looks like inside the Ahrefs.
+[30:51] And this is actually the same structure.
+[30:53] I created a web page layout.
+[30:54] I created actually kinds of template and taxonomy.
+[30:57] It goes up, it comes back.
+[31:00] So this guy is already inside the room.
+[31:02] If you want, you can talk to him.
+[31:04] They are Dean and you don't need to use always AI.
+[31:07] For instance, in this example, actually we have used
+[31:09] human approach as much as possible.
+[31:11] And it was actually more successful than AI.
+[31:13] This is my room and sorry for looking like that.
+[31:16] And in this case here too, the training and the
+[31:19] results are here too.
+[31:21] There are also these type of websites I call
+[31:23] down like ultra AI search.
+[31:24] And this website here actually takes nearly
+[31:26] over 50 million clicks amount.
+[31:29] Everything is with the AI, everything with let's say
+[31:32] some cheap stuff.
+[31:33] But at the end of the day, still it works until
+[31:36] someone new actually comes to the industry.
+[31:38] But it doesn't have to be like that always.
+[31:42] For instance, this one here, it goes to the
+[31:43] over 5 million and that actually comes back as well.
+[31:47] These last two websites, none of them are actually English.
+[31:50] One is from Indonesia.
+[31:51] The other one is from Brazil.
+[31:53] So I will suggest you to go to these languages as well.
+[31:55] It will give you actually more experiments or
+[31:58] experience chance as well.
+[32:00] So when we look at the large language model
+[32:03] optimization for SEO, this section is actually from
+[32:06] the Google's own quality rated guidelines.
+[32:08] They clearly state that human effort, human
+[32:11] effort is part of the quality.
+[32:14] Even if you create the best possible content without
+[32:17] the human effort, it might be seen as non quality
+[32:21] and non expert at all.
+[32:23] So these seven steps that I find, I believe this
+[32:26] will be our SEO or traditional SEO methodology
+[32:29] for the future three to four years, I believe.
+[32:32] We will always fine tune a language model.
+[32:35] We will create a topical map.
+[32:36] We will create a semantic content network.
+[32:39] Then we will generate content.
+[32:40] A human actually, probably expert, will be
+[32:44] changing the content.
+[32:45] And at the last part, we will actually improve
+[32:47] our knowledge base and making our knowledge
+[32:49] base speaking AI.
+[32:51] Imagine that you actually include the best
+[32:53] possible expert content on your website and your
+[32:56] website starts to talk to your clients or your
+[32:59] customers based on your own information.
+[33:02] If you're able to prove your authority, they
+[33:04] will come to your website and they will give
+[33:06] your prompts or their prompts to their, your
+[33:10] content as well.
+[33:12] So when you look at here, anything that you
+[33:14] see in this area, these are actually a
+[33:16] kinds of knowledge base.
+[33:18] Some of these knowledge bases, they have like
+[33:20] eight billion facts.
+[33:22] Some of them have like 55 billion of facts.
+[33:26] So if we find a knowledge base for our industry,
+[33:30] the next step is actually verbalizing it.
+[33:34] In this case, Google has a sample for that.
+[33:36] If you look at here from a knowledge base,
+[33:38] Google actually verbalized that specific triple.
+[33:41] This is actually called data to text.
+[33:45] If you're able to do it actually for like 55
+[33:48] billions of triples, it means that actually you
+[33:50] will be getting a kinds of expert level website.
+[33:53] But if you publish everything suddenly, since
+[33:55] you don't have historical data or a brand, it
+[33:57] will be really hard to rank and you will
+[33:59] definitely actually exceed the threshold as well.
+[34:01] The example here actually suggests you to
+[34:03] use a natural language inference and there
+[34:06] is an inference sample here.
+[34:07] For instance, if you use a sentence like
+[34:09] you paid to venti at the Buckingham Palace
+[34:11] gift shop, and if you don't tell the
+[34:13] currency, this specific NLP system can
+[34:16] understand that it actually, it is actually
+[34:18] pounds because Buckingham Palace is located
+[34:20] in the UK and the pound is the official
+[34:23] monetary currency of the UK.
+[34:25] So in this case, you should understand that
+[34:28] these type of inference methodologies,
+[34:30] they are quite expensive.
+[34:32] So that's why in your specific method,
+[34:34] I will suggest you to actually have these
+[34:36] things without giving any kinds of
+[34:38] need for these expensive algorithms.
+[34:40] Give your sentences clearly so that you
+[34:42] can be actually cheaper as I suggested before.
+[34:45] Another danger for us is these
+[34:47] watermark technologies because right now
+[34:50] AI is able to detect AI and in this
+[34:52] specific research, the specific researchers
+[34:55] here, they claim that with 98 percentage
+[34:57] of success, they are able to understand
+[34:59] whether the content comes from a human or
+[35:01] whether it comes actually from a kinds of LLM.
+[35:04] In this case, if it comes from the large
+[35:06] language model, they use just shortlisted
+[35:08] or blacklisted words and white listed words.
+[35:11] So as I say, every word is connected to
+[35:13] another word in large language models.
+[35:16] And usually we humans, we are a little
+[35:18] bit unpredictable.
+[35:19] If you check my articles, you can see
+[35:20] that for instance, I always tell in
+[35:23] this context, it's like my signature in
+[35:25] my content, a kinds of phrase signature
+[35:27] or statistical signature.
+[35:28] But when you look at to the LLM,
+[35:30] they are able to imitate anyone.
+[35:32] And it is the thing actually that
+[35:34] we can use for catching them.
+[35:36] The article here is about Google
+[35:37] author vectors.
+[35:38] Basically you can actually get your
+[35:40] author authority further and further
+[35:42] proving that you are staying in that
+[35:44] topic as much as possible.
+[35:45] If you want, you can read it too.
+[35:47] So who is gonna win?
+[35:49] We all have large language models.
+[35:52] I have a stronger CPU, but I am not
+[35:55] sure that it is the strongest.
+[35:57] And we have GPUs and we have other
+[35:59] things, we have also content.
+[36:00] But who is gonna win at the end of
+[36:02] day, this specific era of the SEO?
+[36:05] The SEO who understands, not the
+[36:07] SEO who imitates.
+[36:09] And to be honest, the reason that I
+[36:11] didn't launch my course like over
+[36:12] two years probably, sorry, is
+[36:15] actually similar to that too,
+[36:16] because I fear that after a point
+[36:18] people might try to imitate me.
+[36:19] But it is not actually my purpose
+[36:21] there, always try to focus on
+[36:23] understanding rather than imitating
+[36:25] someone.
+[36:27] So the last part here, we will
+[36:29] try to show you a kinds of quick
+[36:31] showcase, how a search engine
+[36:32] processes attacks and how they
+[36:34] see it.
+[36:35] This is actually a Google patent as
+[36:37] well, and they talk about cross
+[36:38] lingual information retrieval.
+[36:40] The sentences from similar
+[36:42] languages, they create these type
+[36:44] of word embeddings.
+[36:45] And I try the same thing in this
+[36:47] specific tool, I give actually
+[36:48] 40 different, 40 different
+[36:51] sentences from 40 different
+[36:54] languages.
+[36:55] But the thing is that I always
+[36:57] tell the same thing.
+[36:58] At the end of day, the languages
+[37:00] from the same region or
+[37:02] geography, they create a closer
+[37:04] embedding to each other as well
+[37:05] as in the research paper.
+[37:07] The thing that you just see in
+[37:08] this area, all these things are
+[37:10] actually word vectors or the
+[37:11] word embeddings as well.
+[37:12] You can also create these things
+[37:14] if you know a little bit coding.
+[37:15] And if I move further, you will
+[37:17] realize that we just zoom in to
+[37:19] these specific actually word
+[37:22] vectors.
+[37:23] The distance between these
+[37:24] bubbles, they actually represent
+[37:25] the semantic distance between
+[37:27] things.
+[37:27] If I move on this one, if you
+[37:29] click one of these things, you
+[37:30] will realize that that word
+[37:31] vector highlights other related
+[37:33] ones, semantically.
+[37:35] In this case, this specific
+[37:36] thing that just you saw, it
+[37:38] is actually already explained in
+[37:39] Google Patents as well.
+[37:41] So this is how strong Google is.
+[37:43] They feel us whenever I, as you
+[37:45] realize, when I say Google, it
+[37:47] just buzzes.
+[37:48] So I blame Google as always.
+[37:52] So if I gather things back,
+[37:54] basically the things that you
+[37:55] see on this screen, they
+[37:56] actually represent different
+[37:57] types of knowledge domains.
+[37:58] And there are like millions of
+[37:59] different ways to unite
+[38:00] knowledge domains to each
+[38:01] other by using different types
+[38:03] of contextual zones.
+[38:04] If you check this specific
+[38:06] context zones, you will
+[38:08] realize that when I click to
+[38:09] ultrasonic, the collinear are
+[38:11] highlighted.
+[38:12] And when I click to the
+[38:13] collinear, you will realize
+[38:14] that quartz is highlighted.
+[38:15] But if I click to quartz,
+[38:17] ultrasonic is not highlighted
+[38:18] anymore.
+[38:19] So I will wait like six, seven
+[38:21] seconds so that you can
+[38:22] actually watch it one more
+[38:23] time because you are able to
+[38:24] see how things are connected
+[38:25] to each other with what kinds
+[38:27] of ways because just after the
+[38:29] slides, we will see actually
+[38:30] a kinds of real showcase of
+[38:32] that.
+[38:34] Yes.
+[38:35] If I move on and if I search
+[38:37] this specific thing, I will
+[38:38] realize that hexagon is
+[38:39] actually an ultrasonic wave
+[38:41] type.
+[38:42] So in this case, this is the
+[38:43] main context of this specific
+[38:45] connection.
+[38:46] And if you need to create a
+[38:47] topical map, you will need to
+[38:48] understand that.
+[38:49] And if you need to cover more,
+[38:50] you will also need to
+[38:51] understand how these topics are
+[38:53] actually bordered and what is
+[38:54] my source context and how
+[38:56] actually I can connect these
+[38:57] things to each other.
+[38:58] A way of doing this thing is
+[39:00] actually secreting all these
+[39:01] specific ranking web pages.
+[39:02] Then you can create a
+[39:03] similar methodology here.
+[39:05] Here you actually see a text
+[39:06] graph.
+[39:07] And this text graph actually
+[39:08] represents all the existing
+[39:10] word connections in the top
+[39:11] ranking web pages so that you
+[39:13] can actually configure your own
+[39:15] content here.
+[39:16] Actually, I need to tell that
+[39:17] in my SEO case studies, I
+[39:19] don't use any kinds of tool
+[39:20] and I don't support being a
+[39:22] tool dependent person.
+[39:23] But if you are a beginner,
+[39:24] this type of tools might be
+[39:25] helpful for you as well.
+[39:27] In the next sample, you will
+[39:28] see that actually what are
+[39:29] the main topics here.
+[39:30] For instance, if you search
+[39:31] for course and cleaner course
+[39:33] cleaning is the main topic.
+[39:34] But if you want to rank
+[39:35] there, you will need to create
+[39:36] the kinds of logical
+[39:37] connection between your
+[39:38] website and for this specific
+[39:41] context vector.
+[39:42] If I do the same for
+[39:43] cleaners and ultrasonic, you
+[39:44] see that actually the
+[39:45] connections changing and main
+[39:47] context and main topic also
+[39:49] changes to clinic machines,
+[39:50] ultrasonic cleaners or again
+[39:52] wave cleaning it happens to.
+[39:54] And after every vector, we
+[39:55] see the main context terms
+[39:57] like clean machine cleaning or
+[39:58] wave surface and the dirt.
+[40:01] If I do the same for the
+[40:02] course and ultrasonic, you
+[40:03] will realize that all the
+[40:04] specific text connections
+[40:05] changes.
+[40:06] In this case, however, you
+[40:08] actually construct your own
+[40:09] document with the headings
+[40:10] and with the paragraphs or
+[40:12] the internal links, you will
+[40:14] need to understand all these
+[40:15] possible connections, not
+[40:16] just for these FU queries,
+[40:17] but probably 20,000 queries
+[40:19] as well.
+[40:20] And usually for this one
+[40:22] too, we see our own
+[40:23] material design and your
+[40:24] website might not be about
+[40:25] that at all, but the
+[40:27] specific context term crystal
+[40:28] might be relevant to your
+[40:29] topic a little bit and you
+[40:31] can try to connect it to
+[40:32] your own website with the
+[40:33] topical map as well.
+[40:35] This thing here, it is
+[40:36] actually for optimizing
+[40:37] large language models.
+[40:39] And in the near future, you
+[40:40] will be using this type of
+[40:41] things.
+[40:41] If you generate content, you
+[40:42] will realize that some of
+[40:43] the content pieces that you
+[40:45] created, they don't have
+[40:46] proper relevance.
+[40:47] This tool is actually
+[40:48] launched by Google.
+[40:49] In this case, you see that
+[40:50] there is a language model.
+[40:52] And in this section, we
+[40:53] actually realize that
+[40:53] certain types of words are
+[40:55] connected to certain types
+[40:56] of words at this actually
+[40:58] right bottom corner.
+[40:59] You'll see how these word
+[41:00] seconds are actually shaped
+[41:01] and you are able to
+[41:02] change these connections.
+[41:04] If you want to create a
+[41:05] better content on scale,
+[41:07] and as I say before too,
+[41:08] there are databases with
+[41:09] 55 billion facts.
+[41:11] If I am able to actually
+[41:13] fine tune my language
+[41:14] model in a better way, it
+[41:16] means that actually I will
+[41:17] be increasing my relevance
+[41:18] and responsiveness.
+[41:19] Even if I am able to do
+[41:20] it one or 0.1% better than
+[41:23] you, it means that
+[41:24] actually it will be
+[41:24] multiplied at least 55
+[41:26] billion times, which will
+[41:27] be creating a huge
+[41:28] difference at the end of
+[41:29] the day.
+[41:29] This is another showcase
+[41:31] actually how these word
+[41:32] seconds are connected.
+[41:33] If I use a specific type
+[41:34] of sentence here, all the
+[41:36] words are connected to
+[41:37] each other in different
+[41:38] ways, and you are able
+[41:39] to calculate these, let's
+[41:41] say, possibilities, and
+[41:42] you are able to also
+[41:43] manipulate it too, and I
+[41:44] call it actually seconds
+[41:45] modeling.
+[41:46] In this part, this is
+[41:47] actually my internal file.
+[41:49] This is how I train
+[41:50] people sometimes with
+[41:52] manual ways.
+[41:53] I always tell people that
+[41:54] give me a search query.
+[41:56] Then I tell the person
+[41:57] that just generate
+[41:58] questions, just generate
+[41:59] questions.
+[42:00] It doesn't have to make
+[42:01] sense at all.
+[42:02] And then you will need
+[42:03] to interpret these
+[42:04] questions and you will
+[42:05] need to write the context
+[42:06] of these questions, and
+[42:07] you will need to actually
+[42:09] write phrases that can
+[42:10] appear inside these
+[42:12] question answers.
+[42:14] Then after you process
+[42:15] your query, you will
+[42:16] need to start creating
+[42:17] the possible document
+[42:18] design.
+[42:19] You will need to write
+[42:20] a document title to
+[42:21] rank for these questions.
+[42:23] Then you will need to
+[42:23] write source context,
+[42:25] document context, and you
+[42:26] will need to create an
+[42:27] information tree, and you
+[42:28] will need to write the
+[42:29] possible answer terms.
+[42:31] The thing here is that
+[42:32] the source context and
+[42:33] document context, they
+[42:35] are really important
+[42:36] because these two things
+[42:37] have to be connected
+[42:38] back to the query context.
+[42:40] If you are not able to
+[42:41] create these contextual
+[42:42] connections properly,
+[42:43] there will always be a
+[42:44] semantic distance and
+[42:45] contextual gap between
+[42:47] you and between the query.
+[42:49] This one usually, in
+[42:50] traditional SEO, we go
+[42:51] to the answers like
+[42:52] more content, more
+[42:53] links, or more text,
+[42:55] et cetera.
+[42:56] But this is not the
+[42:57] always answer.
+[42:57] Sometimes I delete
+[42:59] half of the content.
+[43:00] It actually ranks
+[43:00] higher as well.
+[43:02] In this case, I will
+[43:03] show you a section.
+[43:05] I call it
+[43:05] relevance configuration.
+[43:07] There are two sentences
+[43:08] here.
+[43:08] I will read both of
+[43:09] them, and I will be
+[43:10] telling the exactly the
+[43:11] same thing with
+[43:12] different word orders.
+[43:14] If I tell financial
+[43:15] advisor helps families to
+[43:17] achieve financial
+[43:18] independence or family
+[43:21] families achieve
+[43:22] financial, financial
+[43:23] independence with the
+[43:24] help of the financial
+[43:25] advisor, both of these
+[43:27] sentences actually mean
+[43:28] the same thing.
+[43:28] So from this point, I
+[43:30] can tell that both of
+[43:31] these things are
+[43:32] accurately helpful.
+[43:33] So sorry for saying that,
+[43:35] but helpful, helpful
+[43:36] content update can go
+[43:37] to hell because it is
+[43:39] not always about the
+[43:39] actually helping to
+[43:40] people. It is about
+[43:41] increasing the relevance
+[43:43] because both of these
+[43:44] sentences are
+[43:45] actually helpful, but
+[43:46] one of them has higher
+[43:47] responsiveness and higher
+[43:49] relevance.
+[43:49] If the query that your
+[43:50] target is financial
+[43:52] advisor, and if the
+[43:53] context is united with
+[43:54] the family, go with the
+[43:55] sentence at the left.
+[43:56] You will realize that
+[43:57] financial advisor there
+[43:58] actually has a heavier
+[43:59] weight.
+[44:00] If you check the right
+[44:01] section there, family
+[44:02] comes before and together
+[44:03] with the financial
+[44:04] independence.
+[44:05] In this case, sentence
+[44:06] has to have the families
+[44:08] earlier as well.
+[44:10] So to be able to
+[44:10] increase the relevance
+[44:11] and to be able to
+[44:12] increase the
+[44:13] responsiveness, you will
+[44:14] need to understand these
+[44:15] word second sense.
+[44:16] And especially if you
+[44:17] generate content in bulk
+[44:19] by using large language
+[44:20] models and AI, you will
+[44:21] need to get your hands
+[44:22] dirty.
+[44:25] And here we have an
+[44:26] example actually from
+[44:27] Google's own support
+[44:29] forum, even if there is
+[44:30] not that much support
+[44:31] there, basically here
+[44:33] actually the person
+[44:34] asked that I have search
+[44:35] for where to buy purple
+[44:37] yams and you give me
+[44:38] results for sweet
+[44:39] potatoes because the
+[44:41] word purple here
+[44:42] signifies sweet and yam
+[44:44] signifies potatoes.
+[44:45] This is actually called
+[44:47] dance retrieval.
+[44:48] But if I explain that
+[44:49] we can't go to part and
+[44:50] can't get drunk.
+[44:51] So I will skip that.
+[44:53] So once the game of
+[44:54] the Google in this
+[44:55] case, so what will
+[44:56] Google do actually to
+[44:57] stop us here?
+[44:59] And here I can tell
+[44:59] that I am glad that in
+[45:00] Asia there is no
+[45:01] Googler, so I can talk
+[45:03] about them as much as
+[45:04] I want.
+[45:06] So this is actually a
+[45:07] research paper again
+[45:08] from the Google and
+[45:09] here they talk about
+[45:10] response generation
+[45:11] because this is our next
+[45:13] level right now because
+[45:14] we don't rank web pages
+[45:15] that much, but we
+[45:16] actually rank the
+[45:17] responses and here
+[45:19] Googlers and I believe
+[45:20] Dr. Nierk is one of
+[45:21] the researchers here and
+[45:23] he is really important
+[45:24] person and don't
+[45:25] measure as well.
+[45:27] And here they tell
+[45:27] that hard part is not
+[45:29] generating the responses
+[45:30] with Google Bart or
+[45:31] whatever.
+[45:32] The hard part is
+[45:33] actually giving diverse
+[45:34] perspective, making
+[45:35] answers accessible and
+[45:38] also the accuracy and
+[45:40] Jeffrey Dean actually
+[45:41] from Google health.
+[45:42] He also tells that
+[45:44] response generation is
+[45:45] not hard for from
+[45:46] technological point of
+[45:47] view. It is hard for
+[45:48] us because it can make
+[45:50] us feel shame because
+[45:52] as you know, in their
+[45:53] showcase, they have
+[45:54] given a wrong answer
+[45:55] and Prabhakar
+[45:56] Rakavan was there too
+[45:57] and they lost like,
+[45:58] I don't know, loss of
+[45:59] billions.
+[46:00] So basically these are
+[46:02] the metrics that
+[46:03] they target,
+[46:03] alternative transparent
+[46:04] unbiased, diverse
+[46:06] perspective and accessible,
+[46:07] but they are actually
+[46:08] really far away from
+[46:09] actual results.
+[46:10] So we all know where
+[46:12] this animation comes
+[46:13] from, but I believe no
+[46:14] one checks the
+[46:15] actual Lambda
+[46:16] research paper.
+[46:17] You see the same
+[46:18] word second sense
+[46:19] here too, how these
+[46:20] second sense are
+[46:21] connected to each other.
+[46:22] And if you check the
+[46:23] actual Lambda
+[46:23] research paper, you
+[46:25] will see that they
+[46:25] have a few actually
+[46:27] quality, let's say
+[46:28] filters or criterias,
+[46:31] ground witness,
+[46:31] safety,
+[46:32] interestingness,
+[46:33] specificity and
+[46:34] sensibility.
+[46:35] These four things
+[46:36] actually, or five,
+[46:37] whatever, they are the
+[46:38] most important things
+[46:39] in this specific
+[46:39] research paper.
+[46:40] To me, the most
+[46:41] important one is
+[46:42] ground witness,
+[46:43] because topical
+[46:44] authority is actually
+[46:45] about being the
+[46:46] consensus source.
+[46:47] If you're able to
+[46:48] be the main source
+[46:49] of information on a
+[46:51] topic, your competitor
+[46:52] will rank if only
+[46:54] they imitate you.
+[46:55] If your competitor
+[46:56] has to imitate you
+[46:57] to rank higher,
+[46:59] it means that you
+[46:59] can actually tell
+[47:00] whatever you want
+[47:00] after a point.
+[47:02] But of course,
+[47:02] don't go so far.
+[47:04] Just try in the
+[47:05] reasonable circle.
+[47:07] So lastly,
+[47:09] lately, and also
+[47:10] I started to
+[47:11] create a holistic
+[47:11] essay community
+[47:12] because I realized
+[47:13] that I'm coming to
+[47:14] 30 and it's not
+[47:15] possible to read
+[47:16] actual research
+[47:17] papers like seven
+[47:17] hours a day.
+[47:19] That's why I need
+[47:19] a community.
+[47:20] And if you want to
+[47:21] read these
+[47:21] research papers,
+[47:22] and if you want
+[47:22] to create case
+[47:23] studies, you are
+[47:23] welcome.
+[47:24] You can just
+[47:25] actually search for
+[47:26] us in Facebook or
+[47:27] other places and
+[47:28] select the
+[47:28] telegram, etc.
+[47:29] We are there.
+[47:30] Semantic essay
+[47:31] course, some
+[47:32] people wait over
+[47:32] two years, some
+[47:33] people wait
+[47:33] actually one year.
+[47:34] But if I would launch
+[47:35] it like two years
+[47:36] ago, no one would get
+[47:37] it right now.
+[47:38] At least we have a
+[47:39] basic understanding
+[47:40] with each other.
+[47:41] So it will be
+[47:41] coming in March,
+[47:42] probably in three
+[47:43] weeks, and we will
+[47:44] be meeting there as
+[47:45] well.
+[47:46] And before the
+[47:46] finishing, I want to
+[47:47] thank to the
+[47:48] dear John Olegon
+[47:49] for following me
+[47:49] to the every
+[47:50] continent and to the
+[47:51] year Matt Tegeve
+[47:52] for actually for his
+[47:53] endless support and
+[47:54] also encouraging
+[47:55] it for sharing more
+[47:56] information and to
+[47:57] the year Robert as
+[47:58] well for his endless
+[48:00] friendship as well.
+[48:01] So lastly, this
+[48:03] term is coming from
+[48:04] this guy here,
+[48:05] whatever works
+[48:06] hat. So I don't
+[48:07] care about people
+[48:08] call me black
+[48:08] hat, white hat, I
+[48:09] really don't care
+[48:10] it. Whatever works
+[48:11] hat is basically
+[48:12] actually my mindset
+[48:13] here. And this is
+[48:14] my motto.
+[48:15] Black is the new
+[48:16] white.

@@ -1,0 +1,67 @@
+# 09-Lecture 9 - Macro-Micro Context with Main and Supplementary Content (6 Min.)
+
+[00:01] Hello, welcome to the ninth lecture in the Semantic SEO course. So, the thing that you should understand
+[00:07] about the macro context and the micro context is that in every webpage you should be able
+[00:11] to draw a line to understand where actually you will be focusing on the main topic, the
+[00:17] macro context, and when you will actually start to talk about slightly indifferent things.
+[00:24] First of all, most of the document has to be about your macro context. That's why this
+[00:28] line here between the macro and the micro context is not right exactly. It should be
+[00:35] something like that. In a document, you can actually find three different types of content.
+[00:40] One is main content, supplementary content, and S. So, here we won't talk about the
+[00:47] S that much. We will mainly talk about the main content and the supplementary content.
+[00:52] When you look at the main content in this area, you will see that the main content
+[00:58] will be coming with a macro context from your title tag. Basically, first, we design
+[01:06] actually a topical map node. Then, we actually start to write a title tag. Then, from there,
+[01:12] actually, we write an exception to design entire document flow. Then, from there, we
+[01:17] actually start to distribute our headings. After a point, after a certain point, you
+[01:22] will realize that some certain types of headings, they will start to talk about
+[01:26] something else. So, here, if you write something here, a random topic. Let's say
+[01:33] the topic here is just the safest cities in Germany. So, if this is your macro
+[01:43] context in this area, and since we have a plural noun here, this will be a ranked
+[01:47] entity list, which means that we will create a listicle as headings, and
+[01:52] we will be giving all the safest cities, and there will be different types of
+[01:55] tables, comparisons for every subsection. When it comes to the supplementary part,
+[01:59] we can't directly talk about this section anymore, but we can directly or
+[02:04] slightly talk about something else, and that something else will need to be
+[02:08] coming actually from our topical map, which will be coming from our source
+[02:11] context. So, the supplementary content might actually talk about most
+[02:15] crowed, crowedest, steeze in Germany, let's say. Over here, we can talk about, let's say,
+[02:23] and also not just the most crowedest, dense maybe, or highest traffic, or highest,
+[02:30] let's say crime rate, or something else. Usually, in my situation, I use the
+[02:36] antonyms. For instance, if you say the safest here, you can tell that the, let's
+[02:40] say, dangerous steeze in Germany. In this case, still, we actually stay in the same
+[02:46] entity lines. In the same topic, we just get a different antonym context here, in
+[02:51] the context of the lexical relations. Inside the lexical relations, if you
+[02:55] always use an antonym, you will be actually increasing your overall
+[02:58] relevance. But the thing here is that, whenever you go, this type of a
+[03:04] supplementary content, it means that actually you will be creating a kinds
+[03:07] of internal link. Once you create your internal link, in this part, you will be
+[03:12] telling that, let's say, the dangerous steeze in Germany. And this will be your
+[03:17] macro context in this document, and you will need to draw a line from here.
+[03:21] And here, it will be your supplementary content. And in this part,
+[03:26] you can talk about the safest steeze in Germany. And in this part, you will
+[03:31] create another internal link with a proper anchor text to this area.
+[03:36] So, two documents here we have. And the macro context here is safest steeze in Germany.
+[03:41] And here, we have the macro context of the most dangerous steeze in Germany.
+[03:45] Then, in the supplementary content, which reflects our micro context, we actually
+[03:49] talk about slightly different, but still relevant thing. In this part, you
+[03:53] should understand one more thing, which is index construction. If you don't see
+[03:59] that, there is if, let's say, if there is no search demand on enough level, or
+[04:07] candidate documents, enough level of authority, do not create a new web page.
+[04:16] Most of the time, because to be able to create a new web page, you will need to
+[04:21] see that this specific contextual vector and the domain, it needs to deserve a
+[04:26] new index construction. If there is no need for a new web page there, you will
+[04:31] need to include it in the same page. And according to your topical map, you will
+[04:34] need to go to another web page or another context in this case. But, at the
+[04:40] same time, in the future lectures, we will talk about the search demand, index
+[04:44] construction, and opening new page sections a little bit better. And we will
+[04:48] see them. For this lecture, you should understand this specific part from a
+[04:53] topical map. Note, we process the context, add a little bit context, we create our
+[04:58] title tag, we write the expression, then we go to the contextual vector in the
+[05:03] form of seedings. Then we draw a line as main content, supplementary content, then
+[05:08] we create our internal links. So, in our actually, all of this topical map, all
+[05:15] of them actually have, at least, of course, one macro context, one main
+[05:19] section, and the micro context inside the supplementary content. It is always
+[05:23] diverse and it is always changing. So, in the next lecture, we will talk about
+[05:28] image URLs, image alt tags, then the publication for accuracy, and from there,
+[05:32] we will talk about labels, rules, and we will look at the content briefs. Thank you.

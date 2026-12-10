@@ -1,0 +1,69 @@
+# 15-Lecture 15 - Contextual and Knowledge Domains (5 Min.)
+
+[00:01] Hello, welcome to the 15th lecture. So, when you look at all these specific parts, for the
+[00:09] good SEOs, I use these concepts. And for the traditional minds, you can tell that these
+[00:14] are headings, these are heading levels, these are just prompts for the authors, and these
+[00:18] are the internal links. And if you want to be a proper semantic SEO in the context of
+[00:23] 46, you will need to actually understand the definitions of these things in a really
+[00:28] good way. And anything that you just see here, they are all coming from this part.
+[00:33] Without understanding the queries and the query parsing and processing
+[00:36] methodologies, it's not possible to create a proper topical map, to be honest. You
+[00:41] have to understand how search engines read, process, understand, associate, and
+[00:46] cluster the search terms and the search queries. Then it's way much easier.
+[00:50] So, that's why I would suggest you to check my Slutshare account. Here, as you
+[00:56] see, open, I actually explain what is query parsing. And you can check all the
+[01:02] designs of the search engines for actually parsing and processing different
+[01:06] types of queries. And all these designs, they are actually directly coming from
+[01:10] Google or the Googlers, with different types of really important inventors like
+[01:15] Tristan Abstel or Vishnu Nachu. But one of them is actually more
+[01:20] explanatory, which is David C. Tyler. So, the things that here is that all these
+[01:26] domains that you just see here, they represent different types of knowledge
+[01:30] domains. Let's say your website is under the knowledge domain 1 and you want to
+[01:35] go to the knowledge domain 6, which means that you will need to create a
+[01:39] vector as I do. It also means that you will need to touch to these minor
+[01:44] knowledge domains and you will need to touch to the knowledge domain 7. And
+[01:48] the distance between 1 and the 7, it represents the semantic distance and
+[01:52] this semantic path will be shaping your topical map. And as you see, different
+[01:57] types of knowledge domains, they are actually united under different types of
+[02:01] contextual domains. Because two different things actually can closer, can come
+[02:06] closer to each other with certain types of entities, attributes, contexts and
+[02:10] different types of, let's say, purposes. So, once you get the knowledge domains,
+[02:16] then you will need to connect them together with the context. When it comes
+[02:20] to the documents here, this is actually the book that I will
+[02:23] publish very soon. And in this book, I have written it like actually two
+[02:27] years ago, but basically this book is over 35,000, no, over 30,000 words.
+[02:33] And it's actually my average case at length, I can tell, but this time I
+[02:38] wanted to publish it as a book. And here, we basically explain how search engines
+[02:42] generate questions from keywords. So, I won't dive into the book, because as I
+[02:47] say, I will keep everything practical. But you should get these concepts to
+[02:51] understand the search engines. First, how they actually process queries, then how
+[02:56] you can generate questions from these queries. In every query, actually, there is
+[03:01] a functional word, concrete word, user inquiry intent, and the model is a model
+[03:05] that they use to understand possible search behaviors and relative search
+[03:08] behaviors. Then you will get the subject areas. We keep the definitions here, then
+[03:13] we explain these things. And in the future sections, we actually explain how
+[03:17] feature snippets are created, how the best answer has been chosen, and what
+[03:22] kinds of metrics or what kinds of actually scoring methodologies can be
+[03:27] used for better, let's say, better context scoring and etc. But when it
+[03:35] comes to here, you should understand that you will need to filter the queries
+[03:39] first. If you look at here, all these queries, they always have the specific
+[03:43] entity, Germany. So, the rest is just the attribute, Germany Lake, Germany
+[03:49] population, Germany minimum wage. So, at the right side, we always have an
+[03:54] attribute, and we are able to verbalize these queries with certain types of
+[03:59] context. But which query and which entity attribute pair is the most
+[04:04] important one, and how we can filter them. One more time, we will actually
+[04:10] need to look at our source context here. If you look at our
+[04:15] source context, we are actually a visa consultancy company, which
+[04:20] means that this here, the German Football League or
+[04:25] Basketball League, basically, is not relevant to our source context at all.
+[04:29] So, which means this specific attribute is not relevant to us. So, I won't
+[04:35] generate any question from this, I will just skip it. But when it comes to the
+[04:39] population, it's really, really important for our context. That's why I
+[04:43] will use population. That's why you see population here, and you see the
+[04:48] population also here too. Because I need to increase its overall
+[04:52] relevance and the weight in our contextual vector, so that we can
+[04:57] increase our overall relevance. In the next lecture, we will talk about
+[05:02] attribute criterias, and how we can filter the attributes of entities for
+[05:07] content brief creation. And it will be helpful for you to understand how you
+[05:11] can actually clean the queries that you will be focusing on. See you in the next
+[05:16] lecture.

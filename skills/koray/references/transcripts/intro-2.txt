@@ -1,0 +1,601 @@
+# 00-2-Introduction (Guide for Semantic SEO Lectures)
+
+[00:01] Hello, my friend. Welcome to Semantic SEO course fundamentals. In this course, you will be able
+[00:06] to understand that the success in SEO doesn't come from following the growth. It is coming
+[00:12] from carving your own pet. You will be able to realize that you can actually change the
+[00:18] perception of the algorithms. You can convince search engine that Apple is actually not
+[00:23] just the Apple, it is something else. You can add different attributes to the entities
+[00:28] and you can associate queries to the different queries. You can directly bend the meaning
+[00:33] of the words and you can affect which website will be ranking and which website will be
+[00:39] ranking exactly where, as you wish. You will be able to locate the website by playing with
+[00:45] the numbers. You will understand that it is not just about helping the users, it is
+[00:51] about the algorithms and communicating with the search engine. In this course, you will
+[00:55] be talking to the search engine and you will learn how to think like an engineer and the
+[01:00] search philosophy at the same time. The course is completely practical and I am actually
+[01:06] recording this video just today because I wanted to tell you the welcome to the revolution.
+[01:13] In this video, in a quick way, quick in my standards, we will be just giving you a
+[01:18] great line how to finish this course. At the same time, you should understand that
+[01:24] right now the course is over nine hours and you will need to watch this course at least
+[01:30] three or four times to understand the essence inside that and it will be showing you the
+[01:36] way in a permanent way. Every case that I have written, it is not written or published
+[01:41] just for that week, month or the year. It will be able to understand and also it
+[01:46] will be able to help you to understand and also it will be able to show you how the
+[01:51] search engines work based on permanent principles. Even if you are someone from
+[01:56] one century later, still, if you read these things, if you listen these things,
+[02:01] you will be able to actually do perfect things for that search engine or for the
+[02:07] search engine of that specific era. So, inside the course, you will be able to
+[02:13] submit your feedback directly and at the same time, according to your
+[02:16] feedback, new lectures will be coming. Right now, we have 87, but probably after
+[02:22] certain amount of time, it might be even 187. Every lecture will need to be short,
+[02:27] so every lecture length on the course is six minutes. So, based on that, try to
+[02:33] keep your feedbacks or the questions efficient in terms of the length so
+[02:37] that we can directly add extra things or extra paragraphs or extra lectures to
+[02:43] the specific appropriate places. And if we start to the structure of the course,
+[02:48] you will realize that the course will start from the existing topical maps and
+[02:53] all these topical maps, they're already active and they're ranking. Then we will
+[02:57] be checking the existing content briefs and the principles behind that. You will
+[03:00] be learning the anatomy of the topical maps. Then we will go in to do some
+[03:04] anti-contact networks. You will realize that it is not just about creating a
+[03:07] single brief, it is about actually creating all of them at the same time.
+[03:10] Because if one of them ranks higher, you will be able to rank for another one as
+[03:14] well. If one of them actually is not able to satisfy a single good question
+[03:18] for a single good attribute or relevant attribute, you won't be able to
+[03:22] actually rank there in an appropriate way as well. You will be able to learn how
+[03:26] the ranking algorithms work, what are the ranking phases or the states, and
+[03:29] you will be able to configure your content briefs according to this. You will
+[03:33] also see how I subtract your sentences and you will see already
+[03:36] the ranking articles, their performance, and you will be able to compare from
+[03:40] topical map content brief to semi-contact network directly to the
+[03:44] actual existing web pages and their historical performance as well. And I
+[03:49] will be calling most of these things in this course as the content configuration
+[03:54] because you will be configuring the content while increasing relevance and
+[03:57] also responsiveness. Responsiveness is not same with the relevance. Basically
+[04:02] with the responsiveness, you will need to actually give the right information
+[04:05] or relevant information as well. And with that said, while giving the
+[04:11] relevant information, you will need to change the word's circumstances because
+[04:15] even if you tell the same thing, when you change the order of the verse or
+[04:19] order of declarations or structure of the paragraphs, you will realize that
+[04:22] you'll be able to rank higher, very much higher. Information extraction is
+[04:26] not the same thing with the information retrieval. Information
+[04:29] extraction is actually mainly what Chachibiti does. The Money Council
+[04:34] retribut is about retrieving a specific document based on its relevance. And
+[04:38] when it comes to quality, it is an additional layer there and optimizing
+[04:43] the content for initial and the ranking differently. So as I said, you
+[04:48] don't have to do everything perfect at the beginning. When it comes to the
+[04:52] ranking, the first ranking algorithms, they usually check the quantities,
+[04:55] which means that they check the distributional semantics and the
+[04:58] statistical linguistics. It is about what appears where with another what
+[05:04] exactly. So when it comes to the ranking, these algorithms are more
+[05:08] expensive. And to be able to achieve these algorithms for yourself, you
+[05:11] want to prove that you are actually worth to that cost. Understanding
+[05:16] qualitative and qualitative ranking algorithms will be explained while
+[05:20] checking certain type of articles. Because if you're able to exceed the
+[05:23] quality thresholds, the search engine will start to show a more, show
+[05:27] more attention for your website. And you will be able to actually examine
+[05:31] the initial rankings and the rankings inside your graph and you will be
+[05:34] able to understand negative and positive ranking states as well. Also
+[05:39] keep this in your mind. Relevance is not directly the key in semantics.
+[05:43] It is mainly about the quality, information responsiveness. Just because
+[05:47] you have the relevance, it doesn't mean that actually search engine like
+[05:50] your content. And information responsiveness, basically, accuracy,
+[05:55] objectivity, relevance, unique value, accessibility, completeness,
+[05:58] timeliness, repetition, it has all these subsections. And you will
+[06:01] need to actually satisfy all these specific, let's say,
+[06:05] configuration dimensions when it comes to the creating content and
+[06:09] remove, raise, reduce, and reward. These are four principles of
+[06:13] Google when it comes to actually evaluating your content. The
+[06:16] information responsiveness, it comes from directly my own
+[06:20] conceptual glossary. Basically, it means that the information
+[06:23] that you are giving has to give an answer to the query needs,
+[06:27] even if it is not entirely correct. And even if you don't know
+[06:30] the answer, still, you can stay responsive. And especially after
+[06:34] the lecture 60, you will see the examples of the extent over
+[06:37] the existing particles, topical map anatomy, every topical
+[06:41] map or every section of the topical map, it doesn't have
+[06:44] always the same amount of quality or prioritization. One
+[06:48] instance, the quality notes inside a topical map, it is
+[06:51] directly for outranking the competitors and giving the
+[06:53] signal for a complete ranking to the search engine. Sometimes I
+[06:57] realized that the website loses rankings just for a few pages
+[07:01] one year before. And then one year later in a core algorithm
+[07:04] update, they lose everything because the search engine has
+[07:07] the confidence now for actually choosing other source,
+[07:10] not give this opportunity to your competitors. And these are
+[07:13] for quality notes, the core section of the topical map, it
+[07:16] is different. It is where all the page rank actually flows
+[07:19] where all the relatively important signals like internal
+[07:22] links flows, and where actually be monetized and where
+[07:25] actually we are being connected to the topic with our
+[07:28] own brands, which is source context, and historical data is
+[07:33] mainly coming from the outer section of the topical map, it
+[07:36] is about actually not for the main attributes or the main
+[07:38] context attributes to our topic, but still, you will
+[07:41] need to actually process them as well. You will see all these
+[07:43] practical things directly from the first lecture. So this is
+[07:47] just an, a kinds of introduction for the concepts, do not
+[07:51] worry. In the next lectures, you will be able to see
+[07:53] everything in a concrete way, but just keep these things in
+[07:55] your mind. In psycho fundamentals section, by the
+[07:58] way, you will be able to see the definitions of all these
+[08:00] concepts in a more expanded way. And if you need any kinds
+[08:03] of help over the two years, I have published, as I say,
+[08:06] more than half a million words and more than 30 hours of
+[08:09] actual videos, including interviews. And in this case,
+[08:12] actually, you will be able to find all these links there
+[08:14] too. Whenever you need to understand or grasp this
+[08:16] concept a little further, check some of these free
+[08:19] trainings. And, of course, you don't need to check all
+[08:22] of them. But if you feel the need, check them. And if
+[08:24] you just check the lectures repeatedly, you will be able
+[08:27] to realize and grasp the essence of all these
+[08:30] concepts in a practical way, very much better. The
+[08:33] source context is the connection between us and
+[08:35] between a topic, if you are an engineer, or if you
+[08:37] are a dietitian, and they say we have something
+[08:40] common between them. And usually in semantics, there's
+[08:43] always something common. And it means that these
+[08:46] two these two classes, they can't approach the same
+[08:49] topic in the same way, they will need to reflect
+[08:51] their own identity to the topic and their tonality.
+[08:54] When it comes to sensory entity, it is the entity
+[08:56] that will be appearing in all of the topical
+[08:58] math, it will be reflecting actually our central
+[09:00] search intent, which will be the intent that will
+[09:02] be reflected in our all of engrams predict or
+[09:05] predicate its nouns or specific context. And we
+[09:08] will need to be sharpening the context in entire
+[09:11] website by reflecting our purpose overall. Semantec
+[09:14] content network is the collection of all the
+[09:17] content briefs that are that consist of actually
+[09:21] specific type of content items that has always a
+[09:24] macro and the micro context. And content brief
+[09:27] creation, I can tell that this is where the real
+[09:29] magic happens. And you will need to calculate and
+[09:31] feel and the sense the search engine and their
+[09:33] relevance calculations. And you'll be able to do
+[09:35] this thanks to this course. When it comes to the
+[09:38] process of distribution of the facts or context
+[09:41] relevance points and relevance points means that
+[09:43] actually, in information or science of information
+[09:46] retrieval, information retrieval zone means that
+[09:49] where the specific relevance is being gathered. And
+[09:52] when it comes to the main and the supplementary
+[09:54] content, I have explained it before. Basically, the
+[09:57] main content is the is the where we actually
+[10:01] process the main topic where the anchor text are
+[10:03] more relevant, everything is more detailed, and
+[10:05] where the macro context has been processed. The
+[10:08] supplementary content actually is for more
+[10:11] contextual bridges to the other types of query
+[10:13] networks that is, let's say from side topics,
+[10:17] you will see these things repeatedly. Macro
+[10:21] context is basically the context of the main
+[10:23] content, but is reflected in the supplementary
+[10:25] content to micro context, or let's say the sub
+[10:28] context. These are the subsections or the sub
+[10:31] segments that we will be processing with different
+[10:33] types of predicates. Main content, as I say, all
+[10:36] the possible, let's say, answer terms, context
+[10:39] terms, and topical entries, they all will be
+[10:41] appearing directly in that area. You will also
+[10:44] realize that we will be processing a little bit
+[10:46] of predictive information retrieval, which means
+[10:48] that even if you are not able to give the
+[10:49] actual quality, or overall content from the
+[10:53] beginning, if you're introduction or
+[10:55] reception, if the first sentences after the
+[10:57] headings, if they are not good enough, whether
+[10:58] the page is about e-commerce, or whether it is
+[11:01] about just affiliate, it doesn't matter. If your
+[11:03] first sentences, which is called subordinate
+[11:05] text, and the first sentence is called first
+[11:07] word seconds, information, retrieval and
+[11:09] extraction, if it is not quality enough, the
+[11:12] search engine can just skip your document
+[11:14] because they don't have enough resources to
+[11:15] process everything. And we explain the
+[11:18] supplementary content, the minor entities, they
+[11:20] will be appearing on the that section, do not
+[11:22] just directly distribute entities to everywhere
+[11:25] on the document, you will need to consult
+[11:26] data to the different places inside the
+[11:28] document, contextual vector. This is one of
+[11:31] the most important things inside the
+[11:32] chorus framework. And beta testers, they call
+[11:35] all these things actually as Corinese or
+[11:37] chorus framework. So if you need to communicate
+[11:39] with others with each other at somewhere, you
+[11:42] will need to understand these, let's say
+[11:43] concepts, or you will need to be able to
+[11:46] imitate the processes. And I don't like the
+[11:48] word imitation that much, try to understand
+[11:50] the process and repeat the process in your
+[11:53] own mindset, but you will be able to achieve
+[11:57] the success as long as you are bound to these
+[12:00] principles. By account of contextual vector,
+[12:03] this is actually how we process the context
+[12:05] from first section to the last section, it
+[12:07] means that nothing is random, everything is
+[12:09] connected to each other. The structure that
+[12:12] actually determines what we will be writing
+[12:14] in what way and after what or before what
+[12:16] hierarchy means that how we will be actually
+[12:18] ordering and also giving more weight and
+[12:20] coverage to the which section. According to
+[12:23] the hierarchy, the internal links and
+[12:24] their prioritization and distances, all
+[12:26] of them will be actually changing the
+[12:28] bridge, which means that actually how we
+[12:29] associate different nodes inside a topical
+[12:32] map to each other, you will see that
+[12:33] there is a difference between raw and
+[12:35] the processed topical maps process topical
+[12:38] map is harder to create, because it will
+[12:40] require you to understand all the
+[12:42] contextual zones, domains and the layers
+[12:45] and you won't be able to you will need
+[12:46] to choose the right verse, you will also
+[12:48] learn how to create a content item, let's
+[12:50] say, brief template, you will create a
+[12:52] single brief template for 500 entities
+[12:55] from the same type. But you will also
+[12:57] realize that after a point, you will need
+[12:59] to make some manual touches to do this
+[13:01] this these things and you will also see
+[13:02] how I decrease the cost of content
+[13:04] production while increasing the
+[13:05] frequency. Relevance configuration is a
+[13:08] subsection of the content configuration.
+[13:10] Another concept from me basically this
+[13:12] about seconds modeling and sentence
+[13:13] structures discourse integration semantic
+[13:15] role labels. I processed all these
+[13:17] things before and I don't want to talk
+[13:19] about these concepts actually that much
+[13:21] because I have created a course that
+[13:24] like 100% practical, but basically
+[13:27] according to the certain type of small
+[13:30] touches, and you will see it directly
+[13:32] in the lectures, we are actually
+[13:34] increasing the relevance in a way that
+[13:35] our competitors can see or can't
+[13:37] imitate. The good part is that if
+[13:39] you are already a topical authority
+[13:41] search engine will be getting the
+[13:42] definitions and the relevances and
+[13:44] the distances between the concepts
+[13:45] from you, which means that you will
+[13:47] be determined, determine it in the
+[13:50] brain of the search engine, which is
+[13:51] the knowledge base, what will be
+[13:52] associated, what with what definition,
+[13:54] that's why definitions are really
+[13:55] important. Content engineering,
+[13:59] basically the process of creating
+[14:01] topical maps amount to content and
+[14:02] verse content configuration or for
+[14:04] information retrieval systems, you
+[14:06] can call all these things as a
+[14:07] content engineering. Based on this
+[14:09] type of principles, you will need
+[14:10] to sense and you will need to
+[14:11] implement all these things. Warnings,
+[14:14] as I said in the beginning to
+[14:16] the please do not believe in cheap
+[14:18] or the hype artists or the scammers
+[14:20] and also please don't use these
+[14:22] things for, let's say, providing or
+[14:25] trying to get the attention without
+[14:27] understanding these things. Last two
+[14:29] years I have done actually
+[14:30] everything as much as I can. I
+[14:32] don't even remember how many
+[14:33] thousands of people I have helped
+[14:35] to or answered emails and how
+[14:37] many times I had like migraine
+[14:40] attacks while even secreting to
+[14:42] be honest. So even today, actually,
+[14:45] I have finished the fourth
+[14:46] novelty box and right here too,
+[14:48] I have actual the last section of
+[14:50] that. So basically, please try to
+[14:53] help people do not try to give
+[14:56] any kinds of opportunity to the
+[14:57] hype scammers. As you see, I am
+[14:58] already bad at hyping. You can't
+[15:01] hype people while writing 50,000
+[15:02] verse in a single article. Try
+[15:04] to understand, try to implement,
+[15:06] try to be helpful. And the
+[15:07] humble fish, please create the
+[15:09] original source so that we can
+[15:11] actually continue to share more
+[15:12] with you. To be honest, if
+[15:14] someone else will be, I
+[15:15] believe they wouldn't publish all
+[15:16] this information. In fact, some
+[15:19] of the better testers told me
+[15:20] that don't publish it. Even one
+[15:22] of them told me that look, you
+[15:23] want me to help you to create a
+[15:25] better course, but it is actually
+[15:26] against my interest. If people
+[15:28] don't understand you, it is
+[15:29] actually better for me, but
+[15:30] he's a really good person and
+[15:31] he helped. And if he watches
+[15:36] this, I won't name, but
+[15:38] basically he helped me a lot.
+[15:40] I can definitely tell that he
+[15:41] knows himself and basically try
+[15:44] to create the original source so
+[15:46] that we can create a more
+[15:47] professional community together.
+[15:49] And why did you wait for two
+[15:50] years? There are three main
+[15:52] reasons actually, and you can
+[15:53] read it from the sequence.
+[15:54] There is no need for actually
+[15:55] spending time for this. If
+[15:57] you want to see it, you can
+[15:59] stop and read. But basically
+[16:00] the purpose here is
+[16:01] democratizing all these
+[16:03] advanced SEO techniques for
+[16:05] everyone. Because I know that
+[16:06] there are many people who
+[16:08] actually have cancer and they
+[16:09] try to create websites to
+[16:10] support their families. They
+[16:12] there are many people
+[16:13] actually who have different
+[16:15] conditions and there are
+[16:16] students or there are people
+[16:19] from tier two, tier three
+[16:20] countries. I don't like to
+[16:22] call these countries like
+[16:23] two, three tires, but I'm
+[16:25] coming from Turkey. I have,
+[16:26] I mean, raised in Istanbul in
+[16:28] the back streets. I know
+[16:29] how is it like? And after
+[16:30] the medical update,
+[16:31] actually, I have lost
+[16:32] millions. When I was in
+[16:33] casino industry, it was
+[16:34] different. And after the
+[16:36] medical update, I have
+[16:36] came to this industry. I
+[16:38] mean the non dark side. So
+[16:43] basically, I am here to
+[16:44] change the mindset and the
+[16:45] culture main awareness and
+[16:47] try to give more speed to
+[16:49] the movement and it will
+[16:50] be more helpful for all of
+[16:52] us. Remember these three
+[16:53] principles, please.
+[16:54] Western's deft momentum,
+[16:56] you can actually simplify
+[16:58] everything in this course
+[16:59] and all these mindset into
+[17:00] the these three things go
+[17:01] deeper, go faster and go
+[17:03] wider. If you go on, if
+[17:04] you can't process more
+[17:06] topics, try to process the
+[17:08] topics that you have in a
+[17:09] way much more deeper
+[17:10] way. And you will see
+[17:12] actually two main websites
+[17:14] in this course. And you
+[17:15] will realize that one of
+[17:16] them actually leverages
+[17:17] vastness to other and
+[17:19] momentum. The other one
+[17:19] leverages through deft and
+[17:22] elevate the momentum
+[17:24] amazingly. And please stay
+[17:26] with the hard work. Why is
+[17:27] it always have to be
+[17:29] easiest, quickest way? What
+[17:30] if your mindset is wrong?
+[17:32] Because SEO is not for
+[17:34] to be honest, lazy people.
+[17:36] And most of the things
+[17:37] about SEO, it can't be
+[17:38] automated, even if it
+[17:39] try everything. If
+[17:40] because search engines use
+[17:42] competitive rankings and
+[17:43] all the quality thresholds
+[17:44] they're always dynamic,
+[17:45] which means that even if
+[17:46] you're able to automate
+[17:47] everything, I will be
+[17:48] automating everything too,
+[17:49] then they will be able to
+[17:50] do the manual work again.
+[17:52] So it's an endless loop. So
+[17:54] that's why actually, please
+[17:55] stay with the hard work. I
+[17:56] have read thousands of
+[17:58] patterns with search papers
+[17:59] and I have lost 3000
+[18:01] websites in a single day.
+[18:02] And I have ranked other
+[18:04] thousands of websites as
+[18:06] well. I have published, as
+[18:08] I said, many things you
+[18:08] can check all these
+[18:09] things. But all of them
+[18:11] was hard. None of them was
+[18:13] easy. Stay with the hard
+[18:14] work. And yes, work
+[18:16] smarter too. But if it is
+[18:19] also hard, please do not
+[18:21] hesitate. Please do not
+[18:22] get lazy. Laziness is the
+[18:25] biggest sickness of this
+[18:27] era. At least in my
+[18:28] opinion. And be
+[18:30] consistent. Whenever you
+[18:31] watch these lectures, you
+[18:32] will see something new.
+[18:34] You will understand
+[18:34] something new. I have
+[18:36] separation and unique
+[18:37] recordings with every
+[18:39] beta tester. And they
+[18:40] always watch their own
+[18:41] recordings and they
+[18:42] always find something new
+[18:44] and find something or
+[18:45] understand something
+[18:46] different. Be patient,
+[18:47] please. And brain learns
+[18:49] without telling you,
+[18:50] which means that you
+[18:51] will watch, you will
+[18:52] implement. And then you
+[18:54] will sleep and you will
+[18:55] get up and you will
+[18:55] realize that you will be
+[18:57] getting new brain
+[18:58] reflexes, new thoughts,
+[18:59] the dreams to
+[19:00] understand these things.
+[19:01] And unfortunately, some
+[19:02] people have some unfair
+[19:04] advantage when it comes
+[19:05] to semantics and some
+[19:06] others have different
+[19:07] types of advantages when
+[19:08] it comes to math. But
+[19:10] whatever your advantage
+[19:11] is, still, it is
+[19:12] something that you will
+[19:13] be able to learn because
+[19:14] your brain is already
+[19:15] semantic. And please
+[19:17] upgrade your mindset
+[19:18] before your toolset and
+[19:21] send your topical map
+[19:22] and the content
+[19:23] derivatives to me
+[19:24] directly. You can use
+[19:25] this email and I will
+[19:26] be sharing more emails
+[19:27] too. And I will be
+[19:28] putting a button to
+[19:29] the interface police
+[19:31] from the before the
+[19:32] fifth lecture, start
+[19:33] implementing, open your
+[19:34] own drive folder, put
+[19:36] all the rules, all the
+[19:37] labels, all the all the
+[19:38] specific columns and
+[19:40] start doing that start
+[19:41] doing that start doing
+[19:43] that do not just watch
+[19:44] police start doing that
+[19:46] so that your brain
+[19:46] actually can start to
+[19:47] increase your reflexes
+[19:49] and also your your
+[19:50] fingers or your muscle
+[19:51] memory can start to get
+[19:52] all these things. So it
+[19:54] is also a rule in coding
+[19:56] to coding is not about
+[19:57] memorizing the syntax,
+[19:58] it is about typing so
+[19:59] that your actual finger
+[20:00] memory can start to
+[20:01] remember or help you to
+[20:03] remember all these
+[20:04] things. And same thing
+[20:04] will be happening
+[20:05] semantics to lists
+[20:07] start typing before the
+[20:08] fifth lecture. And if you
+[20:10] don't do that, I will be
+[20:11] forcing you I am not
+[20:12] doing this before just
+[20:14] so that you just can
+[20:15] watch. Please do that
+[20:17] and send your output to
+[20:18] me. I am serious about
+[20:19] that. And with that
+[20:21] stage, this is the
+[20:22] basic the motto for us
+[20:24] learn, earn, range,
+[20:26] share, help, grow up.
+[20:27] The first one is
+[20:28] individual motto. The
+[20:29] second one is a motto
+[20:30] actually for the
+[20:30] community. Please do not
+[20:32] have the mindset of
+[20:33] scarcity, have the
+[20:34] mindset of the
+[20:35] abundance. When we
+[20:36] share more, we will be
+[20:37] able to actually
+[20:38] increase our potential
+[20:39] very much more too. We
+[20:41] will be having a private
+[20:42] community. If you are
+[20:43] watching this specific
+[20:44] course, it means that
+[20:44] actually you had already
+[20:46] taken an email join to
+[20:48] the private community. I
+[20:48] can tell you that
+[20:49] community will be more
+[20:50] important than the
+[20:50] course. One minute is
+[20:52] the main purpose here.
+[20:53] And we will be having
+[20:54] coaching groups of
+[20:55] private support groups as
+[20:56] well. And we will be
+[20:57] performing weekly and
+[20:58] bi-weekly meetings.
+[20:59] Let's say you have
+[21:00] some hard time to
+[21:01] implement some a few
+[21:02] things. If you want to
+[21:03] actually get access to
+[21:04] some other private
+[21:05] lectures or advanced
+[21:06] techniques, once you
+[21:07] prove yourself, even if
+[21:08] you want, it doesn't
+[21:09] mean that actually I
+[21:10] will be accepting you
+[21:10] there directly. Once you
+[21:12] prove that actually you
+[21:13] want to learn more, you
+[21:15] will be having a place
+[21:15] here. And this is the
+[21:18] visualization of all
+[21:19] the concepts. Check it.
+[21:20] You will be able to
+[21:21] find this mirror map
+[21:22] directly with the
+[21:22] definitions and the
+[21:23] connections in a
+[21:24] visualized way. And
+[21:25] you will be doing all
+[21:26] these things in a
+[21:26] practical methodology as
+[21:28] well. Thank you. I
+[21:30] know it's quick, just in
+[21:32] my standards to my
+[21:34] brother and sister,
+[21:36] please start
+[21:37] implementing and stay
+[21:38] with the reason. Lord
+[21:39] you're welcome.

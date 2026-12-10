@@ -1,0 +1,63 @@
+# 11-Lecture 11 - Publication and Refreshment Frequency (Momentum) (6 Min.)
+
+[00:01] Hello, this is the 11th lecture in the Semantic SEO course and we will talk about the momentum.
+[00:06] As you remember in my formula, before I talk about vastness, depth and also the momentum.
+[00:13] Momentum actually comes from the publication frequency and I directly mentioned it actually
+[00:17] in my topical authority case study and conceptualization as well. So the publication died actually
+[00:25] reflect when we will be publishing all these specific articles
+[00:30] and to be able to create a publication frequency there are certain rules. One of them, actually the
+[00:36] most important of them is be patternless. The search engine shouldn't know when exactly you
+[00:43] will be publishing something there. Sometimes publish during the weekends, publish during the
+[00:47] weekdays, publish tonight, publish morning, publish all the time and do not create a certain
+[00:53] frequency. Not like one article every day, not like two articles every day or five
+[00:59] article per five days. Sometimes publish three articles in a single day, then wait for four days.
+[01:05] In the fifth day publish one, next day publish seven articles, then wait for three days and go
+[01:12] with a different frequency. The important thing here is that if you take certain amount of
+[01:16] timeline, you should be the source that publish most. When it comes to publication,
+[01:21] if I launch a project the first time, I don't publish things during the core algorithm updates
+[01:26] or big algorithmic changes. I always wait a kind of flat algorithmic season. The flat algorithmic
+[01:33] season, basically there is no update and the search engines are ready to find new documents
+[01:37] and improve their search engine result page or their main, main index quality, which means.
+[01:45] So the purpose of publication for ECMAS is taking the search engine attention,
+[01:49] but you should understand one thing here. It is also about the cost because if a search engine
+[01:55] spends money to actually crawl you, let's say this is a search engine crawl system. And here,
+[02:01] let's say your, this is your website and this is, let's say a knowledge domain and there are
+[02:07] different types of websites here. Imagine that all these stars are different websites. Okay.
+[02:12] And here as a new source here, you want to actually outrank some of these things,
+[02:17] but to be able to outrank some of these sources, you will need to have higher relevance and higher
+[02:22] responsiveness, better coverage, better depth and depth, and also higher quality overall.
+[02:28] And to be able to prove that you will need to take the attention of the search engine
+[02:32] crawlers. So let's say this is our timeline. And in this case, if you are being crawled
+[02:38] five times more than this specific source here, it means that actually the search engine invested
+[02:44] money in you and time as well. So this is an advantage because if they crawled your website
+[02:51] more, and also if the information related to your website in their crawling system is
+[02:57] fresher compared to some of these competitors, they will need to try you because when they
+[03:04] check their systems or their storage, they will see that this information is coming from your
+[03:10] website. And whenever they crawl your website, they always see a new content and that new content is
+[03:15] always more clear to understand, which means clarity is higher, accuracy is higher, comprehensiveness is
+[03:21] better. And eventually they will realize that ranking you is cheaper. In Saigon, in the SEO
+[03:28] master's summit, I clearly stated that cost of ranking a website can't be higher than cost of not
+[03:36] ranking the website. This is the main principle of topical authority. I found the topical
+[03:41] authority idea based on cost of retrieval. And that's why one of the books that I will be publishing
+[03:46] will be carrying actually that name, always go cheaper. And if you take the attention of
+[03:51] search engine, make it worth it. So if they crawl your website all day long, or all the month,
+[03:56] and if they don't find something quality, they won't come back probably for the next eight
+[04:02] months. And you might need to wait even two core algorithm updates, which is average six months
+[04:06] at least. So that's why you will need to have a little bit maybe higher discipline and structured
+[04:12] mindset here, everything should be ready in the eyes of search engine. So once you are able to
+[04:17] take the attention of the crawlers, usually crawl rate is correlative with the positive
+[04:22] rankings. And usually your graphic will go like this higher than a little bit lower than higher
+[04:28] again, then a little lower than higher again, then a little bit lower again. And most of
+[04:33] the time, these higher sections, these are just the rankings, basically every ranking will be
+[04:38] helping to you increase your overall rank ability. The thing that you should understand here is that
+[04:44] in every core algorithm update, there is a up level that you can rank and there is a bottom
+[04:50] level that you can rank. So these lines here, they are changing during the core algorithm
+[04:55] updates, if you're able to gather enough level of historical data, and if you're able to cover
+[05:00] these things comprehensively with high accuracy and clarity, after a point, a core algorithm
+[05:05] update will happen and your rankings will go like this suddenly so much high. And then there will be
+[05:11] a new up line that you can rank and bottom line that you can drop. So if I come back here,
+[05:19] our purpose is actually here creating a different type of rank ability or creating a different type
+[05:27] of momentum. So the search engine crawlers always need to crawl our website. And whenever they crawl,
+[05:32] they will always find an increased quality. Whenever we exceed quality thresholds, we will
+[05:38] always be ranking higher continuously. And in the future example projects, you will see other
+[05:43] examples for momentum too. So in the next lecture, we will talk about labels.

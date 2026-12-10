@@ -1,0 +1,103 @@
+# 22-Lecture 22 - Contextual Coverage and Contextual Flow (7 Min.)
+
+[00:01] Hello, welcome to the 22nd lecture of the Semantic SEO course. In this lecture, we will be talking about two main concepts.
+[00:07] One is contextual flow, the other one is the contextual coverage.
+[00:11] So contextual flow explains where we are taking context from and where we are leading it to.
+[00:19] The contextual coverage explains which part of the article is the heaviest part.
+[00:25] In other words, if we will be using an AI system to summarize your article and if you would ask the question of
+[00:31] can you give a summarization or can you tell us what this article or web document is mainly about or what it actually aims.
+[00:39] And imagine that the article doesn't or let's say that specific summarization doesn't mention even your purpose or most of these sections.
+[00:47] So to be able to explain both of these concepts, I actually used the italic marking for some of these sub-parts.
+[00:54] We will realize that we are mostly using some certain types of attributes of the specific entity.
+[01:02] And while doing that, we always focus on the location of the country as it appears in this area too.
+[01:08] And if you look at here, we asked actually the continent, which is connected to Lissiang Pertext.
+[01:13] And we will be talking about the contextual connections in the future section.
+[01:17] But if you don't understand the idea of keeping every column in this area in a harmony,
+[01:23] you won't be able to get the main lesson or the essence of this system.
+[01:29] Which means that when you put actually your first heading to here, you will need to be thinking about and sensing your actual last heading.
+[01:36] And from last heading, you will need to sense your last and after the first anchor text.
+[01:41] And from there, you will need to actually sense entire hierarchy and entire structure that you are creating.
+[01:46] According to a few instructions that you put in this area, you will need to add a few more things here
+[01:51] where you will change the order of these things and change the hierarchy one more time.
+[01:55] And from there, you will need to change actual order of your anchor text.
+[01:59] For instance, why this is the first anchor text.
+[02:02] And why this is the last one.
+[02:04] And why we actually have this type of distances between them.
+[02:08] To be able to understand that, you will need to understand the concepts of contextual flow and the contextual coverage.
+[02:15] So if we just represent these things with a simple visualization, it will go like that.
+[02:21] Imagine this is our web page and this is your macro context area and also general summary.
+[02:28] And here let's say we have this type of a single heading.
+[02:32] Then imagine here we actually have four to nine more headings.
+[02:36] If I will be using a certain type of AI summarizer for your article,
+[02:41] the AI will tell me that actually article is mainly about this specific attribute.
+[02:46] But your queries that you are targeting for the query network,
+[02:50] they are about many other main things.
+[02:52] So there should be a justification for actually giving most of the way to the these area or contextual coverage to the these area.
+[03:00] And imagine that you are not linking somewhere from here.
+[03:03] Imagine all of your links in these parts,
+[03:05] which means that they won't be passing any relevant or prominent signals because this article is not about them.
+[03:11] This is also important for one more future SEO concept.
+[03:15] If you have listened to my actual side of the speech,
+[03:18] you will use it and you have to remember this section.
+[03:21] And definitely I will put there that the future of SEO is about taking knowledge bases,
+[03:29] improving knowledge bases, creating knowledge bases and verbalizing them.
+[03:35] Once you verbalize them, you will need to come to this course or systems like that.
+[03:42] And you will need to understand how to organize information.
+[03:46] And to be able to do that, you will need to create your thinking skills and also, let's say, your mindset.
+[03:53] It's not about tools anymore.
+[03:55] After a point or until a point, tools can help you.
+[03:58] But eventually, the SEO understands these principles always will be actually dominating the industry.
+[04:05] So even if they give you the strongest AI system, still you will need to be distributing that output in a proper way.
+[04:13] Imagine that, even don't imagine it will be happening like probably while you are watching this.
+[04:19] Let's say right now, at the moment, all the websites started to actually talk.
+[04:25] Imagine that I don't want to go to the chat DVD or the topic of SEO.
+[04:31] Imagine that I want to go to your website because I trust your actually intelligence and information for that.
+[04:39] Imagine I don't want an aggregated human or aggregated answer from the open web or all the books.
+[04:48] I want your knowledge base.
+[04:50] I want your web source, the web source that you actually created to answer my question.
+[04:56] I won't be actually going to that specific webpage that time or even if I go there, there will be an input area.
+[05:02] And I will be asking my question as in the chat DVD directly to your website.
+[05:07] And from there, this specific thing actually will start to be happening.
+[05:13] AGI based information retrieval, which means that if we use artificial general intelligence
+[05:24] and artificial generative intelligence in your website, when I ask any question, that specific system will need to retrieve all the documents that are relevant to my question.
+[05:37] And they will need to take all the answers and the most relevant parts from all these documents.
+[05:43] So there is always an issue there. If answers are conflicting with each other, the situation will be bad because there is no answer it means.
+[05:52] And if the answers are good, but let's say all of them are good, then it is also an issue too because system might spend more time or they might not know which answer should be the one.
+[06:04] But if you actually arrange your contextual flow and also if you are able to arrange your contextual coverage properly,
+[06:12] and if you are able to point the contextual connections with the proper order, distance and also the prominence,
+[06:19] it means that you will always be telling the system that, what that page is about, where context is coming from and how it is transferred to the next section.
+[06:29] And how these links are signaling the most important and efficient and quality part for that question.
+[06:36] Which means that you will always be giving actually the best comprehensive answer from the most relevant part of the document,
+[06:44] which means that actually it will be very much easier for that user to get the answer from there.
+[06:50] So, in the future, near future, and if you watch these things in the future, it is like past four years or the current time, which means in the future or just now,
+[07:03] the websites will be talking or they are talking at the moment, even I am coding that right now.
+[07:09] You will get the knowledge basis, verbalize the knowledge basis, improve the knowledge basis, create some anti-contact networks, topical maps,
+[07:17] then arrange your contextual weights, coverages and the flow and just distribute them.
+[07:23] So, please listen to that Saigon speech a few more times until you get this essence,
+[07:29] because if you don't want to be wiped out from the industry, you will need to get this.
+[07:34] And if you understand the system in this area in a really good way, it's something that AI can't do, to be honest.
+[07:41] Which means that you will always be protecting your value in the future, even if I create one million documents.
+[07:50] And you create one million documents, he create one million documents.
+[07:53] Imagine that we all also use the same knowledge base or creating these documents.
+[07:58] The winner will be coming from these micro-optimizations, because one of us will be able to optimize and organize all the information in a better way.
+[08:07] And that person will be able to actually read.
+[08:11] Inside the chat, they will be there too. Inside Microsoft, they say new, newt, big search or Google Bart and also the regular results.
+[08:21] And the users will be coming to your website for asking these questions.
+[08:25] So, if you check this area one more time, you will realize that, as we explained before, there is a proper context of law.
+[08:32] Every section has been actually arranged according to the area that they will need to be covering.
+[08:39] One more final thing is, our general summary section has also two subsections.
+[08:45] One is extractive, the other one is obstructive summary.
+[08:49] These things will be explained especially when we start to teach for article writing,
+[08:53] which will be mainly for actual authors rather than SEOs.
+[08:58] But imagine that when you actually get all of the most important sentences from the subsections when you write the article,
+[09:06] and imagine that you put them side by side, it makes perfect sense.
+[09:11] It means actually that you created a proper article, even if we choose most important sentences from different sections,
+[09:19] and when we create an extractive summary, still actual article is able to represent itself.
+[09:25] If you are not able to create a proper extractive summary, or if you are not able to create a proper abstractive summary from your article,
+[09:34] it means that there might be some certain types of broken points.
+[09:37] The macro context will make you touch all the subsections and there will always need to be a connection for every subsection as well.
+[09:46] And we always justify our links with the concepts that we are using, and we always connect these attributes.
+[09:54] Each of them can be appropriate as well.
+[09:56] This was a little bit long lecture, because I wanted to explain these two concepts a little bit deeper,
+[10:02] and in the next lecture we will be talking about the contextual connection.
+[10:06] Thank you.

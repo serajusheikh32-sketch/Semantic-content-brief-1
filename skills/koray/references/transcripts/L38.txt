@@ -1,0 +1,80 @@
+# 38-Lecture 38 - Contextual Hierarchy and Connections (6 Min.)
+
+[00:00] Hello, this is the 38th lecture of the Semantic SEO course. In this lecture we will
+[00:05] mainly focus on the heading hierarchy which is contextual hierarchy and the
+[00:11] contextual connections which is anchor text. When we look at the heading
+[00:15] hierarchy you will usually realize that we are actually using certain types of
+[00:20] semantic content network brief templates. For instance when you use actually
+[00:24] incrementally ordered heading list they always will be in actually on the
+[00:30] let's say same heading hierarchy. One of these things won't be h3 they will
+[00:34] always be same. If you break this part again the search engine actually can
+[00:38] understand based on the font size or the typography there or sometimes they can
+[00:43] just actually skip some of the numbers that you are using and they can give
+[00:47] you some other numbers as well but if you are breaking the format and if you
+[00:51] are still getting the future snippet it means that actually you have high level
+[00:54] of page rank or there is no other candidate passage answers there. And we
+[00:58] can talk about the candidate answer passage scoring for hours based on
+[01:02] Stephen the Baker or anything Gupta but as I say the purpose of education is
+[01:06] action not the knowledge. And when we look at to do the further heading
+[01:14] structure in this area as I said before too after the incrementally ordered
+[01:18] heading list we will see one root or the roof or the grouper sometimes I
+[01:23] call it a grouper question. Then we go further with deeper and deeper
+[01:27] instructions and once we ask this specific grouper question with the
+[01:32] question of how then we ask a what question like what are the benefits of
+[01:36] drinking water in the morning because we can't ask the same question directly
+[01:41] one more time and we will need to actually continue to the same context
+[01:45] with a deeper look. Then once we ask this question we actually continue to a
+[01:53] little bit less say go deeper and further here we use actually Boolean
+[01:58] questions with lower hierarchy because Boolean questions are easier to answer
+[02:03] very much easier and they are made for the voice search. If you are able to
+[02:07] rank for the voice search it will be easier for also going the more
+[02:12] features in the past for the same topic. The thing is when you talk to the
+[02:16] search engine in your queries you will realize that the Boolean questions are
+[02:20] usually answered by telling yes or no. If I am able to use this structure for
+[02:25] taking more historical data just from the voice search or the voice search
+[02:28] sessions it will be reflected on also the web search sessions too. From there if
+[02:33] I'm able to rank for this specific contextual layers by taking certain types
+[02:39] of let's say answer rankings then ranking for these will be very much
+[02:44] easier. If I'm able to rank for these two then actually this specific macro
+[02:48] context will be easier for me as well. So supplementary content doesn't mean
+[02:53] that less important content it is highly important for actually passing your page
+[02:58] rank and the relevant signals to the other pages and at the same time taking
+[03:03] further historical data from different verticals of the search as well. When
+[03:08] we look at these internal links if I open this part there are some hidden
+[03:12] columns here maybe we can see them in the future but if I come like this
+[03:17] basically here I tell relevant article I usually use this as a test I tell
+[03:23] relevant article if the author doesn't get what is the most relevant topical
+[03:29] map not so this specific let's say anchor text if the person doesn't get
+[03:35] it immediately it means that there is something wrong here if a human doesn't
+[03:39] understand where these specific phrases will be linking to from
+[03:45] these topical map then in this case actually I will need to be more specific
+[03:49] this might I usually use these sections as a test purpose and when we look at to
+[03:55] do these internal links in our root root of the semantic content network we
+[04:01] directly use luxury drinking water which is the type of our brand and so
+[04:06] we are connecting this entire topic back to the our source context and the
+[04:11] effects of the hydration and signs of drinking too much water and in this case
+[04:15] actually since this is the optimum level this is these two are a little bit the
+[04:20] edges of the both angles like without water and with too much water then the
+[04:26] type of the water and amount of the water so we linked from these areas
+[04:30] from the bottom because we don't want to actually decrease the relevance of
+[04:35] this section directly through these query networks this is the first link
+[04:39] that we are using in this part and is directly in cetil still it is inside the
+[04:44] main content and inside the macro context area because we want to give
+[04:48] more weight to do this link then we give an empty space to the search engine
+[04:53] processors and also the users so that this will be more clickable whenever
+[04:57] we increase clickability of a link and whenever a link is earlier it's more
+[05:01] important the first link and the first anchor text in the main content it will
+[05:05] be affecting your actually processing processing means evaluation of the text
+[05:10] in terms of relevance and from here we directly actually go some of these
+[05:14] sections as well so to be able to process all these parts in a proper way
+[05:20] and distribute the relevance in a higher percentage we actually take all these
+[05:25] three sections then we started generate questions and distribute them the hard
+[05:30] part is usually creating a proper macro context and then creating a
+[05:35] proper contextual vector then you will need to create and kinds of hierarchy
+[05:40] then distributing the anchor text properly will be coming but what will be
+[05:45] happening inside this middle area I can tell that actually this is hard as
+[05:50] much as this area mostly the most time-consuming section will be this and
+[05:55] sometimes the things that you these things that you do in this area might
+[05:59] change the order of these sections as well or you might need to use some of
+[06:03] the extra columns and we will see them in the future together see you in the
+[06:07] next lectures

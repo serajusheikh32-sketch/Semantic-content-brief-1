@@ -1,0 +1,80 @@
+# 41-Lecture 41 - Extractive and Abstractive Summary (8 Min.)
+
+[00:01] Hello, this is the 41st lecture of the Semantic SEO course. In this lecture we will continue
+[00:06] to talk about the article methodology and there are a few more concepts that we will need to
+[00:11] use in this area to explain the logic in this part and the flow of overall the context. So
+[00:18] the first thing that you should know is the extractive and the obstructive summary. Whatever
+[00:24] we write into the article methodology, especially for the macro context part and especially
+[00:30] for the introductionary part, whatever we write here, these things will be talked about
+[00:36] and processed and mentioned webpage side, which means from beginning to the end, whatever
+[00:45] we write here, whatever we state here, it will continue to be mentioned, processed and
+[00:51] everything will be about that. If you think about the contextual vector, basically it is
+[00:57] actually a line. Most of the time we try to create a straight line, a straight, proper
+[01:03] context. Most of the time AI generated content or bad prompt engineering and at the same time
+[01:11] distracted minds basically or non-expert authors, they create their context vector like this.
+[01:17] They write random sentences, they don't care about the knowledge term domains and the context
+[01:23] flows like this. We need a straight line without any interruption. So in this case,
+[01:30] this is actually our general summary section. An extractive summary is the summary that
+[01:37] is created with the extracted declarations from different subsections of an article.
+[01:45] Obstructive summary is basically modifying the existing sentences in the key points of
+[01:51] an article and using it for summarizing the entire article. When you unite extractive
+[01:58] and obstructive summary, you will be getting a general summary part. The thing here is
+[02:03] that in the future lectures, you will see these things more clearly, but basically to
+[02:09] be able to give an obstructive summary in this area or extractive summary in this area,
+[02:15] you need the rest of the article. But since the rest of the article is not written yet
+[02:20] and this is the first section that will be written, you will need to make things easier
+[02:24] for the copywriters, authors and the experts or the expert authors because if you create
+[02:30] a bad summary, basically you will be creating a kinds of disconnectedness or discordance
+[02:38] between the beginning part of the article, middle part and the end part. And since
+[02:42] the author didn't write the next sections yet, they will assume that everything flows
+[02:47] with a proper order. And if it doesn't, in this case, your summary, your heading and
+[02:54] your subheadings and your anchor text, everything will be discordant or less relevant to each
+[02:59] other. So basically the extractive summary is extracting certain types of sentences and
+[03:05] putting them to the here. But since we didn't write them yet, we can't use extractive
+[03:10] summary at the beginning. So that's why at the beginning, you will need to write
+[03:14] an abstractive summary, which means you will need to imagine the rest of the article in
+[03:19] an abstract way, then you will need to write the introduction part. Once you finish an entire
+[03:24] article, you will need to check the introduction part and the conclusion part. One more time,
+[03:30] then you will need to actually use key points, you will need to extract them and distribute
+[03:35] them to the summary. So the article writing process usually in SEO goes like this.
+[03:40] If this is the web page, usually people write here, then write, they write this middle ground,
+[03:46] then there may be conclusion, and they never go back. So in our situation, we write a kinds
+[03:52] of abstractive summary by actually imagining the next sections of the article. Then we write
+[03:57] actually our macro context and also let's say supplementary section, which is the micro
+[04:02] context part. Once we write these two, then we continue to extract some key points further,
+[04:08] and we continue to move them to the general summary part. If you see that there is a
+[04:12] discordance between these sections, we continue to configure them further so that everything can be
+[04:18] a straight line, a straight line without any kinds of interruption that reflects that we
+[04:25] actually stay on the same topic by processing everything without leaving any gap. So in the
+[04:31] article writing process, that's why you should tell your authors that from beginning to the
+[04:37] end, they will need to follow this order. I know that I take things slow when it comes
+[04:41] to article methodology, but once we check the existing articles, you will get it
+[04:46] better. This is the most important part. So with before ending this specific lecture,
+[04:51] we already explained some of the rules that we have. We will also give some of the basic rules
+[04:58] in this lecture series. As you see here, I use these quotation marks, which means that the
+[05:03] author will need to distribute these specific phrase sentences without breaking them. And also
+[05:11] with a proper grammar structure, the author will need to give a unique information without repetition,
+[05:18] without gibberish. If the author follows these rules, if the author protects the grammar structure
+[05:25] and always gives a unique information by using these specific sentence sentences or the phrase
+[05:31] sentences, then the person actually will be ending up following this contextual vector,
+[05:36] mentioning the most important context terms, and at the same time, giving always a different
+[05:42] information, which will be increasing to overall quality. These phrases are important because
+[05:48] some of these things are for internal link justification. As you see here, at the
+[05:54] bottom, we have a gallon of water in our internal link. And at the same time, we
+[05:59] actually have this specific phrase inside our contextual vector, contextual bridge,
+[06:04] and it will be appearing in this area too. If they are appearing in this part, but if they
+[06:09] don't appear in this area, which is the macro context introduction, then our contextual vector
+[06:15] is not straight. If you don't trust your authors always, you will need to put these type of
+[06:21] context hints in your article so that you can force them to use these type of phrase sentences.
+[06:27] And in generative AI, it will be very much easier in near future. And then we talk about drinking
+[06:33] water is, which is an annotation for this area. We tell the person that you will need to start
+[06:39] your sentence with this. In the future, you will see the sentence types. And these are
+[06:44] definitional sentence, the section, the section that at the left of the is, is the thing that
+[06:49] we are defining. Then the drinking water, or is a water kind to drink safely, etc.,
+[06:56] the main benefit of the water is the provide life or life or organics, etc.
+[07:01] So basically, these are some sample sentences. And we are trying to actually
+[07:06] help the author to use certain types of terms, the life and the organics, these are important to
+[07:12] predicate provide is also important to and main benefit of water. Again, it is important as well.
+[07:19] So basically, whatever you put in your macro context, with the same order,
+[07:23] we will repeat them in our general summary and also in our contextual vector,
+[07:28] and also the methodology for all of them together with the internal links. See you in the next lecture.

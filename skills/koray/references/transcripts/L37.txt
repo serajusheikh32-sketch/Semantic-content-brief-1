@@ -1,0 +1,62 @@
+# 37-Lecture 37 Supplementary and Main Contnet (6 Min.)
+
+[00:01] Hello, this is the 37th lecture of the Semantic SEO course. In this specific lecture we will be talking about the macro and the micro semantics together with the
+[00:08] supplementary and the main content and slightly we will talk about the micro semantics at the end.
+[00:14] So when you look at to do this specific H1 we directly reflect our macro context and also our
+[00:20] central entity and the central search intent in our H1 which will be processed further with our context
+[00:26] terms and also specific context signifier which is held or the held benefits and when you look at to
+[00:34] the incrementally ordered heating list in this area you will realize that these two sections are
+[00:40] directly a whole and this is our macro context reflection as an H1 and this is our main content
+[00:48] which continuously process the macro context. Then the first heating that appears after our
+[00:56] incrementally ordered heating list it is a bridge and also border between the macro context
+[01:02] and main content and micro contexts and the supplementary content. So we ask our specific
+[01:09] question the most important question for this specific content. Most of the time when you look
+[01:16] at the SEOs when they see this type of a volume and this type of queries that repeat or includes
+[01:23] certain types of words with just different order or the combinations they put this question
+[01:28] directed to the H1 like that. But as you see here I have put it just after my actual list
+[01:33] because as I say for the new websites you should be creating less pages which means that I will
+[01:38] need to actually unite two different contexts. Do you see here when you look at our queries
+[01:44] structure you will realize that the targeted web source the source that we are trying to
+[01:48] decrease the authority as you see it is actually ranking mainly for this and this is main target
+[01:56] this one is just a target for this specific contextual term or domain and when you look at
+[02:02] it here we ask this question in this area and we directly focus on this in our actually macro
+[02:10] context and in this part like how much water you should be drinking or some other types of
+[02:16] questions all these things are actually processed in this specific part too for instance after how
+[02:24] much water we specifically see these benefits after how much percentage of daily intake
+[02:30] we can see that oxygen to sell is actually increased and or when we look at the kidney
+[02:37] stones how much water do we need so we directly reflect this specific questions context
+[02:43] continuously in our macro context then we ask this specific question as a border and a bridge
+[02:50] when I look at the further questions in this area you will you will see that we are using
+[02:54] actually bullion questions and inside these bullion questions we are actually focusing on
+[02:59] certain types of contextual layers like before sleep before dinner or during the dinner
+[03:06] and if we continue further then we are asking what are the benefits of drinking a gallon of
+[03:11] water every day so this section is important because here you will realize that we change
+[03:17] our phrase taxonomy a little bit and also the benefits will be changing as well because here we
+[03:23] focus on the amount of water in terms of health benefits rather than the activity which is drinking
+[03:31] water so we slightly focus on a little bit minor context there and that's why since it is a sub
+[03:38] context we directly actually use anchor text for it and it is in the supplementary content
+[03:43] or how to avoid dehydration which is opposite of drinking water and since it is an antonym context
+[03:49] we directly put it to the bottom what are the symptoms of drinking too much water which is
+[03:54] again an antonym for dehydration and we put it to the end and we ask it one more time
+[04:00] another thing is if you have a number inside your heating if you are able to use antonym
+[04:06] of your context here and the supplementary content I will suggest you to use another number
+[04:11] directly in your anchor text too but for other types of situations you can if it doesn't appear
+[04:18] that much inside the queries you can sometimes skip the number section but most of the time
+[04:24] from a numeric value content to the numeric value article a link if it especially appears in the
+[04:31] queries with numeric values it helps for further ranking so basically we have always a macro
+[04:38] context and micro context macro context is processed in the main content micro context
+[04:44] has been processed in the supplementary content between main and the supplementary content we
+[04:50] always have a border when we choose a source to the grease overall authority we get its context
+[04:56] terms and the terms that it is able to rank to the actual beginning part but we also reflect
+[05:02] our main our main target for this specific query network during the macro context and also inside
+[05:09] the bridge as well and at the same time when you look at this specific section you will realize
+[05:15] that there are certain types of internal links we don't link in this area because this is the
+[05:20] macro context most of the time I use fever internal links and I use the most important
+[05:26] internal links inside the main content and I put a distance after that and if you check
+[05:31] this area too this part you will realize that we use a single h2 after our main content and the
+[05:39] micro context then anything that else that come after that they are actually like h3 4 4 3 3 3 3
+[05:47] so which means that this is a bridge and also a root and the roof for actual entire supplementary
+[05:54] content and whenever we go lower in the hierarchy we increase the internal link amount from the
+[06:00] bottom if you remember the drawings from the paint it will be helpful in this area so to make
+[06:06] everything a little bit further clear we will be focusing on heating hierarchy and the anchor text
+[06:10] in the future lectures as well thank you
